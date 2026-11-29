@@ -1,6 +1,6 @@
 {
-  "default_round": 1675,
-  "default_key": "1675-toto",
+  "default_round": 1676,
+  "default_key": "1676-toto",
   "rounds": [
     {
       "round": 1676,
@@ -10,7 +10,7 @@
       "payout_detail": null,
       "deadline": "2026-12-05 12:50",
       "result_date": "2026-12-06",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -47,13 +47,13 @@
           "home": "ジェフユナイテッド千葉",
           "away": "鹿島アントラーズ",
           "stats": {
-            "p_H": 0.3041,
-            "p_D": 0.2443,
-            "p_A": 0.4516,
+            "p_H": 0.2891,
+            "p_D": 0.2402,
+            "p_A": 0.4707,
             "pick": "A",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1566.5,
-            "elo_away": 1693.7,
+            "elo_home": 1561.3,
+            "elo_away": 1688.8,
             "h2h": {
               "games": 0,
               "home_wins": 0,
@@ -61,20 +61,20 @@
               "away_wins": 0
             },
             "vote_rates": {
-              "p_H": 0.1424,
-              "p_D": 0.2131,
-              "p_A": 0.6445,
+              "p_H": 0.2067,
+              "p_D": 0.2062,
+              "p_A": 0.5871,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "A",
           "vote_rates": {
-            "p_H": 0.1424,
-            "p_D": 0.2131,
-            "p_A": 0.6445,
+            "p_H": 0.2067,
+            "p_D": 0.2062,
+            "p_A": 0.5871,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "A",
           "gemini_confidence": "中",
@@ -98,12 +98,12 @@
           "home": "浦和レッズ",
           "away": "名古屋グランパス",
           "stats": {
-            "p_H": 0.5113,
-            "p_D": 0.2341,
-            "p_A": 0.2546,
+            "p_H": 0.4932,
+            "p_D": 0.2408,
+            "p_A": 0.2661,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1626.5,
+            "elo_home": 1615.9,
             "elo_away": 1560.9,
             "h2h": {
               "games": 5,
@@ -112,20 +112,20 @@
               "away_wins": 1
             },
             "vote_rates": {
-              "p_H": 0.6332,
-              "p_D": 0.2213,
-              "p_A": 0.1455,
+              "p_H": 0.4737,
+              "p_D": 0.2754,
+              "p_A": 0.2509,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.6332,
-            "p_D": 0.2213,
-            "p_A": 0.1455,
+            "p_H": 0.4737,
+            "p_D": 0.2754,
+            "p_A": 0.2509,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "高",
@@ -149,13 +149,13 @@
           "home": "東京ヴェルディ",
           "away": "京都サンガF.C.",
           "stats": {
-            "p_H": 0.2331,
-            "p_D": 0.2713,
-            "p_A": 0.4956,
+            "p_H": 0.224,
+            "p_D": 0.2626,
+            "p_A": 0.5134,
             "pick": "A",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1547.7,
-            "elo_away": 1643.3,
+            "elo_away": 1649.9,
             "h2h": {
               "games": 5,
               "home_wins": 1,
@@ -163,20 +163,20 @@
               "away_wins": 2
             },
             "vote_rates": {
-              "p_H": 0.3002,
-              "p_D": 0.3115,
-              "p_A": 0.3883,
+              "p_H": 0.2676,
+              "p_D": 0.2611,
+              "p_A": 0.4713,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "A",
           "vote_rates": {
-            "p_H": 0.3002,
-            "p_D": 0.3115,
-            "p_A": 0.3883,
+            "p_H": 0.2676,
+            "p_D": 0.2611,
+            "p_A": 0.4713,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "A",
           "gemini_confidence": "中",
@@ -200,12 +200,12 @@
           "home": "セレッソ大阪",
           "away": "水戸ホーリーホック",
           "stats": {
-            "p_H": 0.4465,
-            "p_D": 0.2381,
-            "p_A": 0.3154,
+            "p_H": 0.418,
+            "p_D": 0.2399,
+            "p_A": 0.3422,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1582.6,
+            "elo_home": 1576.0,
             "elo_away": 1548.1,
             "h2h": {
               "games": 0,
@@ -214,20 +214,20 @@
               "away_wins": 0
             },
             "vote_rates": {
-              "p_H": 0.7264,
-              "p_D": 0.1558,
-              "p_A": 0.1178,
+              "p_H": 0.5354,
+              "p_D": 0.2373,
+              "p_A": 0.2273,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.7264,
-            "p_D": 0.1558,
-            "p_A": 0.1178,
+            "p_H": 0.5354,
+            "p_D": 0.2373,
+            "p_A": 0.2273,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "中",
@@ -251,13 +251,13 @@
           "home": "Ｖ・ファーレン長崎",
           "away": "清水エスパルス",
           "stats": {
-            "p_H": 0.6017,
-            "p_D": 0.2168,
-            "p_A": 0.1815,
+            "p_H": 0.5942,
+            "p_D": 0.2181,
+            "p_A": 0.1877,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1590.8,
-            "elo_away": 1539.9,
+            "elo_away": 1550.5,
             "h2h": {
               "games": 5,
               "home_wins": 1,
@@ -265,20 +265,20 @@
               "away_wins": 1
             },
             "vote_rates": {
-              "p_H": 0.4918,
-              "p_D": 0.3002,
-              "p_A": 0.208,
+              "p_H": 0.3672,
+              "p_D": 0.2987,
+              "p_A": 0.3341,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.4918,
-            "p_D": 0.3002,
-            "p_A": 0.208,
+            "p_H": 0.3672,
+            "p_D": 0.2987,
+            "p_A": 0.3341,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "高",
@@ -302,13 +302,13 @@
           "home": "サンフレッチェ広島",
           "away": "ヴィッセル神戸",
           "stats": {
-            "p_H": 0.4875,
-            "p_D": 0.2717,
-            "p_A": 0.2408,
+            "p_H": 0.4705,
+            "p_D": 0.2675,
+            "p_A": 0.262,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1718.7,
-            "elo_away": 1687.1,
+            "elo_home": 1710.2,
+            "elo_away": 1692.2,
             "h2h": {
               "games": 5,
               "home_wins": 1,
@@ -316,20 +316,20 @@
               "away_wins": 3
             },
             "vote_rates": {
-              "p_H": 0.4969,
-              "p_D": 0.2654,
-              "p_A": 0.2377,
+              "p_H": 0.4406,
+              "p_D": 0.2797,
+              "p_A": 0.2797,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.4969,
-            "p_D": 0.2654,
-            "p_A": 0.2377,
+            "p_H": 0.4406,
+            "p_D": 0.2797,
+            "p_A": 0.2797,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "中",
@@ -367,20 +367,20 @@
               "away_wins": 3
             },
             "vote_rates": {
-              "p_H": 0.2777,
-              "p_D": 0.1281,
-              "p_A": 0.5942,
+              "p_H": 0.2464,
+              "p_D": 0.2309,
+              "p_A": 0.5227,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "A",
           "vote_rates": {
-            "p_H": 0.2777,
-            "p_D": 0.1281,
-            "p_A": 0.5942,
+            "p_H": 0.2464,
+            "p_D": 0.2309,
+            "p_A": 0.5227,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "A",
           "gemini_confidence": "中",
@@ -404,12 +404,12 @@
           "home": "柏レイソル",
           "away": "アビスパ福岡",
           "stats": {
-            "p_H": 0.6917,
-            "p_D": 0.1575,
-            "p_A": 0.1508,
+            "p_H": 0.7052,
+            "p_D": 0.151,
+            "p_A": 0.1438,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1704.9,
+            "elo_home": 1713.4,
             "elo_away": 1502.8,
             "h2h": {
               "games": 5,
@@ -418,20 +418,20 @@
               "away_wins": 3
             },
             "vote_rates": {
-              "p_H": 0.6855,
-              "p_D": 0.1434,
-              "p_A": 0.1711,
+              "p_H": 0.6479,
+              "p_D": 0.1762,
+              "p_A": 0.1759,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.6855,
-            "p_D": 0.1434,
-            "p_A": 0.1711,
+            "p_H": 0.6479,
+            "p_D": 0.1762,
+            "p_A": 0.1759,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "高",
@@ -455,13 +455,13 @@
           "home": "ＦＣ町田ゼルビア",
           "away": "ファジアーノ岡山",
           "stats": {
-            "p_H": 0.6578,
-            "p_D": 0.1915,
-            "p_A": 0.1507,
+            "p_H": 0.6703,
+            "p_D": 0.1837,
+            "p_A": 0.146,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1684.3,
-            "elo_away": 1572.2,
+            "elo_away": 1577.1,
             "h2h": {
               "games": 5,
               "home_wins": 2,
@@ -469,20 +469,20 @@
               "away_wins": 1
             },
             "vote_rates": {
-              "p_H": 0.6557,
-              "p_D": 0.2674,
-              "p_A": 0.0769,
+              "p_H": 0.5617,
+              "p_D": 0.2411,
+              "p_A": 0.1972,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.6557,
-            "p_D": 0.2674,
-            "p_A": 0.0769,
+            "p_H": 0.5617,
+            "p_D": 0.2411,
+            "p_A": 0.1972,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "高",
@@ -520,20 +520,20 @@
               "away_wins": 3
             },
             "vote_rates": {
-              "p_H": 0.2756,
-              "p_D": 0.2592,
-              "p_A": 0.4652,
+              "p_H": 0.3197,
+              "p_D": 0.2701,
+              "p_A": 0.4102,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "A",
           "vote_rates": {
-            "p_H": 0.2756,
-            "p_D": 0.2592,
-            "p_A": 0.4652,
+            "p_H": 0.3197,
+            "p_D": 0.2701,
+            "p_A": 0.4102,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "中",
@@ -571,20 +571,20 @@
               "away_wins": 1
             },
             "vote_rates": {
-              "p_H": 0.3811,
-              "p_D": 0.3617,
-              "p_A": 0.2572,
+              "p_H": 0.3423,
+              "p_D": 0.3269,
+              "p_A": 0.3308,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.3811,
-            "p_D": 0.3617,
-            "p_A": 0.2572,
+            "p_H": 0.3423,
+            "p_D": 0.3269,
+            "p_A": 0.3308,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "低",
@@ -622,20 +622,20 @@
               "away_wins": 2
             },
             "vote_rates": {
-              "p_H": 0.167,
-              "p_D": 0.2951,
-              "p_A": 0.5379,
+              "p_H": 0.2599,
+              "p_D": 0.2438,
+              "p_A": 0.4963,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "A",
           "vote_rates": {
-            "p_H": 0.167,
-            "p_D": 0.2951,
-            "p_A": 0.5379,
+            "p_H": 0.2599,
+            "p_D": 0.2438,
+            "p_A": 0.4963,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "中",
@@ -659,7 +659,7 @@
           "home": "ベガルタ仙台",
           "away": "湘南ベルマーレ",
           "stats": {
-            "p_H": 0.5568,
+            "p_H": 0.5567,
             "p_D": 0.2293,
             "p_A": 0.2139,
             "pick": "H",
@@ -673,20 +673,20 @@
               "away_wins": 2
             },
             "vote_rates": {
-              "p_H": 0.6516,
-              "p_D": 0.209,
-              "p_A": 0.1394,
+              "p_H": 0.5063,
+              "p_D": 0.2374,
+              "p_A": 0.2563,
               "source": "toto_official_vote_rate",
-              "captured_at": "2026-11-28T10:30:45+09:00"
+              "captured_at": "2026-11-29T10:30:20+09:00"
             }
           },
           "market_pick": "H",
           "vote_rates": {
-            "p_H": 0.6516,
-            "p_D": 0.209,
-            "p_A": 0.1394,
+            "p_H": 0.5063,
+            "p_D": 0.2374,
+            "p_A": 0.2563,
             "source": "toto_official_vote_rate",
-            "captured_at": "2026-11-28T10:30:45+09:00"
+            "captured_at": "2026-11-29T10:30:20+09:00"
           },
           "gemini_pick": "H",
           "gemini_confidence": "中",
@@ -712,7 +712,7 @@
       "payout_detail": null,
       "deadline": "2026-12-05 12:50",
       "result_date": "2026-12-05",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -749,13 +749,13 @@
           "home": "ジェフユナイテッド千葉",
           "away": "鹿島アントラーズ",
           "stats": {
-            "p_H": 0.3041,
-            "p_D": 0.2443,
-            "p_A": 0.4516,
+            "p_H": 0.2891,
+            "p_D": 0.2402,
+            "p_A": 0.4707,
             "pick": "A",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1566.5,
-            "elo_away": 1693.7,
+            "elo_home": 1561.3,
+            "elo_away": 1688.8,
             "h2h": {
               "games": 0,
               "home_wins": 0,
@@ -788,12 +788,12 @@
           "home": "浦和レッズ",
           "away": "名古屋グランパス",
           "stats": {
-            "p_H": 0.5113,
-            "p_D": 0.2341,
-            "p_A": 0.2546,
+            "p_H": 0.4932,
+            "p_D": 0.2408,
+            "p_A": 0.2661,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1626.5,
+            "elo_home": 1615.9,
             "elo_away": 1560.9,
             "h2h": {
               "games": 5,
@@ -827,13 +827,13 @@
           "home": "東京ヴェルディ",
           "away": "京都サンガF.C.",
           "stats": {
-            "p_H": 0.2331,
-            "p_D": 0.2713,
-            "p_A": 0.4956,
+            "p_H": 0.224,
+            "p_D": 0.2626,
+            "p_A": 0.5134,
             "pick": "A",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1547.7,
-            "elo_away": 1643.3,
+            "elo_away": 1649.9,
             "h2h": {
               "games": 5,
               "home_wins": 1,
@@ -866,12 +866,12 @@
           "home": "セレッソ大阪",
           "away": "水戸ホーリーホック",
           "stats": {
-            "p_H": 0.4465,
-            "p_D": 0.2381,
-            "p_A": 0.3154,
+            "p_H": 0.418,
+            "p_D": 0.2399,
+            "p_A": 0.3422,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1582.6,
+            "elo_home": 1576.0,
             "elo_away": 1548.1,
             "h2h": {
               "games": 0,
@@ -905,13 +905,13 @@
           "home": "Ｖ・ファーレン長崎",
           "away": "清水エスパルス",
           "stats": {
-            "p_H": 0.6017,
-            "p_D": 0.2168,
-            "p_A": 0.1815,
+            "p_H": 0.5942,
+            "p_D": 0.2181,
+            "p_A": 0.1877,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1590.8,
-            "elo_away": 1539.9,
+            "elo_away": 1550.5,
             "h2h": {
               "games": 5,
               "home_wins": 1,
@@ -946,7 +946,7 @@
       "payout_detail": null,
       "deadline": "2026-12-05 13:50",
       "result_date": "2026-12-06",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -983,13 +983,13 @@
           "home": "サンフレッチェ広島",
           "away": "ヴィッセル神戸",
           "stats": {
-            "p_H": 0.4875,
-            "p_D": 0.2717,
-            "p_A": 0.2408,
+            "p_H": 0.4705,
+            "p_D": 0.2675,
+            "p_A": 0.262,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1718.7,
-            "elo_away": 1687.1,
+            "elo_home": 1710.2,
+            "elo_away": 1692.2,
             "h2h": {
               "games": 5,
               "home_wins": 1,
@@ -1061,12 +1061,12 @@
           "home": "柏レイソル",
           "away": "アビスパ福岡",
           "stats": {
-            "p_H": 0.6917,
-            "p_D": 0.1575,
-            "p_A": 0.1508,
+            "p_H": 0.7052,
+            "p_D": 0.151,
+            "p_A": 0.1438,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
-            "elo_home": 1704.9,
+            "elo_home": 1713.4,
             "elo_away": 1502.8,
             "h2h": {
               "games": 5,
@@ -1100,13 +1100,13 @@
           "home": "ＦＣ町田ゼルビア",
           "away": "ファジアーノ岡山",
           "stats": {
-            "p_H": 0.6578,
-            "p_D": 0.1915,
-            "p_A": 0.1507,
+            "p_H": 0.6703,
+            "p_D": 0.1837,
+            "p_A": 0.146,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1684.3,
-            "elo_away": 1572.2,
+            "elo_away": 1577.1,
             "h2h": {
               "games": 5,
               "home_wins": 2,
@@ -1180,32 +1180,32 @@
       "payout_detail": null,
       "deadline": "2026-11-28 13:50",
       "result_date": "2026-11-29",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         }
       },
       "matches": [
@@ -1258,7 +1258,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでHが60%超と明確優位。ELO差とホーム優位も支持",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-2",
@@ -1309,7 +1309,7 @@
           "grok_pick": "A",
           "grok_confidence": "低",
           "grok_reasoning": "stats_modelがA最高でELO僅差広島優位。H2Hもアウェイ寄り",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-3",
@@ -1321,7 +1321,7 @@
           "stats": {
             "p_H": 0.3294,
             "p_D": 0.2694,
-            "p_A": 0.4013,
+            "p_A": 0.4012,
             "pick": "A",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1635.5,
@@ -1421,7 +1421,7 @@
           "home": "名古屋グランパス",
           "away": "アビスパ福岡",
           "stats": {
-            "p_H": 0.4377,
+            "p_H": 0.4376,
             "p_D": 0.2718,
             "p_A": 0.2905,
             "pick": "H",
@@ -1513,7 +1513,7 @@
           "grok_pick": "A",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelがA最高でELOも浦和優位。投票もA優勢のためアウェイ寄り",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-7",
@@ -1564,7 +1564,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでH約69%と突出。ELO差大きくホーム鹿島優勢",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1675-8",
@@ -1615,7 +1615,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelはH約49%で最高。ELO差とホーム神戸を優先",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-9",
@@ -1626,7 +1626,7 @@
           "away": "東京ヴェルディ",
           "stats": {
             "p_H": 0.6945,
-            "p_D": 0.1918,
+            "p_D": 0.1919,
             "p_A": 0.1136,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
@@ -1676,7 +1676,7 @@
           "home": "川崎フロンターレ",
           "away": "ガンバ大阪",
           "stats": {
-            "p_H": 0.5422,
+            "p_H": 0.5421,
             "p_D": 0.1718,
             "p_A": 0.2861,
             "pick": "H",
@@ -1727,7 +1727,7 @@
           "home": "ヴァンラーレ八戸",
           "away": "藤枝ＭＹＦＣ",
           "stats": {
-            "p_H": 0.4051,
+            "p_H": 0.405,
             "p_D": 0.3291,
             "p_A": 0.2659,
             "pick": "H",
@@ -1778,8 +1778,8 @@
           "home": "テゲバジャーロ宮崎",
           "away": "サガン鳥栖",
           "stats": {
-            "p_H": 0.5438,
-            "p_D": 0.2172,
+            "p_H": 0.5437,
+            "p_D": 0.2173,
             "p_A": 0.239,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
@@ -1882,32 +1882,32 @@
       "payout_detail": null,
       "deadline": "2026-11-28 13:50",
       "result_date": "2026-11-29",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
-          "n": 0,
-          "hits": 0
+          "n": 2,
+          "hits": 1
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 2,
+          "hits": 1
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 2,
+          "hits": 1
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 2,
+          "hits": 2
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 2,
+          "hits": 1
         }
       },
       "matches": [
@@ -1948,7 +1948,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでHが60%超と明確優位。ELO差とホーム優位も支持",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-2",
@@ -1987,7 +1987,7 @@
           "grok_pick": "A",
           "grok_confidence": "低",
           "grok_reasoning": "stats_modelがA最高でELO僅差広島優位。H2Hもアウェイ寄り",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-3",
@@ -1999,7 +1999,7 @@
           "stats": {
             "p_H": 0.3294,
             "p_D": 0.2694,
-            "p_A": 0.4013,
+            "p_A": 0.4012,
             "pick": "A",
             "method": "poisson_elo_h2h_v2",
             "elo_home": 1635.5,
@@ -2075,7 +2075,7 @@
           "home": "名古屋グランパス",
           "away": "アビスパ福岡",
           "stats": {
-            "p_H": 0.4377,
+            "p_H": 0.4376,
             "p_D": 0.2718,
             "p_A": 0.2905,
             "pick": "H",
@@ -2116,32 +2116,32 @@
       "payout_detail": null,
       "deadline": "2026-11-28 13:50",
       "result_date": "2026-11-29",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
-          "n": 0,
-          "hits": 0
+          "n": 3,
+          "hits": 1
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 3,
+          "hits": 1
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 3,
+          "hits": 1
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 3,
+          "hits": 1
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 3,
+          "hits": 1
         }
       },
       "matches": [
@@ -2182,7 +2182,7 @@
           "grok_pick": "A",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelがA最高でELOも浦和優位。投票もA優勢のためアウェイ寄り",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-7",
@@ -2221,7 +2221,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでH約69%と突出。ELO差大きくホーム鹿島優勢",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1675-8",
@@ -2260,7 +2260,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelはH約49%で最高。ELO差とホーム神戸を優先",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1675-9",
@@ -2271,7 +2271,7 @@
           "away": "東京ヴェルディ",
           "stats": {
             "p_H": 0.6945,
-            "p_D": 0.1918,
+            "p_D": 0.1919,
             "p_A": 0.1136,
             "pick": "H",
             "method": "poisson_elo_h2h_v2",
@@ -2309,7 +2309,7 @@
           "home": "川崎フロンターレ",
           "away": "ガンバ大阪",
           "stats": {
-            "p_H": 0.5422,
+            "p_H": 0.5421,
             "p_D": 0.1718,
             "p_A": 0.2861,
             "pick": "H",
@@ -2366,7 +2366,7 @@
       ],
       "deadline": "2026-11-25 18:50",
       "result_date": "2026-11-25",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -3074,7 +3074,7 @@
       ],
       "deadline": "2026-11-25 18:50",
       "result_date": "2026-11-25",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -3314,7 +3314,7 @@
       ],
       "deadline": "2026-11-25 18:50",
       "result_date": "2026-11-25",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -3564,7 +3564,7 @@
       ],
       "deadline": "2026-11-21 13:50",
       "result_date": "2026-11-21",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -4272,7 +4272,7 @@
       ],
       "deadline": "2026-11-21 13:50",
       "result_date": "2026-11-21",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -4512,7 +4512,7 @@
       ],
       "deadline": "2026-11-21 13:50",
       "result_date": "2026-11-21",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -4762,7 +4762,7 @@
       ],
       "deadline": "2026-11-14 13:50",
       "result_date": "2026-11-15",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -5470,7 +5470,7 @@
       ],
       "deadline": "2026-11-14 13:50",
       "result_date": "2026-11-15",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -5710,7 +5710,7 @@
       ],
       "deadline": "2026-11-14 13:50",
       "result_date": "2026-11-15",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -5960,7 +5960,7 @@
       ],
       "deadline": "2026-11-07 12:50",
       "result_date": "2026-11-08",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -6668,7 +6668,7 @@
       ],
       "deadline": "2026-11-07 12:50",
       "result_date": "2026-11-07",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -6908,7 +6908,7 @@
       ],
       "deadline": "2026-11-07 13:50",
       "result_date": "2026-11-08",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -7158,7 +7158,7 @@
       ],
       "deadline": "2026-11-03 13:45",
       "result_date": "2026-11-03",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -7710,7 +7710,7 @@
       ],
       "deadline": "2026-11-03 13:45",
       "result_date": "2026-11-03",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -7950,7 +7950,7 @@
       ],
       "deadline": "2026-11-03 13:50",
       "result_date": "2026-11-03",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -8200,7 +8200,7 @@
       ],
       "deadline": "2026-10-31 13:50",
       "result_date": "2026-11-01",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -8752,7 +8752,7 @@
       ],
       "deadline": "2026-10-31 13:50",
       "result_date": "2026-10-31",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -8992,7 +8992,7 @@
       ],
       "deadline": "2026-10-31 13:50",
       "result_date": "2026-11-01",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -9242,7 +9242,7 @@
       ],
       "deadline": "2026-10-24 13:50",
       "result_date": "2026-10-25",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -9794,7 +9794,7 @@
       ],
       "deadline": "2026-10-24 13:50",
       "result_date": "2026-10-25",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -10034,7 +10034,7 @@
       ],
       "deadline": "2026-10-24 14:50",
       "result_date": "2026-10-25",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -10284,7 +10284,7 @@
       ],
       "deadline": "2026-10-10 13:50",
       "result_date": "2026-10-11",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -10836,7 +10836,7 @@
       ],
       "deadline": "2026-10-10 13:50",
       "result_date": "2026-10-11",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -11076,7 +11076,7 @@
       ],
       "deadline": "2026-10-10 13:50",
       "result_date": "2026-10-11",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -11316,7 +11316,7 @@
       ],
       "deadline": "2026-10-07 18:20",
       "result_date": "2026-10-07",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -11556,7 +11556,7 @@
       ],
       "deadline": "2026-10-07 17:50",
       "result_date": "2026-10-07",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -11806,7 +11806,7 @@
       ],
       "deadline": "2026-10-03 13:50",
       "result_date": "2026-10-04",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -12358,7 +12358,7 @@
       ],
       "deadline": "2026-10-03 13:50",
       "result_date": "2026-10-03",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -12598,7 +12598,7 @@
       ],
       "deadline": "2026-10-03 13:50",
       "result_date": "2026-10-04",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -12838,7 +12838,7 @@
       ],
       "deadline": "2026-09-23 16:50",
       "result_date": "2026-09-23",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -13088,7 +13088,7 @@
       ],
       "deadline": "2026-09-19 17:50",
       "result_date": "2026-09-20",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -13640,7 +13640,7 @@
       ],
       "deadline": "2026-09-19 17:50",
       "result_date": "2026-09-19",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -13880,7 +13880,7 @@
       ],
       "deadline": "2026-09-19 18:20",
       "result_date": "2026-09-20",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14130,7 +14130,7 @@
       ],
       "deadline": "2026-09-12 17:50",
       "result_date": "2026-09-13",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14682,7 +14682,7 @@
       ],
       "deadline": "2026-09-12 17:50",
       "result_date": "2026-09-12",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14922,7 +14922,7 @@
       ],
       "deadline": "2026-09-12 17:50",
       "result_date": "2026-09-13",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -15162,7 +15162,7 @@
       ],
       "deadline": "2026-09-09 18:20",
       "result_date": "2026-09-09",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -15412,7 +15412,7 @@
       ],
       "deadline": "2026-09-05 18:50",
       "result_date": "2026-09-06",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -15964,7 +15964,7 @@
       ],
       "deadline": "2026-09-05 18:50",
       "result_date": "2026-09-06",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -16204,7 +16204,7 @@
       ],
       "deadline": "2026-09-05 18:50",
       "result_date": "2026-09-06",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -16454,7 +16454,7 @@
       ],
       "deadline": "2026-09-02 18:50",
       "result_date": "2026-09-02",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -17006,7 +17006,7 @@
       ],
       "deadline": "2026-09-02 18:50",
       "result_date": "2026-09-02",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -17246,7 +17246,7 @@
       ],
       "deadline": "2026-09-02 18:50",
       "result_date": "2026-09-02",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -17496,7 +17496,7 @@
       ],
       "deadline": "2026-08-29 17:50",
       "result_date": "2026-08-29",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -18048,7 +18048,7 @@
       ],
       "deadline": "2026-08-29 17:50",
       "result_date": "2026-08-29",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -18288,7 +18288,7 @@
       ],
       "deadline": "2026-08-29 17:50",
       "result_date": "2026-08-29",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -18538,7 +18538,7 @@
       ],
       "deadline": "2026-08-22 14:50",
       "result_date": "2026-08-22",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -19090,7 +19090,7 @@
       ],
       "deadline": "2026-08-22 17:50",
       "result_date": "2026-08-22",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -19330,7 +19330,7 @@
       ],
       "deadline": "2026-08-22 14:50",
       "result_date": "2026-08-22",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -19580,7 +19580,7 @@
       ],
       "deadline": "2026-08-15 17:50",
       "result_date": "2026-08-15",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": false,
       "has_codex": true,
       "has_claude": false,
@@ -20132,7 +20132,7 @@
       ],
       "deadline": "2026-08-15 17:50",
       "result_date": "2026-08-15",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": false,
       "has_codex": true,
       "has_claude": false,
@@ -20372,7 +20372,7 @@
       ],
       "deadline": "2026-08-15 17:50",
       "result_date": "2026-08-15",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": false,
       "has_codex": true,
       "has_claude": false,
@@ -20622,7 +20622,7 @@
       ],
       "deadline": "2026-06-25 19:00",
       "result_date": "2026-06-28",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -20979,7 +20979,7 @@
       ],
       "deadline": "2026-06-25 19:00",
       "result_date": "2026-06-28",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -21144,7 +21144,7 @@
       ],
       "deadline": "2026-06-25 19:00",
       "result_date": "2026-06-28",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -21319,7 +21319,7 @@
       ],
       "deadline": "2026-06-20 19:00",
       "result_date": "2026-06-24",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -21676,7 +21676,7 @@
       ],
       "deadline": "2026-06-20 19:00",
       "result_date": "2026-06-24",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -21841,7 +21841,7 @@
       ],
       "deadline": "2026-06-20 19:00",
       "result_date": "2026-06-24",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -22016,7 +22016,7 @@
       ],
       "deadline": "2026-06-16 19:00",
       "result_date": "2026-06-20",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -22373,7 +22373,7 @@
       ],
       "deadline": "2026-06-16 19:00",
       "result_date": "2026-06-20",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -22538,7 +22538,7 @@
       ],
       "deadline": "2026-06-16 19:00",
       "result_date": "2026-06-20",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -22713,7 +22713,7 @@
       ],
       "deadline": "2026-06-12 19:00",
       "result_date": "2026-06-16",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -23070,7 +23070,7 @@
       ],
       "deadline": "2026-06-12 19:00",
       "result_date": "2026-06-16",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -23235,7 +23235,7 @@
       ],
       "deadline": "2026-06-12 19:00",
       "result_date": "2026-06-16",
-      "generated_date": "2026-11-28",
+      "generated_date": "2026-11-29",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
