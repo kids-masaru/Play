@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27 21:58:03",
+  "generated_at": "2026-11-28 22:16:46",
   "metric": "CLV_pp (closing implied prob - morning implied prob, normalized)",
   "min_races_active": 30,
   "sources": {
@@ -10,42 +10,42 @@
     "claude": {
       "label": "Claude",
       "status": "active",
-      "graded_races": 922,
-      "picks": 4603,
-      "avg_clv_pp": 1.711,
+      "graded_races": 933,
+      "picks": 4658,
+      "avg_clv_pp": 1.713,
       "positive_rate_pct": 66.1
     },
     "claude_playbook": {
       "label": "claude_playbook",
       "status": "active",
-      "graded_races": 635,
-      "picks": 3175,
-      "avg_clv_pp": 1.569,
-      "positive_rate_pct": 64.7
+      "graded_races": 646,
+      "picks": 3230,
+      "avg_clv_pp": 1.573,
+      "positive_rate_pct": 64.9
     },
     "codex": {
       "label": "Codex",
       "status": "active",
-      "graded_races": 1193,
-      "picks": 5949,
-      "avg_clv_pp": 1.409,
-      "positive_rate_pct": 63.4
+      "graded_races": 1204,
+      "picks": 6004,
+      "avg_clv_pp": 1.412,
+      "positive_rate_pct": 63.5
     },
     "codex_playbook": {
       "label": "codex_playbook",
       "status": "active",
-      "graded_races": 729,
-      "picks": 3644,
-      "avg_clv_pp": 1.39,
-      "positive_rate_pct": 62.3
+      "graded_races": 740,
+      "picks": 3699,
+      "avg_clv_pp": 1.396,
+      "positive_rate_pct": 62.6
     },
     "gemini": {
       "label": "Gemini",
       "status": "active",
-      "graded_races": 56,
-      "picks": 80,
-      "avg_clv_pp": -3.399,
-      "positive_rate_pct": 51.2
+      "graded_races": 57,
+      "picks": 81,
+      "avg_clv_pp": -3.401,
+      "positive_rate_pct": 50.6
     },
     "gemma": {
       "label": "Gemma弟子",
@@ -58,10 +58,10 @@
     "gemma_claude": {
       "label": "Qwen弟子(Claude先生)",
       "status": "active",
-      "graded_races": 779,
-      "picks": 1176,
-      "avg_clv_pp": 1.223,
-      "positive_rate_pct": 61.4
+      "graded_races": 788,
+      "picks": 1190,
+      "avg_clv_pp": 1.213,
+      "positive_rate_pct": 61.3
     },
     "gemma_ft_playbook": {
       "label": "gemma_ft_playbook",
@@ -74,34 +74,34 @@
     "gemma_grok_x": {
       "label": "Qwen弟子(Grok+X先生)",
       "status": "active",
-      "graded_races": 928,
-      "picks": 2584,
-      "avg_clv_pp": 0.971,
-      "positive_rate_pct": 56.4
+      "graded_races": 939,
+      "picks": 2615,
+      "avg_clv_pp": 0.972,
+      "positive_rate_pct": 56.6
     },
     "grok": {
       "label": "Grok",
       "status": "active",
-      "graded_races": 1192,
-      "picks": 6419,
-      "avg_clv_pp": 1.174,
-      "positive_rate_pct": 63.1
+      "graded_races": 1203,
+      "picks": 6480,
+      "avg_clv_pp": 1.18,
+      "positive_rate_pct": 63.2
     },
     "qwen_claude_playbook": {
       "label": "qwen_claude_playbook",
       "status": "active",
-      "graded_races": 729,
-      "picks": 3637,
+      "graded_races": 740,
+      "picks": 3692,
       "avg_clv_pp": 1.506,
       "positive_rate_pct": 65.9
     },
     "qwen_grok_x_playbook": {
       "label": "qwen_grok_x_playbook",
       "status": "active",
-      "graded_races": 730,
-      "picks": 3637,
-      "avg_clv_pp": 1.444,
-      "positive_rate_pct": 64.5
+      "graded_races": 741,
+      "picks": 3692,
+      "avg_clv_pp": 1.45,
+      "positive_rate_pct": 64.7
     }
   }
 }
