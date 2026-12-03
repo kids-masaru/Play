@@ -6,7 +6,7 @@
   "payout_detail": null,
   "deadline": "2026-12-05 12:50",
   "result_date": "2026-12-06",
-  "generated_date": "2026-12-02",
+  "generated_date": "2026-12-03",
   "has_gemini": true,
   "has_codex": true,
   "has_claude": true,
@@ -57,20 +57,20 @@
           "away_wins": 0
         },
         "vote_rates": {
-          "p_H": 0.1239,
-          "p_D": 0.1352,
-          "p_A": 0.7409,
+          "p_H": 0.1213,
+          "p_D": 0.1356,
+          "p_A": 0.7431,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.1239,
-        "p_D": 0.1352,
-        "p_A": 0.7409,
+        "p_H": 0.1213,
+        "p_D": 0.1356,
+        "p_A": 0.7431,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "A",
       "gemini_confidence": "中",
@@ -108,20 +108,20 @@
           "away_wins": 1
         },
         "vote_rates": {
-          "p_H": 0.5255,
-          "p_D": 0.2418,
-          "p_A": 0.2327,
+          "p_H": 0.5275,
+          "p_D": 0.2391,
+          "p_A": 0.2334,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "H",
       "vote_rates": {
-        "p_H": 0.5255,
-        "p_D": 0.2418,
-        "p_A": 0.2327,
+        "p_H": 0.5275,
+        "p_D": 0.2391,
+        "p_A": 0.2334,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "高",
@@ -159,20 +159,20 @@
           "away_wins": 2
         },
         "vote_rates": {
-          "p_H": 0.1692,
-          "p_D": 0.2048,
-          "p_A": 0.626,
+          "p_H": 0.1721,
+          "p_D": 0.1979,
+          "p_A": 0.63,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.1692,
-        "p_D": 0.2048,
-        "p_A": 0.626,
+        "p_H": 0.1721,
+        "p_D": 0.1979,
+        "p_A": 0.63,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "A",
       "gemini_confidence": "中",
@@ -210,20 +210,20 @@
           "away_wins": 0
         },
         "vote_rates": {
-          "p_H": 0.5526,
-          "p_D": 0.2211,
-          "p_A": 0.2263,
+          "p_H": 0.5515,
+          "p_D": 0.2172,
+          "p_A": 0.2313,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "H",
       "vote_rates": {
-        "p_H": 0.5526,
-        "p_D": 0.2211,
-        "p_A": 0.2263,
+        "p_H": 0.5515,
+        "p_D": 0.2172,
+        "p_A": 0.2313,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "中",
@@ -261,20 +261,20 @@
           "away_wins": 1
         },
         "vote_rates": {
-          "p_H": 0.3212,
-          "p_D": 0.2677,
-          "p_A": 0.4111,
+          "p_H": 0.3203,
+          "p_D": 0.2717,
+          "p_A": 0.408,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.3212,
-        "p_D": 0.2677,
-        "p_A": 0.4111,
+        "p_H": 0.3203,
+        "p_D": 0.2717,
+        "p_A": 0.408,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "高",
@@ -312,20 +312,20 @@
           "away_wins": 3
         },
         "vote_rates": {
-          "p_H": 0.4485,
-          "p_D": 0.2583,
-          "p_A": 0.2932,
+          "p_H": 0.4531,
+          "p_D": 0.2595,
+          "p_A": 0.2874,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "H",
       "vote_rates": {
-        "p_H": 0.4485,
-        "p_D": 0.2583,
-        "p_A": 0.2932,
+        "p_H": 0.4531,
+        "p_D": 0.2595,
+        "p_A": 0.2874,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "中",
@@ -363,20 +363,20 @@
           "away_wins": 3
         },
         "vote_rates": {
-          "p_H": 0.2085,
-          "p_D": 0.1971,
-          "p_A": 0.5944,
+          "p_H": 0.2059,
+          "p_D": 0.1942,
+          "p_A": 0.5999,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.2085,
-        "p_D": 0.1971,
-        "p_A": 0.5944,
+        "p_H": 0.2059,
+        "p_D": 0.1942,
+        "p_A": 0.5999,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "A",
       "gemini_confidence": "中",
@@ -414,20 +414,20 @@
           "away_wins": 3
         },
         "vote_rates": {
-          "p_H": 0.8454,
-          "p_D": 0.0794,
-          "p_A": 0.0752,
+          "p_H": 0.8503,
+          "p_D": 0.0787,
+          "p_A": 0.071,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "H",
       "vote_rates": {
-        "p_H": 0.8454,
-        "p_D": 0.0794,
-        "p_A": 0.0752,
+        "p_H": 0.8503,
+        "p_D": 0.0787,
+        "p_A": 0.071,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "高",
@@ -465,20 +465,20 @@
           "away_wins": 1
         },
         "vote_rates": {
-          "p_H": 0.7113,
-          "p_D": 0.1859,
-          "p_A": 0.1028,
+          "p_H": 0.7059,
+          "p_D": 0.1942,
+          "p_A": 0.0999,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "H",
       "vote_rates": {
-        "p_H": 0.7113,
-        "p_D": 0.1859,
-        "p_A": 0.1028,
+        "p_H": 0.7059,
+        "p_D": 0.1942,
+        "p_A": 0.0999,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "高",
@@ -516,20 +516,20 @@
           "away_wins": 3
         },
         "vote_rates": {
-          "p_H": 0.2641,
-          "p_D": 0.1998,
-          "p_A": 0.5361,
+          "p_H": 0.2515,
+          "p_D": 0.1974,
+          "p_A": 0.5511,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.2641,
-        "p_D": 0.1998,
-        "p_A": 0.5361,
+        "p_H": 0.2515,
+        "p_D": 0.1974,
+        "p_A": 0.5511,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "中",
@@ -567,20 +567,20 @@
           "away_wins": 1
         },
         "vote_rates": {
-          "p_H": 0.3002,
-          "p_D": 0.308,
-          "p_A": 0.3918,
+          "p_H": 0.301,
+          "p_D": 0.3054,
+          "p_A": 0.3936,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.3002,
-        "p_D": 0.308,
-        "p_A": 0.3918,
+        "p_H": 0.301,
+        "p_D": 0.3054,
+        "p_A": 0.3936,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "低",
@@ -618,20 +618,20 @@
           "away_wins": 2
         },
         "vote_rates": {
-          "p_H": 0.2323,
-          "p_D": 0.1979,
-          "p_A": 0.5698,
+          "p_H": 0.2318,
+          "p_D": 0.2031,
+          "p_A": 0.5651,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "A",
       "vote_rates": {
-        "p_H": 0.2323,
-        "p_D": 0.1979,
-        "p_A": 0.5698,
+        "p_H": 0.2318,
+        "p_D": 0.2031,
+        "p_A": 0.5651,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "中",
@@ -669,20 +669,20 @@
           "away_wins": 2
         },
         "vote_rates": {
-          "p_H": 0.673,
-          "p_D": 0.1766,
-          "p_A": 0.1504,
+          "p_H": 0.6865,
+          "p_D": 0.1709,
+          "p_A": 0.1426,
           "source": "toto_official_vote_rate",
-          "captured_at": "2026-12-02T10:30:40+09:00"
+          "captured_at": "2026-12-03T10:30:28+09:00"
         }
       },
       "market_pick": "H",
       "vote_rates": {
-        "p_H": 0.673,
-        "p_D": 0.1766,
-        "p_A": 0.1504,
+        "p_H": 0.6865,
+        "p_D": 0.1709,
+        "p_A": 0.1426,
         "source": "toto_official_vote_rate",
-        "captured_at": "2026-12-02T10:30:40+09:00"
+        "captured_at": "2026-12-03T10:30:28+09:00"
       },
       "gemini_pick": "H",
       "gemini_confidence": "中",
