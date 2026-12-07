@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06 10:26:09",
-  "target_date": "2026-12-06",
+  "generated_at": "2026-12-07 09:36:33",
+  "target_date": "2026-12-07",
   "strategy_version": "feedback_v2_model_isolated",
-  "leakage_guard": "Only races dated before 2026-12-06 were used.",
-  "historical_results_used": 39366,
+  "leakage_guard": "Only races dated before 2026-12-07 were used.",
+  "historical_results_used": 39521,
   "global_baseline": {
-    "sample_count": 39366,
+    "sample_count": 39521,
     "winner_lane_rates_pct": {
       "1": 54.8,
       "2": 14.0,
@@ -18,27 +18,27 @@
     "top_results": [
       {
         "combo": "1-2-3",
-        "count": 2866,
+        "count": 2877,
         "rate_pct": 7.3
       },
       {
         "combo": "1-3-2",
-        "count": 2137,
+        "count": 2147,
         "rate_pct": 5.4
       },
       {
         "combo": "1-2-4",
-        "count": 2016,
+        "count": 2022,
         "rate_pct": 5.1
       },
       {
         "combo": "1-3-4",
-        "count": 1699,
+        "count": 1708,
         "rate_pct": 4.3
       },
       {
         "combo": "1-2-5",
-        "count": 1429,
+        "count": 1433,
         "rate_pct": 3.6
       }
     ]
@@ -47,303 +47,159 @@
   "model_feedback": {
     "model_key": "claude",
     "model_label": "Claude",
-    "settled_count": 1249,
+    "settled_count": 1268,
     "status": "established",
     "all_time": {
-      "races": 1249,
-      "hits": 493,
-      "hit_rate_pct": 39.5,
-      "roi_pct": 73.1
+      "races": 1268,
+      "hits": 502,
+      "hit_rate_pct": 39.6,
+      "roi_pct": 73.2
     },
     "recent_50": {
       "races": 50,
-      "hits": 22,
-      "hit_rate_pct": 44.0,
-      "roi_pct": 87.0
+      "hits": 20,
+      "hit_rate_pct": 40.0,
+      "roi_pct": 77.1
     },
     "strategy_comparison": {
       "feedback_v2_model_isolated": {
-        "races": 1249,
-        "hits": 493,
-        "hit_rate_pct": 39.5,
-        "roi_pct": 73.1
+        "races": 1268,
+        "hits": 502,
+        "hit_rate_pct": 39.6,
+        "roi_pct": 73.2
       }
     },
     "actual_winner_not_covered_by_lane": {
-      "1": 4,
-      "2": 69,
-      "3": 66,
+      "1": 5,
+      "2": 72,
+      "3": 67,
       "4": 56,
-      "5": 44,
-      "6": 22
+      "5": 45,
+      "6": 23
     },
     "recent_results": [
       {
-        "race_id": "20261205_若松_9",
+        "race_id": "20261206_蒲郡_12",
         "predicted": [
           "1-4-2",
           "1-2-4",
+          "4-1-2",
           "1-4-3",
-          "1-2-3",
-          "1-3-4"
+          "1-2-3"
         ],
-        "actual": "1-5-2",
-        "hit": false
+        "actual": "1-4-2",
+        "hit": true
       },
       {
-        "race_id": "20261205_福岡_12",
+        "race_id": "20261206_福岡_1",
         "predicted": [
-          "1-3-4",
-          "1-2-3",
+          "1-3-2",
           "1-3-6",
-          "1-4-3",
-          "1-6-3"
+          "1-6-3",
+          "1-3-4",
+          "1-2-3"
         ],
-        "actual": "1-5-3",
+        "actual": "6-2-3",
         "hit": false
       },
       {
-        "race_id": "20261205_福岡_1",
+        "race_id": "20261206_江戸川_8",
+        "predicted": [
+          "1-4-2",
+          "1-4-3",
+          "1-2-4",
+          "4-1-2",
+          "1-4-5"
+        ],
+        "actual": "3-5-1",
+        "hit": false
+      },
+      {
+        "race_id": "20261206_江戸川_10",
+        "predicted": [
+          "1-5-6",
+          "1-6-5",
+          "1-2-5",
+          "1-5-2",
+          "1-6-2"
+        ],
+        "actual": "1-2-5",
+        "hit": true
+      },
+      {
+        "race_id": "20261206_戸田_9",
         "predicted": [
           "1-3-4",
-          "1-2-3",
-          "1-4-2",
-          "1-3-5",
-          "1-4-3"
-        ],
-        "actual": "1-3-2",
-        "hit": false
-      },
-      {
-        "race_id": "20261205_江戸川_6",
-        "predicted": [
-          "3-2-5",
-          "1-2-3",
-          "2-3-6",
-          "3-1-2",
-          "6-1-3"
-        ],
-        "actual": "3-2-6",
-        "hit": false
-      },
-      {
-        "race_id": "20261205_江戸川_10",
-        "predicted": [
+          "1-4-3",
           "1-2-3",
           "1-3-2",
-          "1-2-6",
-          "1-2-4",
-          "4-1-5"
+          "1-4-6"
         ],
-        "actual": "2-3-6",
+        "actual": "5-2-4",
         "hit": false
       }
     ],
     "recent_misses": [
       {
-        "race_id": "20261205_若松_9",
+        "race_id": "20261206_福岡_1",
         "predicted": [
-          "1-4-2",
-          "1-2-4",
-          "1-4-3",
-          "1-2-3",
-          "1-3-4"
-        ],
-        "actual": "1-5-2"
-      },
-      {
-        "race_id": "20261205_福岡_12",
-        "predicted": [
-          "1-3-4",
-          "1-2-3",
+          "1-3-2",
           "1-3-6",
-          "1-4-3",
-          "1-6-3"
+          "1-6-3",
+          "1-3-4",
+          "1-2-3"
         ],
-        "actual": "1-5-3"
+        "actual": "6-2-3"
       },
       {
-        "race_id": "20261205_福岡_1",
+        "race_id": "20261206_江戸川_8",
+        "predicted": [
+          "1-4-2",
+          "1-4-3",
+          "1-2-4",
+          "4-1-2",
+          "1-4-5"
+        ],
+        "actual": "3-5-1"
+      },
+      {
+        "race_id": "20261206_戸田_9",
         "predicted": [
           "1-3-4",
-          "1-2-3",
-          "1-4-2",
-          "1-3-5",
-          "1-4-3"
-        ],
-        "actual": "1-3-2"
-      },
-      {
-        "race_id": "20261205_江戸川_6",
-        "predicted": [
-          "3-2-5",
-          "1-2-3",
-          "2-3-6",
-          "3-1-2",
-          "6-1-3"
-        ],
-        "actual": "3-2-6"
-      },
-      {
-        "race_id": "20261205_江戸川_10",
-        "predicted": [
+          "1-4-3",
           "1-2-3",
           "1-3-2",
-          "1-2-6",
-          "1-2-4",
-          "4-1-5"
+          "1-4-6"
         ],
-        "actual": "2-3-6"
+        "actual": "5-2-4"
+      },
+      {
+        "race_id": "20261206_戸田_7",
+        "predicted": [
+          "1-3-4",
+          "1-4-3",
+          "1-6-3",
+          "1-3-6",
+          "1-2-3"
+        ],
+        "actual": "1-3-5"
+      },
+      {
+        "race_id": "20261206_戸田_2",
+        "predicted": [
+          "1-3-2",
+          "1-2-3",
+          "1-6-3",
+          "1-3-4",
+          "1-2-6"
+        ],
+        "actual": "2-6-1"
       }
     ],
     "caution": "直近50件と全期間の両方を確認し、短期変動へ過剰反応しない。"
   },
   "races": {
-    "20261206_戸田_9": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 66.7,
-        "2": 10.0,
-        "3": 8.3,
-        "4": 6.7,
-        "5": 3.3,
-        "6": 5.0
-      },
-      "lane1_top3_rate_pct": 90.0,
-      "top_results": [
-        {
-          "combo": "1-2-3",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-2-5",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-3-4",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-3-5",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-12-05",
-          "venue": "戸田",
-          "r": 11,
-          "lane1_strength": "strong",
-          "actual_result": "5-6-1",
-          "payout": 52770
-        },
-        {
-          "date": "2026-12-04",
-          "venue": "戸田",
-          "r": 12,
-          "lane1_strength": "strong",
-          "actual_result": "2-1-3",
-          "payout": 5370
-        },
-        {
-          "date": "2026-11-29",
-          "venue": "戸田",
-          "r": 12,
-          "lane1_strength": "strong",
-          "actual_result": "2-5-1",
-          "payout": 3500
-        }
-      ],
-      "target_profile": {
-        "race_band": "late",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_唐津_2": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 70.0,
-        "2": 11.7,
-        "3": 6.7,
-        "4": 6.7,
-        "5": 5.0,
-        "6": 0.0
-      },
-      "lane1_top3_rate_pct": 95.0,
-      "top_results": [
-        {
-          "combo": "1-3-2",
-          "count": 6,
-          "rate_pct": 10.0
-        },
-        {
-          "combo": "1-3-4",
-          "count": 6,
-          "rate_pct": 10.0
-        },
-        {
-          "combo": "1-2-3",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-4-3",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-2-4",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-12-05",
-          "venue": "唐津",
-          "r": 1,
-          "lane1_strength": "strong",
-          "actual_result": "5-6-1",
-          "payout": 5620
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "唐津",
-          "r": 3,
-          "lane1_strength": "strong",
-          "actual_result": "2-1-5",
-          "payout": 2460
-        },
-        {
-          "date": "2026-12-04",
-          "venue": "唐津",
-          "r": 1,
-          "lane1_strength": "strong",
-          "actual_result": "1-3-2",
-          "payout": 510
-        }
-      ],
-      "target_profile": {
-        "race_band": "early",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_宮島_8": {
+    "20261207_宮島_7": {
       "sample_count": 60,
       "winner_lane_rates_pct": {
         "1": 68.3,
@@ -366,11 +222,6 @@
           "rate_pct": 6.7
         },
         {
-          "combo": "1-3-4",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
           "combo": "1-3-5",
           "count": 4,
           "rate_pct": 6.7
@@ -379,9 +230,30 @@
           "combo": "1-2-3",
           "count": 4,
           "rate_pct": 6.7
+        },
+        {
+          "combo": "1-2-5",
+          "count": 3,
+          "rate_pct": 5.0
         }
       ],
       "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "宮島",
+          "r": 7,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-5",
+          "payout": 2670
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "宮島",
+          "r": 8,
+          "lane1_strength": "strong",
+          "actual_result": "1-4-6",
+          "payout": 450
+        },
         {
           "date": "2026-12-05",
           "venue": "宮島",
@@ -389,22 +261,6 @@
           "lane1_strength": "strong",
           "actual_result": "1-5-2",
           "payout": 2960
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "宮島",
-          "r": 7,
-          "lane1_strength": "strong",
-          "actual_result": "1-4-2",
-          "payout": 2990
-        },
-        {
-          "date": "2026-11-29",
-          "venue": "宮島",
-          "r": 7,
-          "lane1_strength": "strong",
-          "actual_result": "1-2-4",
-          "payout": 440
         }
       ],
       "target_profile": {
@@ -415,356 +271,68 @@
         "wave_bucket": "unknown"
       }
     },
-    "20261206_戸田_7": {
+    "20261207_宮島_2": {
       "sample_count": 60,
       "winner_lane_rates_pct": {
-        "1": 58.3,
-        "2": 6.7,
-        "3": 10.0,
-        "4": 16.7,
-        "5": 5.0,
+        "1": 88.3,
+        "2": 0.0,
+        "3": 3.3,
+        "4": 3.3,
+        "5": 1.7,
         "6": 3.3
       },
-      "lane1_top3_rate_pct": 93.3,
-      "top_results": [
-        {
-          "combo": "1-2-5",
-          "count": 6,
-          "rate_pct": 10.0
-        },
-        {
-          "combo": "1-2-3",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-6-2",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "4-1-6",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-4-2",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-12-05",
-          "venue": "戸田",
-          "r": 7,
-          "lane1_strength": "strong",
-          "actual_result": "3-2-1",
-          "payout": 12900
-        },
-        {
-          "date": "2026-12-04",
-          "venue": "戸田",
-          "r": 7,
-          "lane1_strength": "strong",
-          "actual_result": "5-6-2",
-          "payout": 27030
-        },
-        {
-          "date": "2026-12-03",
-          "venue": "戸田",
-          "r": 5,
-          "lane1_strength": "strong",
-          "actual_result": "4-5-6",
-          "payout": 4410
-        }
-      ],
-      "target_profile": {
-        "race_band": "middle",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_丸亀_12": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 75.0,
-        "2": 6.7,
-        "3": 1.7,
-        "4": 8.3,
-        "5": 5.0,
-        "6": 3.3
-      },
-      "lane1_top3_rate_pct": 91.7,
+      "lane1_top3_rate_pct": 98.3,
       "top_results": [
         {
           "combo": "1-2-3",
-          "count": 9,
-          "rate_pct": 15.0
-        },
-        {
-          "combo": "1-4-2",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-3-5",
-          "count": 5,
-          "rate_pct": 8.3
+          "count": 7,
+          "rate_pct": 11.7
         },
         {
           "combo": "1-3-2",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-12-05",
-          "venue": "丸亀",
-          "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "2-4-1",
-          "payout": 2860
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "丸亀",
-          "r": 10,
-          "lane1_strength": "strong",
-          "actual_result": "1-2-4",
-          "payout": 960
-        },
-        {
-          "date": "2026-11-30",
-          "venue": "丸亀",
-          "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "1-4-2",
-          "payout": 950
-        }
-      ],
-      "target_profile": {
-        "race_band": "late",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_丸亀_11": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 75.0,
-        "2": 6.7,
-        "3": 1.7,
-        "4": 8.3,
-        "5": 5.0,
-        "6": 3.3
-      },
-      "lane1_top3_rate_pct": 91.7,
-      "top_results": [
-        {
-          "combo": "1-2-3",
-          "count": 9,
-          "rate_pct": 15.0
-        },
-        {
-          "combo": "1-4-2",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-3-5",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-3-2",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-12-05",
-          "venue": "丸亀",
-          "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "2-4-1",
-          "payout": 2860
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "丸亀",
-          "r": 10,
-          "lane1_strength": "strong",
-          "actual_result": "1-2-4",
-          "payout": 960
-        },
-        {
-          "date": "2026-11-30",
-          "venue": "丸亀",
-          "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "1-4-2",
-          "payout": 950
-        }
-      ],
-      "target_profile": {
-        "race_band": "late",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_三国_1": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 66.7,
-        "2": 11.7,
-        "3": 11.7,
-        "4": 5.0,
-        "5": 5.0,
-        "6": 0.0
-      },
-      "lane1_top3_rate_pct": 90.0,
-      "top_results": [
-        {
-          "combo": "1-2-3",
           "count": 6,
           "rate_pct": 10.0
-        },
-        {
-          "combo": "1-2-5",
-          "count": 6,
-          "rate_pct": 10.0
-        },
-        {
-          "combo": "1-4-5",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-4-3",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-5-6",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-11-24",
-          "venue": "三国",
-          "r": 1,
-          "lane1_strength": "strong",
-          "actual_result": "1-4-5",
-          "payout": 950
-        },
-        {
-          "date": "2026-11-24",
-          "venue": "三国",
-          "r": 2,
-          "lane1_strength": "strong",
-          "actual_result": "1-2-3",
-          "payout": 740
-        },
-        {
-          "date": "2026-11-23",
-          "venue": "三国",
-          "r": 1,
-          "lane1_strength": "strong",
-          "actual_result": "1-2-5",
-          "payout": 3200
-        }
-      ],
-      "target_profile": {
-        "race_band": "early",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_戸田_2": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 56.7,
-        "2": 13.3,
-        "3": 8.3,
-        "4": 8.3,
-        "5": 10.0,
-        "6": 3.3
-      },
-      "lane1_top3_rate_pct": 88.3,
-      "top_results": [
-        {
-          "combo": "1-2-4",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-2-5",
-          "count": 5,
-          "rate_pct": 8.3
         },
         {
           "combo": "1-3-4",
-          "count": 4,
-          "rate_pct": 6.7
+          "count": 5,
+          "rate_pct": 8.3
         },
         {
-          "combo": "1-4-2",
-          "count": 4,
-          "rate_pct": 6.7
+          "combo": "1-3-5",
+          "count": 5,
+          "rate_pct": 8.3
         },
         {
-          "combo": "1-2-6",
-          "count": 4,
-          "rate_pct": 6.7
+          "combo": "1-2-5",
+          "count": 5,
+          "rate_pct": 8.3
         }
       ],
       "closest_examples": [
         {
-          "date": "2026-12-05",
-          "venue": "戸田",
+          "date": "2026-12-06",
+          "venue": "宮島",
           "r": 1,
           "lane1_strength": "strong",
           "actual_result": "1-3-4",
-          "payout": 920
+          "payout": 650
         },
         {
-          "date": "2026-11-23",
-          "venue": "戸田",
-          "r": 2,
-          "lane1_strength": "strong",
-          "actual_result": "3-1-4",
-          "payout": 2110
-        },
-        {
-          "date": "2026-11-22",
-          "venue": "戸田",
+          "date": "2026-12-05",
+          "venue": "宮島",
           "r": 1,
           "lane1_strength": "strong",
-          "actual_result": "1-4-2",
-          "payout": 1420
+          "actual_result": "1-2-3",
+          "payout": 720
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "宮島",
+          "r": 3,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-3",
+          "payout": 540
         }
       ],
       "target_profile": {
@@ -775,521 +343,17 @@
         "wave_bucket": "unknown"
       }
     },
-    "20261206_江戸川_10": {
+    "20261207_福岡_1": {
       "sample_count": 60,
       "winner_lane_rates_pct": {
-        "1": 61.7,
-        "2": 10.0,
-        "3": 6.7,
-        "4": 16.7,
-        "5": 5.0,
-        "6": 0.0
-      },
-      "lane1_top3_rate_pct": 88.3,
-      "top_results": [
-        {
-          "combo": "1-3-2",
-          "count": 7,
-          "rate_pct": 11.7
-        },
-        {
-          "combo": "1-2-3",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "4-1-5",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-4-3",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-12-05",
-          "venue": "江戸川",
-          "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "3-1-6",
-          "payout": 3230
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "江戸川",
-          "r": 10,
-          "lane1_strength": "strong",
-          "actual_result": "2-3-6",
-          "payout": 310
-        },
-        {
-          "date": "2026-12-05",
-          "venue": "江戸川",
-          "r": 11,
-          "lane1_strength": "strong",
-          "actual_result": "1-3-2",
-          "payout": 880
-        }
-      ],
-      "target_profile": {
-        "race_band": "late",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_蒲郡_12": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 38.3,
-        "2": 10.0,
-        "3": 5.0,
-        "4": 30.0,
-        "5": 10.0,
-        "6": 6.7
-      },
-      "lane1_top3_rate_pct": 73.3,
-      "top_results": [
-        {
-          "combo": "1-4-3",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-4-6",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "4-1-5",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "4-6-1",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-05-17",
-          "venue": "蒲郡",
-          "r": 9,
-          "lane1_strength": "weak",
-          "actual_result": "1-4-3",
-          "payout": 1060
-        },
-        {
-          "date": "2026-09-14",
-          "venue": "蒲郡",
-          "r": 9,
-          "lane1_strength": "weak",
-          "actual_result": "1-6-5",
-          "payout": 4540
-        },
-        {
-          "date": "2026-08-22",
-          "venue": "蒲郡",
-          "r": 11,
-          "lane1_strength": "weak",
-          "actual_result": "5-3-6",
-          "payout": 121970
-        }
-      ],
-      "target_profile": {
-        "race_band": "late",
-        "lane1_strength": "weak",
-        "top_win_rate_lane": 4,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_びわこ_8": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 51.7,
-        "2": 13.3,
-        "3": 13.3,
-        "4": 11.7,
-        "5": 8.3,
-        "6": 1.7
-      },
-      "lane1_top3_rate_pct": 73.3,
-      "top_results": [
-        {
-          "combo": "1-2-6",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-3-2",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-2-4",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-2-3",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-5-6",
-          "count": 2,
-          "rate_pct": 3.3
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-11-08",
-          "venue": "びわこ",
-          "r": 8,
-          "lane1_strength": "middle",
-          "actual_result": "5-1-6",
-          "payout": 750
-        },
-        {
-          "date": "2026-05-21",
-          "venue": "びわこ",
-          "r": 8,
-          "lane1_strength": "middle",
-          "actual_result": "3-2-4",
-          "payout": 5530
-        },
-        {
-          "date": "2026-07-11",
-          "venue": "びわこ",
-          "r": 7,
-          "lane1_strength": "middle",
-          "actual_result": "3-6-1",
-          "payout": 35190
-        }
-      ],
-      "target_profile": {
-        "race_band": "middle",
-        "lane1_strength": "middle",
-        "top_win_rate_lane": 6,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_徳山_2": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 43.3,
-        "2": 33.3,
-        "3": 8.3,
-        "4": 8.3,
-        "5": 6.7,
-        "6": 0.0
-      },
-      "lane1_top3_rate_pct": 80.0,
-      "top_results": [
-        {
-          "combo": "1-2-3",
-          "count": 7,
-          "rate_pct": 11.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 6,
-          "rate_pct": 10.0
-        },
-        {
-          "combo": "2-1-4",
-          "count": 5,
-          "rate_pct": 8.3
-        },
-        {
-          "combo": "1-2-5",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "2-1-5",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-03-15",
-          "venue": "徳山",
-          "r": 2,
-          "lane1_strength": "weak",
-          "actual_result": "2-1-4",
-          "payout": 3040
-        },
-        {
-          "date": "2026-10-11",
-          "venue": "徳山",
-          "r": 4,
-          "lane1_strength": "weak",
-          "actual_result": "2-1-5",
-          "payout": 980
-        },
-        {
-          "date": "2026-08-08",
-          "venue": "徳山",
-          "r": 4,
-          "lane1_strength": "weak",
-          "actual_result": "1-5-2",
-          "payout": 3220
-        }
-      ],
-      "target_profile": {
-        "race_band": "early",
-        "lane1_strength": "weak",
-        "top_win_rate_lane": 2,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_徳山_12": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 66.7,
-        "2": 10.0,
-        "3": 11.7,
-        "4": 3.3,
-        "5": 6.7,
-        "6": 1.7
-      },
-      "lane1_top3_rate_pct": 86.7,
-      "top_results": [
-        {
-          "combo": "1-2-3",
-          "count": 8,
-          "rate_pct": 13.3
-        },
-        {
-          "combo": "1-3-2",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-5-4",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "2-1-5",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-5",
-          "count": 4,
-          "rate_pct": 6.7
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-07-15",
-          "venue": "徳山",
-          "r": 11,
-          "lane1_strength": "middle",
-          "actual_result": "1-3-2",
-          "payout": 2190
-        },
-        {
-          "date": "2026-06-20",
-          "venue": "徳山",
-          "r": 10,
-          "lane1_strength": "middle",
-          "actual_result": "1-2-3",
-          "payout": 790
-        },
-        {
-          "date": "2026-05-01",
-          "venue": "徳山",
-          "r": 11,
-          "lane1_strength": "middle",
-          "actual_result": "1-5-4",
-          "payout": 3000
-        }
-      ],
-      "target_profile": {
-        "race_band": "late",
-        "lane1_strength": "middle",
-        "top_win_rate_lane": 5,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_徳山_4": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 33.3,
-        "2": 11.7,
-        "3": 16.7,
-        "4": 26.7,
-        "5": 3.3,
-        "6": 8.3
-      },
-      "lane1_top3_rate_pct": 71.7,
-      "top_results": [
-        {
-          "combo": "1-2-6",
-          "count": 4,
-          "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-3",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-3-2",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "3-1-4",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "3-4-2",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-09-24",
-          "venue": "徳山",
-          "r": 2,
-          "lane1_strength": "weak",
-          "actual_result": "1-2-3",
-          "payout": 620
-        },
-        {
-          "date": "2026-03-20",
-          "venue": "徳山",
-          "r": 2,
-          "lane1_strength": "weak",
-          "actual_result": "4-2-6",
-          "payout": 28070
-        },
-        {
-          "date": "2026-03-05",
-          "venue": "徳山",
-          "r": 4,
-          "lane1_strength": "weak",
-          "actual_result": "1-4-2",
-          "payout": 520
-        }
-      ],
-      "target_profile": {
-        "race_band": "early",
-        "lane1_strength": "weak",
-        "top_win_rate_lane": 4,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_江戸川_8": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 40.0,
-        "2": 13.3,
-        "3": 10.0,
-        "4": 25.0,
-        "5": 10.0,
-        "6": 1.7
-      },
-      "lane1_top3_rate_pct": 70.0,
-      "top_results": [
-        {
-          "combo": "4-5-6",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "4-3-1",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-3-6",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-3-4",
-          "count": 3,
-          "rate_pct": 5.0
-        },
-        {
-          "combo": "1-4-2",
-          "count": 3,
-          "rate_pct": 5.0
-        }
-      ],
-      "closest_examples": [
-        {
-          "date": "2026-08-12",
-          "venue": "江戸川",
-          "r": 7,
-          "lane1_strength": "middle",
-          "actual_result": "1-2-4",
-          "payout": 770
-        },
-        {
-          "date": "2026-05-31",
-          "venue": "江戸川",
-          "r": 8,
-          "lane1_strength": "middle",
-          "actual_result": "4-5-6",
-          "payout": 150
-        },
-        {
-          "date": "2026-08-25",
-          "venue": "江戸川",
-          "r": 5,
-          "lane1_strength": "middle",
-          "actual_result": "1-5-4",
-          "payout": 5230
-        }
-      ],
-      "target_profile": {
-        "race_band": "middle",
-        "lane1_strength": "middle",
-        "top_win_rate_lane": 4,
-        "wind_bucket": "unknown",
-        "wave_bucket": "unknown"
-      }
-    },
-    "20261206_福岡_1": {
-      "sample_count": 60,
-      "winner_lane_rates_pct": {
-        "1": 83.3,
+        "1": 81.7,
         "2": 5.0,
         "3": 10.0,
         "4": 1.7,
         "5": 0.0,
-        "6": 0.0
+        "6": 1.7
       },
-      "lane1_top3_rate_pct": 96.7,
+      "lane1_top3_rate_pct": 95.0,
       "top_results": [
         {
           "combo": "1-2-3",
@@ -1302,11 +366,6 @@
           "rate_pct": 10.0
         },
         {
-          "combo": "1-3-5",
-          "count": 6,
-          "rate_pct": 10.0
-        },
-        {
           "combo": "1-3-2",
           "count": 5,
           "rate_pct": 8.3
@@ -1315,9 +374,22 @@
           "combo": "1-4-2",
           "count": 5,
           "rate_pct": 8.3
+        },
+        {
+          "combo": "1-3-5",
+          "count": 5,
+          "rate_pct": 8.3
         }
       ],
       "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "福岡",
+          "r": 1,
+          "lane1_strength": "strong",
+          "actual_result": "6-2-3",
+          "payout": 30420
+        },
         {
           "date": "2026-12-05",
           "venue": "福岡",
@@ -1333,14 +405,6 @@
           "lane1_strength": "strong",
           "actual_result": "1-4-2",
           "payout": 1070
-        },
-        {
-          "date": "2026-11-24",
-          "venue": "福岡",
-          "r": 1,
-          "lane1_strength": "strong",
-          "actual_result": "1-4-6",
-          "payout": 2610
         }
       ],
       "target_profile": {
@@ -1351,22 +415,104 @@
         "wave_bucket": "unknown"
       }
     },
-    "20261206_丸亀_2": {
+    "20261207_三国_12": {
       "sample_count": 60,
       "winner_lane_rates_pct": {
-        "1": 36.7,
-        "2": 16.7,
-        "3": 26.7,
-        "4": 6.7,
-        "5": 6.7,
-        "6": 6.7
+        "1": 73.3,
+        "2": 6.7,
+        "3": 13.3,
+        "4": 1.7,
+        "5": 1.7,
+        "6": 3.3
       },
-      "lane1_top3_rate_pct": 66.7,
+      "lane1_top3_rate_pct": 88.3,
       "top_results": [
         {
-          "combo": "1-3-5",
+          "combo": "1-3-4",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-5-3",
           "count": 5,
           "rate_pct": 8.3
+        },
+        {
+          "combo": "1-2-3",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-3-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-4-2",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "三国",
+          "r": 12,
+          "lane1_strength": "strong",
+          "actual_result": "3-1-4",
+          "payout": 4210
+        },
+        {
+          "date": "2026-11-26",
+          "venue": "三国",
+          "r": 10,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-6",
+          "payout": 3110
+        },
+        {
+          "date": "2026-11-25",
+          "venue": "三国",
+          "r": 10,
+          "lane1_strength": "strong",
+          "actual_result": "2-1-5",
+          "payout": 2970
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_江戸川_11": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 63.3,
+        "2": 10.0,
+        "3": 6.7,
+        "4": 16.7,
+        "5": 3.3,
+        "6": 0.0
+      },
+      "lane1_top3_rate_pct": 88.3,
+      "top_results": [
+        {
+          "combo": "1-3-2",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-2-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "4-1-5",
+          "count": 4,
+          "rate_pct": 6.7
         },
         {
           "combo": "1-2-3",
@@ -1374,12 +520,434 @@
           "rate_pct": 6.7
         },
         {
-          "combo": "2-1-3",
+          "combo": "1-2-4",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "江戸川",
+          "r": 10,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-5",
+          "payout": 770
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "江戸川",
+          "r": 11,
+          "lane1_strength": "strong",
+          "actual_result": "1-3-5",
+          "payout": 950
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "江戸川",
+          "r": 9,
+          "lane1_strength": "strong",
+          "actual_result": "3-1-6",
+          "payout": 3230
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_大村_10": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 81.7,
+        "2": 6.7,
+        "3": 3.3,
+        "4": 5.0,
+        "5": 3.3,
+        "6": 0.0
+      },
+      "lane1_top3_rate_pct": 96.7,
+      "top_results": [
+        {
+          "combo": "1-2-4",
+          "count": 8,
+          "rate_pct": 13.3
+        },
+        {
+          "combo": "1-2-3",
+          "count": 8,
+          "rate_pct": 13.3
+        },
+        {
+          "combo": "1-3-4",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-3-2",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-3-5",
+          "count": 5,
+          "rate_pct": 8.3
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "大村",
+          "r": 10,
+          "lane1_strength": "strong",
+          "actual_result": "1-4-2",
+          "payout": 1630
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "大村",
+          "r": 12,
+          "lane1_strength": "strong",
+          "actual_result": "5-2-3",
+          "payout": 62490
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "大村",
+          "r": 12,
+          "lane1_strength": "strong",
+          "actual_result": "1-3-4",
+          "payout": 490
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_江戸川_12": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 63.3,
+        "2": 10.0,
+        "3": 6.7,
+        "4": 16.7,
+        "5": 3.3,
+        "6": 0.0
+      },
+      "lane1_top3_rate_pct": 88.3,
+      "top_results": [
+        {
+          "combo": "1-3-2",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-2-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "4-1-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-2-3",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-2-4",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "江戸川",
+          "r": 10,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-5",
+          "payout": 770
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "江戸川",
+          "r": 11,
+          "lane1_strength": "strong",
+          "actual_result": "1-3-5",
+          "payout": 950
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "江戸川",
+          "r": 9,
+          "lane1_strength": "strong",
+          "actual_result": "3-1-6",
+          "payout": 3230
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_常滑_1": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 75.0,
+        "2": 6.7,
+        "3": 1.7,
+        "4": 13.3,
+        "5": 1.7,
+        "6": 1.7
+      },
+      "lane1_top3_rate_pct": 90.0,
+      "top_results": [
+        {
+          "combo": "1-3-2",
+          "count": 8,
+          "rate_pct": 13.3
+        },
+        {
+          "combo": "1-3-6",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-4-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-3-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-4-5",
+          "count": 3,
+          "rate_pct": 5.0
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "常滑",
+          "r": 1,
+          "lane1_strength": "strong",
+          "actual_result": "1-3-2",
+          "payout": 460
+        },
+        {
+          "date": "2026-12-06",
+          "venue": "常滑",
+          "r": 3,
+          "lane1_strength": "strong",
+          "actual_result": "1-5-4",
+          "payout": 650
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "常滑",
+          "r": 1,
+          "lane1_strength": "strong",
+          "actual_result": "4-5-1",
+          "payout": 2100
+        }
+      ],
+      "target_profile": {
+        "race_band": "early",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_常滑_9": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 81.7,
+        "2": 3.3,
+        "3": 6.7,
+        "4": 5.0,
+        "5": 1.7,
+        "6": 1.7
+      },
+      "lane1_top3_rate_pct": 93.3,
+      "top_results": [
+        {
+          "combo": "1-2-3",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-4-3",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-3-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-5-4",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-2-5",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-05",
+          "venue": "常滑",
+          "r": 10,
+          "lane1_strength": "strong",
+          "actual_result": "1-5-4",
+          "payout": 6220
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "常滑",
+          "r": 12,
+          "lane1_strength": "strong",
+          "actual_result": "1-4-6",
+          "payout": 3690
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "常滑",
+          "r": 11,
+          "lane1_strength": "strong",
+          "actual_result": "3-1-4",
+          "payout": 8900
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_宮島_1": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 88.3,
+        "2": 0.0,
+        "3": 3.3,
+        "4": 3.3,
+        "5": 1.7,
+        "6": 3.3
+      },
+      "lane1_top3_rate_pct": 98.3,
+      "top_results": [
+        {
+          "combo": "1-2-3",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-3-2",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-3-4",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-3-5",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-2-5",
+          "count": 5,
+          "rate_pct": 8.3
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "宮島",
+          "r": 1,
+          "lane1_strength": "strong",
+          "actual_result": "1-3-4",
+          "payout": 650
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "宮島",
+          "r": 1,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-3",
+          "payout": 720
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "宮島",
+          "r": 3,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-3",
+          "payout": 540
+        }
+      ],
+      "target_profile": {
+        "race_band": "early",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_びわこ_6": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 65.0,
+        "2": 5.0,
+        "3": 6.7,
+        "4": 11.7,
+        "5": 10.0,
+        "6": 1.7
+      },
+      "lane1_top3_rate_pct": 86.7,
+      "top_results": [
+        {
+          "combo": "1-2-3",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-2-4",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-2-6",
           "count": 3,
           "rate_pct": 5.0
         },
         {
-          "combo": "3-1-6",
+          "combo": "1-3-6",
           "count": 3,
           "rate_pct": 5.0
         },
@@ -1391,59 +959,64 @@
       ],
       "closest_examples": [
         {
-          "date": "2026-09-27",
-          "venue": "丸亀",
-          "r": 4,
-          "lane1_strength": "weak",
-          "actual_result": "3-2-5",
-          "payout": 580
+          "date": "2026-05-21",
+          "venue": "びわこ",
+          "r": 7,
+          "lane1_strength": "strong",
+          "actual_result": "1-5-4",
+          "payout": 3480
         },
         {
-          "date": "2026-05-17",
-          "venue": "丸亀",
-          "r": 2,
-          "lane1_strength": "weak",
-          "actual_result": "3-1-2",
-          "payout": 1740
+          "date": "2026-03-12",
+          "venue": "びわこ",
+          "r": 5,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-3",
+          "payout": 980
         },
         {
-          "date": "2026-07-29",
-          "venue": "丸亀",
-          "r": 2,
-          "lane1_strength": "weak",
-          "actual_result": "3-2-6",
-          "payout": 2560
+          "date": "2026-07-21",
+          "venue": "びわこ",
+          "r": 7,
+          "lane1_strength": "strong",
+          "actual_result": "1-5-3",
+          "payout": 4400
         }
       ],
       "target_profile": {
-        "race_band": "early",
-        "lane1_strength": "weak",
-        "top_win_rate_lane": 3,
+        "race_band": "middle",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 6,
         "wind_bucket": "unknown",
         "wave_bucket": "unknown"
       }
     },
-    "20261206_徳山_8": {
+    "20261207_蒲郡_2": {
       "sample_count": 60,
       "winner_lane_rates_pct": {
-        "1": 38.3,
-        "2": 15.0,
-        "3": 10.0,
-        "4": 23.3,
-        "5": 5.0,
-        "6": 8.3
+        "1": 45.0,
+        "2": 13.3,
+        "3": 8.3,
+        "4": 28.3,
+        "5": 3.3,
+        "6": 1.7
       },
-      "lane1_top3_rate_pct": 75.0,
+      "lane1_top3_rate_pct": 76.7,
       "top_results": [
         {
-          "combo": "1-3-4",
-          "count": 6,
-          "rate_pct": 10.0
+          "combo": "1-4-2",
+          "count": 4,
+          "rate_pct": 6.7
         },
         {
-          "combo": "4-6-5",
-          "count": 3,
-          "rate_pct": 5.0
+          "combo": "4-1-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-4-3",
+          "count": 4,
+          "rate_pct": 6.7
         },
         {
           "combo": "1-2-4",
@@ -1451,7 +1024,506 @@
           "rate_pct": 5.0
         },
         {
+          "combo": "1-5-4",
+          "count": 3,
+          "rate_pct": 5.0
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-07-14",
+          "venue": "蒲郡",
+          "r": 2,
+          "lane1_strength": "weak",
+          "actual_result": "3-6-1",
+          "payout": 20430
+        },
+        {
+          "date": "2026-08-24",
+          "venue": "蒲郡",
+          "r": 1,
+          "lane1_strength": "weak",
+          "actual_result": "4-3-5",
+          "payout": 4110
+        },
+        {
+          "date": "2026-04-19",
+          "venue": "蒲郡",
+          "r": 3,
+          "lane1_strength": "weak",
+          "actual_result": "1-4-2",
+          "payout": 650
+        }
+      ],
+      "target_profile": {
+        "race_band": "early",
+        "lane1_strength": "weak",
+        "top_win_rate_lane": 4,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_びわこ_10": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 61.7,
+        "2": 13.3,
+        "3": 15.0,
+        "4": 5.0,
+        "5": 5.0,
+        "6": 0.0
+      },
+      "lane1_top3_rate_pct": 90.0,
+      "top_results": [
+        {
           "combo": "1-2-3",
+          "count": 8,
+          "rate_pct": 13.3
+        },
+        {
+          "combo": "1-3-2",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-4-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-2-4",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-2-5",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-01",
+          "venue": "びわこ",
+          "r": 9,
+          "lane1_strength": "middle",
+          "actual_result": "5-1-2",
+          "payout": 28720
+        },
+        {
+          "date": "2026-11-05",
+          "venue": "びわこ",
+          "r": 9,
+          "lane1_strength": "middle",
+          "actual_result": "1-2-3",
+          "payout": 1120
+        },
+        {
+          "date": "2026-05-25",
+          "venue": "びわこ",
+          "r": 10,
+          "lane1_strength": "middle",
+          "actual_result": "1-2-3",
+          "payout": 950
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "middle",
+        "top_win_rate_lane": 2,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_蒲郡_10": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 63.3,
+        "2": 6.7,
+        "3": 18.3,
+        "4": 5.0,
+        "5": 5.0,
+        "6": 1.7
+      },
+      "lane1_top3_rate_pct": 90.0,
+      "top_results": [
+        {
+          "combo": "1-2-3",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "1-3-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-3-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-3-4",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-4-3",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-11-22",
+          "venue": "蒲郡",
+          "r": 9,
+          "lane1_strength": "middle",
+          "actual_result": "1-5-2",
+          "payout": 5990
+        },
+        {
+          "date": "2026-03-02",
+          "venue": "蒲郡",
+          "r": 11,
+          "lane1_strength": "middle",
+          "actual_result": "3-1-4",
+          "payout": 1060
+        },
+        {
+          "date": "2026-06-19",
+          "venue": "蒲郡",
+          "r": 11,
+          "lane1_strength": "middle",
+          "actual_result": "1-2-3",
+          "payout": 480
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "middle",
+        "top_win_rate_lane": 3,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_福岡_8": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 45.0,
+        "2": 36.7,
+        "3": 10.0,
+        "4": 0.0,
+        "5": 3.3,
+        "6": 5.0
+      },
+      "lane1_top3_rate_pct": 76.7,
+      "top_results": [
+        {
+          "combo": "1-2-3",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "2-1-3",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-2-4",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-3-2",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "2-1-4",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-11-05",
+          "venue": "福岡",
+          "r": 7,
+          "lane1_strength": "weak",
+          "actual_result": "1-2-3",
+          "payout": 350
+        },
+        {
+          "date": "2026-08-22",
+          "venue": "福岡",
+          "r": 5,
+          "lane1_strength": "weak",
+          "actual_result": "1-2-6",
+          "payout": 1850
+        },
+        {
+          "date": "2026-04-16",
+          "venue": "福岡",
+          "r": 7,
+          "lane1_strength": "weak",
+          "actual_result": "1-2-5",
+          "payout": 870
+        }
+      ],
+      "target_profile": {
+        "race_band": "middle",
+        "lane1_strength": "weak",
+        "top_win_rate_lane": 2,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_鳴門_2": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 26.7,
+        "2": 40.0,
+        "3": 20.0,
+        "4": 5.0,
+        "5": 5.0,
+        "6": 3.3
+      },
+      "lane1_top3_rate_pct": 61.7,
+      "top_results": [
+        {
+          "combo": "1-3-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "2-1-4",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-6-2",
+          "count": 3,
+          "rate_pct": 5.0
+        },
+        {
+          "combo": "2-5-4",
+          "count": 3,
+          "rate_pct": 5.0
+        },
+        {
+          "combo": "2-1-3",
+          "count": 3,
+          "rate_pct": 5.0
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-04-23",
+          "venue": "鳴門",
+          "r": 2,
+          "lane1_strength": "weak",
+          "actual_result": "2-3-1",
+          "payout": 5450
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "鳴門",
+          "r": 2,
+          "lane1_strength": "weak",
+          "actual_result": "3-4-2",
+          "payout": 2460
+        },
+        {
+          "date": "2026-03-14",
+          "venue": "鳴門",
+          "r": 3,
+          "lane1_strength": "weak",
+          "actual_result": "2-5-1",
+          "payout": 1300
+        }
+      ],
+      "target_profile": {
+        "race_band": "early",
+        "lane1_strength": "weak",
+        "top_win_rate_lane": 2,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_大村_12": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 45.0,
+        "2": 15.0,
+        "3": 18.3,
+        "4": 16.7,
+        "5": 5.0,
+        "6": 0.0
+      },
+      "lane1_top3_rate_pct": 76.7,
+      "top_results": [
+        {
+          "combo": "1-2-4",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-4-2",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-4-3",
+          "count": 3,
+          "rate_pct": 5.0
+        },
+        {
+          "combo": "3-4-1",
+          "count": 3,
+          "rate_pct": 5.0
+        },
+        {
+          "combo": "1-3-2",
+          "count": 3,
+          "rate_pct": 5.0
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-10-25",
+          "venue": "大村",
+          "r": 9,
+          "lane1_strength": "weak",
+          "actual_result": "1-4-2",
+          "payout": 570
+        },
+        {
+          "date": "2026-07-15",
+          "venue": "大村",
+          "r": 9,
+          "lane1_strength": "weak",
+          "actual_result": "1-4-3",
+          "payout": 810
+        },
+        {
+          "date": "2026-10-27",
+          "venue": "大村",
+          "r": 10,
+          "lane1_strength": "weak",
+          "actual_result": "3-1-4",
+          "payout": 7080
+        }
+      ],
+      "target_profile": {
+        "race_band": "late",
+        "lane1_strength": "weak",
+        "top_win_rate_lane": 4,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_びわこ_5": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 76.7,
+        "2": 10.0,
+        "3": 5.0,
+        "4": 3.3,
+        "5": 3.3,
+        "6": 1.7
+      },
+      "lane1_top3_rate_pct": 96.7,
+      "top_results": [
+        {
+          "combo": "1-2-4",
+          "count": 9,
+          "rate_pct": 15.0
+        },
+        {
+          "combo": "1-2-3",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-3-5",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-4-2",
+          "count": 5,
+          "rate_pct": 8.3
+        },
+        {
+          "combo": "1-4-3",
+          "count": 4,
+          "rate_pct": 6.7
+        }
+      ],
+      "closest_examples": [
+        {
+          "date": "2026-12-06",
+          "venue": "びわこ",
+          "r": 6,
+          "lane1_strength": "strong",
+          "actual_result": "1-6-4",
+          "payout": 5660
+        },
+        {
+          "date": "2026-12-05",
+          "venue": "びわこ",
+          "r": 5,
+          "lane1_strength": "strong",
+          "actual_result": "1-5-4",
+          "payout": 1360
+        },
+        {
+          "date": "2026-12-04",
+          "venue": "びわこ",
+          "r": 6,
+          "lane1_strength": "strong",
+          "actual_result": "1-2-3",
+          "payout": 710
+        }
+      ],
+      "target_profile": {
+        "race_band": "middle",
+        "lane1_strength": "strong",
+        "top_win_rate_lane": 1,
+        "wind_bucket": "unknown",
+        "wave_bucket": "unknown"
+      }
+    },
+    "20261207_蒲郡_11": {
+      "sample_count": 60,
+      "winner_lane_rates_pct": {
+        "1": 43.3,
+        "2": 10.0,
+        "3": 28.3,
+        "4": 10.0,
+        "5": 6.7,
+        "6": 1.7
+      },
+      "lane1_top3_rate_pct": 80.0,
+      "top_results": [
+        {
+          "combo": "1-2-3",
+          "count": 7,
+          "rate_pct": 11.7
+        },
+        {
+          "combo": "3-1-5",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-3-2",
+          "count": 4,
+          "rate_pct": 6.7
+        },
+        {
+          "combo": "1-4-2",
           "count": 3,
           "rate_pct": 5.0
         },
@@ -1463,62 +1535,67 @@
       ],
       "closest_examples": [
         {
-          "date": "2026-05-27",
-          "venue": "徳山",
-          "r": 7,
+          "date": "2026-03-06",
+          "venue": "蒲郡",
+          "r": 10,
           "lane1_strength": "weak",
-          "actual_result": "4-6-5",
-          "payout": 3590
+          "actual_result": "1-4-2",
+          "payout": 2240
         },
         {
-          "date": "2026-04-24",
-          "venue": "徳山",
-          "r": 6,
+          "date": "2026-09-17",
+          "venue": "蒲郡",
+          "r": 10,
           "lane1_strength": "weak",
-          "actual_result": "1-2-4",
-          "payout": 710
+          "actual_result": "3-4-2",
+          "payout": 12050
         },
         {
-          "date": "2026-11-17",
-          "venue": "徳山",
-          "r": 5,
+          "date": "2026-03-25",
+          "venue": "蒲郡",
+          "r": 9,
           "lane1_strength": "weak",
-          "actual_result": "2-6-1",
-          "payout": 64890
+          "actual_result": "3-1-4",
+          "payout": 1450
         }
       ],
       "target_profile": {
-        "race_band": "middle",
+        "race_band": "late",
         "lane1_strength": "weak",
-        "top_win_rate_lane": 4,
+        "top_win_rate_lane": 3,
         "wind_bucket": "unknown",
         "wave_bucket": "unknown"
       }
     },
-    "20261206_丸亀_9": {
+    "20261207_宮島_10": {
       "sample_count": 60,
       "winner_lane_rates_pct": {
-        "1": 75.0,
-        "2": 6.7,
+        "1": 70.0,
+        "2": 13.3,
         "3": 1.7,
-        "4": 8.3,
-        "5": 5.0,
-        "6": 3.3
+        "4": 10.0,
+        "5": 3.3,
+        "6": 1.7
       },
-      "lane1_top3_rate_pct": 91.7,
+      "lane1_top3_rate_pct": 93.3,
       "top_results": [
         {
-          "combo": "1-2-3",
-          "count": 9,
-          "rate_pct": 15.0
+          "combo": "1-2-5",
+          "count": 7,
+          "rate_pct": 11.7
         },
         {
-          "combo": "1-4-2",
+          "combo": "1-2-3",
+          "count": 6,
+          "rate_pct": 10.0
+        },
+        {
+          "combo": "1-2-6",
           "count": 5,
           "rate_pct": 8.3
         },
         {
-          "combo": "1-3-5",
+          "combo": "1-2-4",
           "count": 5,
           "rate_pct": 8.3
         },
@@ -1526,43 +1603,38 @@
           "combo": "1-3-2",
           "count": 4,
           "rate_pct": 6.7
-        },
-        {
-          "combo": "1-2-4",
-          "count": 3,
-          "rate_pct": 5.0
         }
       ],
       "closest_examples": [
         {
-          "date": "2026-12-05",
-          "venue": "丸亀",
+          "date": "2026-03-06",
+          "venue": "宮島",
           "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "2-4-1",
-          "payout": 2860
+          "lane1_strength": "middle",
+          "actual_result": "1-3-4",
+          "payout": 2140
         },
         {
           "date": "2026-12-05",
-          "venue": "丸亀",
-          "r": 10,
-          "lane1_strength": "strong",
-          "actual_result": "1-2-4",
-          "payout": 960
+          "venue": "宮島",
+          "r": 9,
+          "lane1_strength": "middle",
+          "actual_result": "2-1-3",
+          "payout": 840
         },
         {
-          "date": "2026-11-30",
-          "venue": "丸亀",
-          "r": 9,
-          "lane1_strength": "strong",
-          "actual_result": "1-4-2",
-          "payout": 950
+          "date": "2026-05-27",
+          "venue": "宮島",
+          "r": 11,
+          "lane1_strength": "middle",
+          "actual_result": "1-2-6",
+          "payout": 1800
         }
       ],
       "target_profile": {
         "race_band": "late",
-        "lane1_strength": "strong",
-        "top_win_rate_lane": 1,
+        "lane1_strength": "middle",
+        "top_win_rate_lane": 2,
         "wind_bucket": "unknown",
         "wave_bucket": "unknown"
       }
