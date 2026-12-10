@@ -2,36 +2,42 @@
   "round": 1677,
   "kuji": "mini_a",
   "kuji_label": "mini toto-A (5試合)",
-  "payout": null,
-  "payout_detail": null,
+  "payout": 1170,
+  "payout_detail": [
+    {
+      "rank": "1等",
+      "amount": 1170,
+      "count": 4891
+    }
+  ],
   "deadline": "2026-12-09 17:50",
   "result_date": "2026-12-09",
-  "generated_date": "2026-12-09",
+  "generated_date": "2026-12-10",
   "has_gemini": true,
   "has_codex": true,
   "has_claude": true,
   "has_grok": true,
-  "settled": false,
+  "settled": true,
   "summary": {
     "stat": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 4
     },
     "gemini": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 4
     },
     "codex": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 4
     },
     "claude": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 4
     },
     "grok": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 4
     }
   },
   "matches": [
@@ -72,7 +78,7 @@
       "grok_pick": "H",
       "grok_confidence": "中",
       "grok_reasoning": "statsはH優位でホーム優勢。H2Hもホーム勝ち多く、ホームから外す明確材料なし",
-      "result": ""
+      "result": "D"
     },
     {
       "match_id": "1677-2",
@@ -111,7 +117,7 @@
       "grok_pick": "H",
       "grok_confidence": "高",
       "grok_reasoning": "statsでHが圧倒的。ELO差・H2Hともホーム優勢で迷いなし",
-      "result": ""
+      "result": "H"
     },
     {
       "match_id": "1677-3",
@@ -150,7 +156,7 @@
       "grok_pick": "A",
       "grok_confidence": "中",
       "grok_reasoning": "statsがA最高でELOもアウェイ上。明確にアウェイ優位のためA",
-      "result": ""
+      "result": "A"
     },
     {
       "match_id": "1677-4",
@@ -189,7 +195,7 @@
       "grok_pick": "H",
       "grok_confidence": "高",
       "grok_reasoning": "statsでHが非常に高くELO差も大きい。ホーム堅い",
-      "result": ""
+      "result": "H"
     },
     {
       "match_id": "1677-5",
@@ -228,7 +234,7 @@
       "grok_pick": "H",
       "grok_confidence": "高",
       "grok_reasoning": "statsでH約7割。ELO優位でホームから外す理由なし",
-      "result": ""
+      "result": "H"
     }
   ]
 }
