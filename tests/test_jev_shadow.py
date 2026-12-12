@@ -201,6 +201,7 @@ class JevShadowTest(unittest.TestCase):
 
         self.assertIn(("jev_shadow.py", True, None), calls)
         self.assertIn(("jev_pairing_performance.py", True, None), calls)
+        self.assertIn(("analysis.boat_rank_forward", True, []), calls)
         self.assertLess(
             [item[0] for item in calls].index("model_performance.py"),
             [item[0] for item in calls].index("jev_shadow.py"),

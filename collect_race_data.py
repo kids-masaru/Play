@@ -9,6 +9,8 @@ from google.oauth2 import service_account
 from googleapiclient.discovery import build
 import csv
 
+from utils.boat_venues import VENUE_MAP
+
 # --- Configuration ---
 # Spreadsheet ID for 'features_daily' (Analysis Sheet)
 SPREADSHEET_ID = os.environ.get("TARGET_SPREADSHEET_ID") or "1BeQNQqhwsby9Y3wTemsfmlSVXyMZKlBcuR1OQ_X_bsk"
@@ -106,15 +108,6 @@ def get_venues_for_date(target_date_str):
             except:
                 continue
     return sorted(list(venues))
-
-# --- 会場名マッピング (共通) ---
-VENUE_MAP = {
-    "01": "桐生", "02": "戸田", "03": "江戸川", "04": "平和島", "05": "多摩川",
-    "06": "浜名湖", "07": "蒲郡", "08": "常滑", "09": "津", "10": "三国",
-    "11": "びわこ", "12": "住之江", "13": "尼崎", "14": "鳴門", "15": "丸亀",
-    "16": "児島", "17": "宮島", "18": "徳山", "19": "下関", "20": "若松",
-    "21": "芦屋", "22": "福岡", "23": "唐津", "24": "大村"
-}
 
 # --- ヘッダー定義 ---
 RAW_RACE_DATA_HEADERS = ["Date", "Venue", "R", "ID", "Lane", "PlayerID", "Name", "Motor", "Rank", "WinRate", "Count"]

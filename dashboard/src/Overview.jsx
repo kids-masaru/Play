@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import ResearchComparison from './ResearchComparison';
 
 // まとめページ。overview.json（build_overview.py が朝バッチで生成）だけを読む。
 // ファイルが無い・古い・一部が集計できない場合も、その部分だけ「集計待ち」にして画面全体は壊さない。
@@ -274,6 +275,7 @@ const Overview = ({ onOpenModels }) => {
       </div>
     </section>
     <BriefingSection briefing={overview.briefing} />
+    <ResearchComparison research={overview.research} />
     <OverallSection overall={overview.overall} onOpenModels={onOpenModels} />
     <BoardSection board={overview.board} />
     <OpsSection ops={overview.ops} />

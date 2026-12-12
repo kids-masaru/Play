@@ -38,6 +38,7 @@ for _stream in (sys.stdout, sys.stderr):
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "dashboard" / "public" / "daily_data"
 OUTPUT_JSON = DATA_DIR / "overview.json"
+RESEARCH_REPORT = ROOT / "tmp" / "boat-rank-research" / "latest.json"
 SCHEMA_VERSION = "overview_v3"
 
 # 運用チェックの対象。基本Gemma・学習Gemmaはテスト終了済みのため除外する。
@@ -669,6 +670,38 @@ def _section(name: str, builder: Callable[[], Any], errors: list[str]) -> Any:
         return {"status": "unavailable"}
 
 
+def build_research(path: Path) -> dict[str, Any]:
+    report = read_json(path)
+    if not report or report.get("version") != "boat_rank_forward_v1":
+        return {"status": "unavailable"}
+    ranks = report["pick_strategies"]
+    pilots = report["model_pilots"]
+    # 研究の公開部分は集計数値のみ。試行入力、ハッシュ、個別予測は公開しない。
+    return {
+        "start": report["start"], "updated_at": report["updated_at"],
+        "astra_scheduled_date": report.get("astra_scheduled_date"),
+        "astra_schedule_expired": report.get("astra_schedule_expired", False),
+        "pick_strategies": {key: ranks[key] for key in (
+            "target_races", "captured", "settled", "primary_common_races", "sample_goal", "primary_common",
+        )} | {"primary_timeline": ranks.get("primary_timeline", []),
+             "by_strategy": ranks.get("by_strategy", {}), "jev_three_ranks_common": ranks.get("jev_three_ranks_common", {})},
+        "model_pilots": [
+            {key: run.get(key) for key in (
+                "date", "family", "target_races", "settled", "common", "both_predicted_races",
+                "five_pick_set_disagreements", "both_predicted", "by_rank_both_predicted",
+            )} | {
+                "arms": {
+                    name: {key: arm.get(key) for key in (
+                        "requested_model", "resolved_model", "status", "elapsed_seconds", "reported_cost_usd", "predicted",
+                    )}
+                    for name, arm in run["arms"].items()
+                }
+            }
+            for run in reversed(pilots["runs"])
+        ],
+    }
+
+
 def build(data_dir: Path = DATA_DIR, base_dir: Path = pb.PLAYBOOK_DIR, today: str | None = None) -> dict[str, Any]:
     today = today or date.today().isoformat()
     errors: list[str] = []
@@ -691,6 +724,7 @@ def build(data_dir: Path = DATA_DIR, base_dir: Path = pb.PLAYBOOK_DIR, today: st
         "playbooks": _section("playbooks", lambda: build_playbooks(data_dir, base_dir, results, today), errors),
         "backtest": _section("backtest", build_backtest, errors),
         "overall": overall,
+        "research": _section("research", lambda: build_research(RESEARCH_REPORT), errors),
         "errors": errors,
     }
 
