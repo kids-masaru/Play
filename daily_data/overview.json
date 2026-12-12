@@ -816,5 +816,610 @@
     },
     "decision_sample": 500
   },
-  "errors": []
+  "errors": [],
+  "research": {
+    "start": "2026-12-13",
+    "updated_at": "2026-12-12T21:06:24.016914+09:00",
+    "astra_scheduled_date": "2026-12-13",
+    "astra_schedule_expired": false,
+    "pick_strategies": {
+      "target_races": 0,
+      "captured": 0,
+      "settled": 0,
+      "primary_common_races": 0,
+      "sample_goal": 500,
+      "primary_common": {
+        "codex/1": {
+          "graded_races": 0,
+          "purchased_races": 0,
+          "hits": 0,
+          "hit_rate_pct": null,
+          "profit_yen": 0,
+          "roi_pct": null,
+          "roi_without_top3_wins_pct": null,
+          "max_drawdown_yen": 0,
+          "days": 0,
+          "delta_yen_per_race": null,
+          "ci95": null
+        },
+        "codex/2": {
+          "graded_races": 0,
+          "purchased_races": 0,
+          "hits": 0,
+          "hit_rate_pct": null,
+          "profit_yen": 0,
+          "roi_pct": null,
+          "roi_without_top3_wins_pct": null,
+          "max_drawdown_yen": 0,
+          "days": 0,
+          "delta_yen_per_race": null,
+          "ci95": null
+        },
+        "jev/codex/2": {
+          "graded_races": 0,
+          "purchased_races": 0,
+          "hits": 0,
+          "hit_rate_pct": null,
+          "profit_yen": 0,
+          "roi_pct": null,
+          "roi_without_top3_wins_pct": null,
+          "max_drawdown_yen": 0,
+          "days": 0,
+          "delta_yen_per_race": null,
+          "ci95": null
+        },
+        "agree/gemini+claude/2": {
+          "graded_races": 0,
+          "purchased_races": 0,
+          "hits": 0,
+          "hit_rate_pct": null,
+          "profit_yen": 0,
+          "roi_pct": null,
+          "roi_without_top3_wins_pct": null,
+          "max_drawdown_yen": 0,
+          "days": 0,
+          "delta_yen_per_race": null,
+          "ci95": null
+        }
+      },
+      "primary_timeline": [],
+      "by_strategy": {
+        "codex/1": {
+          "vs": "codex/1",
+          "available": 0,
+          "same_races": 0,
+          "all_settled": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "baseline_both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0
+          }
+        },
+        "codex/2": {
+          "vs": "codex/1",
+          "available": 0,
+          "same_races": 0,
+          "all_settled": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "baseline_both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0
+          }
+        },
+        "jev/codex/2": {
+          "vs": "codex/2",
+          "available": 0,
+          "same_races": 0,
+          "all_settled": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "baseline_both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0
+          }
+        },
+        "agree/gemini+claude/2": {
+          "vs": "codex/2",
+          "available": 0,
+          "same_races": 0,
+          "all_settled": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "baseline_both_available": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0
+          },
+          "matched": 0,
+          "changed": 0,
+          "on_matched": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0,
+            "days": 0,
+            "delta_yen_per_race": null,
+            "ci95": null
+          },
+          "baseline_on_matched": {
+            "graded_races": 0,
+            "purchased_races": 0,
+            "hits": 0,
+            "hit_rate_pct": null,
+            "profit_yen": 0,
+            "roi_pct": null,
+            "roi_without_top3_wins_pct": null,
+            "max_drawdown_yen": 0
+          }
+        }
+      },
+      "jev_three_ranks_common": {
+        "codex": {
+          "same_races": 0,
+          "ranks": {
+            "jev/codex/1": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            },
+            "jev/codex/2": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            },
+            "jev/codex/3": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            }
+          }
+        },
+        "claude": {
+          "same_races": 0,
+          "ranks": {
+            "jev/claude/1": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            },
+            "jev/claude/2": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            },
+            "jev/claude/3": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            }
+          }
+        },
+        "all_models": {
+          "same_races": 0,
+          "ranks": {
+            "jev/all_models/1": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            },
+            "jev/all_models/2": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            },
+            "jev/all_models/3": {
+              "graded_races": 0,
+              "purchased_races": 0,
+              "hits": 0,
+              "hit_rate_pct": null,
+              "profit_yen": 0,
+              "roi_pct": null,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 0,
+              "days": 0,
+              "delta_yen_per_race": null,
+              "ci95": null
+            }
+          }
+        }
+      }
+    },
+    "model_pilots": [
+      {
+        "date": "2026-12-12",
+        "family": "claude",
+        "target_races": 3,
+        "settled": 3,
+        "common": 3,
+        "both_predicted_races": 3,
+        "five_pick_set_disagreements": 3,
+        "both_predicted": {
+          "control": {
+            "graded_races": 3,
+            "purchased_races": 3,
+            "hits": 1,
+            "hit_rate_pct": 33.3,
+            "profit_yen": -550,
+            "roi_pct": 60.7,
+            "roi_without_top3_wins_pct": 0.0,
+            "max_drawdown_yen": 550
+          },
+          "challenger": {
+            "graded_races": 3,
+            "purchased_races": 3,
+            "hits": 1,
+            "hit_rate_pct": 33.3,
+            "profit_yen": -650,
+            "roi_pct": 56.7,
+            "roi_without_top3_wins_pct": 0.0,
+            "max_drawdown_yen": 650,
+            "days": 1,
+            "delta_yen_per_race": -33.3,
+            "ci95": null
+          }
+        },
+        "by_rank_both_predicted": {
+          "1": {
+            "control": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -300,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 300
+            },
+            "challenger": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -300,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 300,
+              "days": 1,
+              "delta_yen_per_race": 0.0,
+              "ci95": null
+            },
+            "disagreed_predictions": 3
+          },
+          "2": {
+            "control": {
+              "graded_races": 3,
+              "purchased_races": 2,
+              "hits": 1,
+              "hit_rate_pct": 50.0,
+              "profit_yen": 650,
+              "roi_pct": 425.0,
+              "roi_without_top3_wins_pct": 0.0,
+              "max_drawdown_yen": 100
+            },
+            "challenger": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -300,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 300,
+              "days": 1,
+              "delta_yen_per_race": -316.7,
+              "ci95": null
+            },
+            "disagreed_predictions": 3
+          },
+          "3": {
+            "control": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -300,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 300
+            },
+            "challenger": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -300,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 300,
+              "days": 1,
+              "delta_yen_per_race": 0.0,
+              "ci95": null
+            },
+            "disagreed_predictions": 3
+          },
+          "1+2": {
+            "control": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 1,
+              "hit_rate_pct": 33.3,
+              "profit_yen": 350,
+              "roi_pct": 170.0,
+              "roi_without_top3_wins_pct": 0.0,
+              "max_drawdown_yen": 200
+            },
+            "challenger": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -600,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 600,
+              "days": 1,
+              "delta_yen_per_race": -316.7,
+              "ci95": null
+            },
+            "disagreed_predictions": 3
+          },
+          "1+3": {
+            "control": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -600,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 600
+            },
+            "challenger": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -600,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 600,
+              "days": 1,
+              "delta_yen_per_race": 0.0,
+              "ci95": null
+            },
+            "disagreed_predictions": 3
+          },
+          "2+3": {
+            "control": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 1,
+              "hit_rate_pct": 33.3,
+              "profit_yen": 350,
+              "roi_pct": 170.0,
+              "roi_without_top3_wins_pct": 0.0,
+              "max_drawdown_yen": 200
+            },
+            "challenger": {
+              "graded_races": 3,
+              "purchased_races": 3,
+              "hits": 0,
+              "hit_rate_pct": 0.0,
+              "profit_yen": -600,
+              "roi_pct": 0.0,
+              "roi_without_top3_wins_pct": null,
+              "max_drawdown_yen": 600,
+              "days": 1,
+              "delta_yen_per_race": -316.7,
+              "ci95": null
+            },
+            "disagreed_predictions": 3
+          }
+        },
+        "arms": {
+          "control": {
+            "requested_model": "claude-sonnet-5-5",
+            "resolved_model": "claude-sonnet-5-5",
+            "status": "ok",
+            "elapsed_seconds": 7.03,
+            "reported_cost_usd": 0.035686,
+            "predicted": 3
+          },
+          "challenger": {
+            "requested_model": "claude-opus-5-5",
+            "resolved_model": "claude-opus-5-5",
+            "status": "ok",
+            "elapsed_seconds": 9.55,
+            "reported_cost_usd": 0.07868800000000001,
+            "predicted": 3
+          }
+        }
+      }
+    ]
+  }
 }
