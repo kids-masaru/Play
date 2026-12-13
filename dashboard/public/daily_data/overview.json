@@ -1,57 +1,57 @@
 {
   "schema": "overview_v3",
-  "generated_at": "2026-12-12T09:46:15",
-  "today": "2026-12-12",
-  "latest_result_date": "2026-12-11",
+  "generated_at": "2026-12-13T10:02:25",
+  "today": "2026-12-13",
+  "latest_result_date": "2026-12-12",
   "briefing": {
     "status": "hold",
     "headline": "まだ実購入の段階ではありません",
-    "summary": "直近30日はROI 74.2%・収支 -378,520円です。",
+    "summary": "直近30日はROI 74.3%・収支 -378,880円です。",
     "next_action": "条件を変えずに比較を続け、黒字と再現性の両方を待ちます。",
     "cards": [
       {
         "key": "recent",
         "eyebrow": "最近の一番",
         "title": "直近7日は全モデルが赤字",
-        "body": "128件でROI 95.0%・収支 -3,200円。黒字は0/6モデルで、短期間のため次週も確認します。",
+        "body": "71件でROI 81.4%・収支 -6,260円。黒字は0/6モデルで、短期間のため次週も確認します。",
         "tone": "caution"
       },
       {
         "key": "learning",
         "eyebrow": "学習の効果",
         "title": "心得集は改善傾向、優位はまだ未確定",
-        "body": "3/4モデルでROIが上昇。最大は学習Qwen（Grok+X先生）の74.8%→79.6%（+4.8pt）です。ただし95%区間を含む最終判定では、まだ偶然との差を確定できていません。",
+        "body": "3/4モデルでROIが上昇。最大は学習Qwen（Grok+X先生）の74.3%→79.5%（+5.2pt）です。ただし95%区間を含む最終判定では、まだ偶然との差を確定できていません。",
         "tone": "watch"
       },
       {
         "key": "jev",
         "eyebrow": "Jev",
         "title": "候補選びには可能性、購入判断は慎重すぎます",
-        "body": "同じ1点買いではCodex 76.7%→67.0%、Claude 76.9%→70.7%。改善は0/2モデルです。一方、全モデルの購入判断は1269件中0件で、今は実購入に使わず候補選択だけを評価します。",
+        "body": "同じ1点買いではCodex 76.5%→66.3%、Claude 76.8%→71.5%。改善は0/2モデルです。一方、全モデルの購入判断は1289件中0件で、今は実購入に使わず候補選択だけを評価します。",
         "tone": "watch"
       },
       {
         "key": "ops",
         "eyebrow": "運用状態",
         "title": "自動運用中ですが、一部の予測が欠けています",
-        "body": "不足: Codex 10/20件、Gemini 11/20件。自動処理は継続し、2日以上の連続失敗だけを要対応として扱います。",
+        "body": "不足: Gemini 12/20件。自動処理は継続し、2日以上の連続失敗だけを要対応として扱います。",
         "tone": "watch"
       }
     ]
   },
   "ops": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "target_races": 20,
     "phase": "active",
     "models": [
       {
         "key": "codex",
         "label": "Codex",
-        "today_count": 10,
+        "today_count": 20,
         "target_races": 20,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "fail_streak_days": 0,
-        "status": "partial",
+        "status": "ok",
         "alert": false
       },
       {
@@ -59,7 +59,7 @@
         "label": "Claude",
         "today_count": 20,
         "target_races": 20,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -67,9 +67,9 @@
       {
         "key": "gemini",
         "label": "Gemini",
-        "today_count": 11,
+        "today_count": 12,
         "target_races": 20,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "fail_streak_days": 0,
         "status": "partial",
         "alert": false
@@ -79,7 +79,7 @@
         "label": "Grok",
         "today_count": 20,
         "target_races": 20,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -89,7 +89,7 @@
         "label": "学習Qwen（Claude先生）",
         "today_count": 20,
         "target_races": 20,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -99,7 +99,7 @@
         "label": "学習Qwen（Grok+X先生）",
         "today_count": 20,
         "target_races": 20,
-        "last_success_date": "2026-12-12",
+        "last_success_date": "2026-12-13",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -116,7 +116,7 @@
       {
         "key": "playbook_predict",
         "label": "心得集あり版の予測",
-        "detail": "最終 2026-12-11",
+        "detail": "最終 2026-12-12",
         "status": "pending",
         "note": "朝バッチの最後に実行（この画面の公開より後のことがある）"
       },
@@ -137,129 +137,129 @@
         "label": "Codex",
         "kind": "strong",
         "baseline": {
-          "n": 992,
-          "graded_races": 992,
-          "purchased_races": 992,
-          "hits": 367,
-          "hit_rate_pct": 37.0,
-          "invest_yen": 496000,
-          "return_yen": 387220,
-          "profit_yen": -108780,
-          "roi_pct": 78.1,
-          "max_drawdown_yen": 112640,
+          "n": 1002,
+          "graded_races": 1002,
+          "purchased_races": 1002,
+          "hits": 369,
+          "hit_rate_pct": 36.8,
+          "invest_yen": 501000,
+          "return_yen": 388520,
+          "profit_yen": -112480,
+          "roi_pct": 77.5,
+          "max_drawdown_yen": 113150,
           "longest_losing_streak": 14,
           "largest_single_race_return_yen": 7120,
           "largest_single_race_profit_yen": 6620,
           "largest_return_share_pct": 1.8,
           "top3_return_share_pct": 5.0,
-          "profit_without_largest_win_yen": -115400,
-          "roi_without_largest_win_pct": 76.7,
-          "profit_without_top3_wins_yen": -126540,
-          "roi_without_top3_wins_pct": 74.4
+          "profit_without_largest_win_yen": -119100,
+          "roi_without_largest_win_pct": 76.2,
+          "profit_without_top3_wins_yen": -130240,
+          "roi_without_top3_wins_pct": 73.9
         },
         "playbook": {
-          "n": 992,
-          "graded_races": 992,
-          "purchased_races": 992,
-          "hits": 376,
-          "hit_rate_pct": 37.9,
-          "invest_yen": 496000,
-          "return_yen": 385560,
-          "profit_yen": -110440,
-          "roi_pct": 77.7,
-          "max_drawdown_yen": 116960,
+          "n": 1002,
+          "graded_races": 1002,
+          "purchased_races": 1002,
+          "hits": 378,
+          "hit_rate_pct": 37.7,
+          "invest_yen": 501000,
+          "return_yen": 386700,
+          "profit_yen": -114300,
+          "roi_pct": 77.2,
+          "max_drawdown_yen": 119460,
           "longest_losing_streak": 12,
           "largest_single_race_return_yen": 6370,
           "largest_single_race_profit_yen": 5870,
-          "largest_return_share_pct": 1.7,
+          "largest_return_share_pct": 1.6,
           "top3_return_share_pct": 4.3,
-          "profit_without_largest_win_yen": -116310,
-          "roi_without_largest_win_pct": 76.5,
-          "profit_without_top3_wins_yen": -125710,
-          "roi_without_top3_wins_pct": 74.6
+          "profit_without_largest_win_yen": -120170,
+          "roi_without_largest_win_pct": 76.0,
+          "profit_without_top3_wins_yen": -129570,
+          "roi_without_top3_wins_pct": 74.1
         },
         "diff": {
-          "n": 992,
-          "mean_diff_yen": -1.7,
+          "n": 1002,
+          "mean_diff_yen": -1.8,
           "ci95": [
-            -54.8,
-            51.6
+            -55.0,
+            51.4
           ]
         },
         "verdict": "no_difference",
         "progress_pct": 100,
         "first_date": "2026-10-18",
         "jev": {
-          "n": 377,
-          "graded_races": 1269,
+          "n": 381,
+          "graded_races": 1289,
           "hits": 45,
-          "profit_yen": -12450,
-          "roi_pct": 67.0,
-          "hit_rate_pct": 11.9,
-          "roi_without_largest_win_pct": 60.6
+          "profit_yen": -12850,
+          "roi_pct": 66.3,
+          "hit_rate_pct": 11.8,
+          "roi_without_largest_win_pct": 59.9
         },
-        "jev_note": "Jev実験の期間（確定 2026-12-11 まで）。心得集とは対象レースが違う参考値",
+        "jev_note": "Jev実験の期間（確定 2026-12-12 まで）。心得集とは対象レースが違う参考値",
         "playbook_jev": {
-          "n": 189,
-          "graded_races": 982,
+          "n": 192,
+          "graded_races": 1002,
           "hits": 23,
-          "profit_yen": -5250,
-          "roi_pct": 72.2,
-          "hit_rate_pct": 12.2,
-          "roi_without_largest_win_pct": 57.3
+          "profit_yen": -5550,
+          "roi_pct": 71.1,
+          "hit_rate_pct": 12.0,
+          "roi_without_largest_win_pct": 56.4
         },
         "jev_effect": {
           "metric": "forced_selected",
           "baseline": {
-            "graded_races": 134,
-            "purchased_races": 134,
+            "graded_races": 135,
+            "purchased_races": 135,
             "hits": 17,
-            "hit_rate_pct": 12.7,
-            "invest_yen": 13400,
+            "hit_rate_pct": 12.6,
+            "invest_yen": 13500,
             "return_yen": 7800,
-            "profit_yen": -5600,
-            "roi_pct": 58.2,
+            "profit_yen": -5700,
+            "roi_pct": 57.8,
             "max_drawdown_yen": 5910,
             "longest_losing_streak": 30,
             "largest_single_race_return_yen": 910,
             "largest_single_race_profit_yen": 810,
             "largest_return_share_pct": 11.7,
             "top3_return_share_pct": 28.2,
-            "profit_without_largest_win_yen": -6410,
-            "roi_without_largest_win_pct": 51.8,
-            "profit_without_top3_wins_yen": -7500,
-            "roi_without_top3_wins_pct": 42.7
+            "profit_without_largest_win_yen": -6510,
+            "roi_without_largest_win_pct": 51.4,
+            "profit_without_top3_wins_yen": -7600,
+            "roi_without_top3_wins_pct": 42.4
           },
           "playbook": {
-            "graded_races": 134,
-            "purchased_races": 134,
+            "graded_races": 135,
+            "purchased_races": 135,
             "hits": 19,
-            "hit_rate_pct": 14.2,
-            "invest_yen": 13400,
+            "hit_rate_pct": 14.1,
+            "invest_yen": 13500,
             "return_yen": 9020,
-            "profit_yen": -4380,
-            "roi_pct": 67.3,
+            "profit_yen": -4480,
+            "roi_pct": 66.8,
             "max_drawdown_yen": 5080,
             "longest_losing_streak": 21,
             "largest_single_race_return_yen": 910,
             "largest_single_race_profit_yen": 810,
             "largest_return_share_pct": 10.1,
             "top3_return_share_pct": 24.9,
-            "profit_without_largest_win_yen": -5190,
-            "roi_without_largest_win_pct": 61.0,
-            "profit_without_top3_wins_yen": -6330,
-            "roi_without_top3_wins_pct": 51.7
+            "profit_without_largest_win_yen": -5290,
+            "roi_without_largest_win_pct": 60.5,
+            "profit_without_top3_wins_yen": -6430,
+            "roi_without_top3_wins_pct": 51.3
           },
           "diff": {
-            "n": 134,
-            "mean_diff_yen": 9.1,
+            "n": 135,
+            "mean_diff_yen": 9.0,
             "ci95": [
               0.0,
-              23.4
+              23.2
             ]
           },
           "verdict": "accruing",
-          "progress_pct": 26.8
+          "progress_pct": 27.0
         }
       },
       {
@@ -267,129 +267,129 @@
         "label": "Claude",
         "kind": "strong",
         "baseline": {
-          "n": 898,
-          "graded_races": 898,
-          "purchased_races": 898,
-          "hits": 353,
+          "n": 918,
+          "graded_races": 918,
+          "purchased_races": 918,
+          "hits": 361,
           "hit_rate_pct": 39.3,
-          "invest_yen": 449000,
-          "return_yen": 332920,
-          "profit_yen": -116080,
-          "roi_pct": 74.1,
+          "invest_yen": 459000,
+          "return_yen": 338110,
+          "profit_yen": -120890,
+          "roi_pct": 73.7,
           "max_drawdown_yen": 123930,
           "longest_losing_streak": 11,
           "largest_single_race_return_yen": 5210,
           "largest_single_race_profit_yen": 4710,
-          "largest_return_share_pct": 1.6,
-          "top3_return_share_pct": 4.3,
-          "profit_without_largest_win_yen": -120790,
-          "roi_without_largest_win_pct": 73.1,
-          "profit_without_top3_wins_yen": -128740,
-          "roi_without_top3_wins_pct": 71.2
+          "largest_return_share_pct": 1.5,
+          "top3_return_share_pct": 4.2,
+          "profit_without_largest_win_yen": -125600,
+          "roi_without_largest_win_pct": 72.6,
+          "profit_without_top3_wins_yen": -133550,
+          "roi_without_top3_wins_pct": 70.8
         },
         "playbook": {
-          "n": 898,
-          "graded_races": 898,
-          "purchased_races": 898,
-          "hits": 366,
-          "hit_rate_pct": 40.8,
-          "invest_yen": 449000,
-          "return_yen": 341140,
-          "profit_yen": -107860,
-          "roi_pct": 76.0,
-          "max_drawdown_yen": 109450,
+          "n": 918,
+          "graded_races": 918,
+          "purchased_races": 918,
+          "hits": 373,
+          "hit_rate_pct": 40.6,
+          "invest_yen": 459000,
+          "return_yen": 345720,
+          "profit_yen": -113280,
+          "roi_pct": 75.3,
+          "max_drawdown_yen": 114870,
           "longest_losing_streak": 9,
           "largest_single_race_return_yen": 4350,
           "largest_single_race_profit_yen": 3850,
           "largest_return_share_pct": 1.3,
           "top3_return_share_pct": 3.7,
-          "profit_without_largest_win_yen": -111710,
-          "roi_without_largest_win_pct": 75.1,
-          "profit_without_top3_wins_yen": -119070,
-          "roi_without_top3_wins_pct": 73.4
+          "profit_without_largest_win_yen": -117130,
+          "roi_without_largest_win_pct": 74.5,
+          "profit_without_top3_wins_yen": -124490,
+          "roi_without_top3_wins_pct": 72.8
         },
         "diff": {
-          "n": 898,
-          "mean_diff_yen": 9.2,
+          "n": 918,
+          "mean_diff_yen": 8.3,
           "ci95": [
-            -34.3,
-            50.6
+            -32.9,
+            47.3
           ]
         },
         "verdict": "no_difference",
         "progress_pct": 100,
         "first_date": "2026-10-18",
         "jev": {
-          "n": 294,
-          "graded_races": 1269,
-          "hits": 38,
-          "profit_yen": -8610,
-          "roi_pct": 70.7,
-          "hit_rate_pct": 12.9,
-          "roi_without_largest_win_pct": 65.3
+          "n": 297,
+          "graded_races": 1289,
+          "hits": 39,
+          "profit_yen": -8460,
+          "roi_pct": 71.5,
+          "hit_rate_pct": 13.1,
+          "roi_without_largest_win_pct": 66.1
         },
-        "jev_note": "Jev実験の期間（確定 2026-12-11 まで）。心得集とは対象レースが違う参考値",
+        "jev_note": "Jev実験の期間（確定 2026-12-12 まで）。心得集とは対象レースが違う参考値",
         "playbook_jev": {
-          "n": 169,
-          "graded_races": 982,
+          "n": 172,
+          "graded_races": 1002,
           "hits": 23,
-          "profit_yen": -5850,
-          "roi_pct": 65.4,
-          "hit_rate_pct": 13.6,
-          "roi_without_largest_win_pct": 61.4
+          "profit_yen": -6150,
+          "roi_pct": 64.2,
+          "hit_rate_pct": 13.4,
+          "roi_without_largest_win_pct": 60.4
         },
         "jev_effect": {
           "metric": "forced_selected",
           "baseline": {
-            "graded_races": 112,
-            "purchased_races": 112,
+            "graded_races": 114,
+            "purchased_races": 114,
             "hits": 17,
-            "hit_rate_pct": 15.2,
-            "invest_yen": 11200,
+            "hit_rate_pct": 14.9,
+            "invest_yen": 11400,
             "return_yen": 8680,
-            "profit_yen": -2520,
-            "roi_pct": 77.5,
+            "profit_yen": -2720,
+            "roi_pct": 76.1,
             "max_drawdown_yen": 3280,
             "longest_losing_streak": 22,
             "largest_single_race_return_yen": 1660,
             "largest_single_race_profit_yen": 1560,
             "largest_return_share_pct": 19.1,
             "top3_return_share_pct": 33.8,
-            "profit_without_largest_win_yen": -4080,
-            "roi_without_largest_win_pct": 63.2,
-            "profit_without_top3_wins_yen": -5150,
-            "roi_without_top3_wins_pct": 52.8
+            "profit_without_largest_win_yen": -4280,
+            "roi_without_largest_win_pct": 62.1,
+            "profit_without_top3_wins_yen": -5350,
+            "roi_without_top3_wins_pct": 51.8
           },
           "playbook": {
-            "graded_races": 112,
-            "purchased_races": 112,
+            "graded_races": 114,
+            "purchased_races": 114,
             "hits": 18,
-            "hit_rate_pct": 16.1,
-            "invest_yen": 11200,
+            "hit_rate_pct": 15.8,
+            "invest_yen": 11400,
             "return_yen": 8360,
-            "profit_yen": -2840,
-            "roi_pct": 74.6,
-            "max_drawdown_yen": 3230,
-            "longest_losing_streak": 17,
+            "profit_yen": -3040,
+            "roi_pct": 73.3,
+            "max_drawdown_yen": 3430,
+            "longest_losing_streak": 19,
             "largest_single_race_return_yen": 690,
             "largest_single_race_profit_yen": 590,
             "largest_return_share_pct": 8.3,
             "top3_return_share_pct": 23.7,
-            "profit_without_largest_win_yen": -3430,
-            "roi_without_largest_win_pct": 69.1,
-            "profit_without_top3_wins_yen": -4520,
-            "roi_without_top3_wins_pct": 58.5
+            "profit_without_largest_win_yen": -3630,
+            "roi_without_largest_win_pct": 67.9,
+            "profit_without_top3_wins_yen": -4720,
+            "roi_without_top3_wins_pct": 57.5
           },
           "diff": {
-            "n": 112,
-            "mean_diff_yen": -2.9,
+            "n": 114,
+            "mean_diff_yen": -2.8,
             "ci95": [
-              -38.7,
-              24.3
+              -38.0,
+              24.2
             ]
           },
           "verdict": "accruing",
-          "progress_pct": 22.4
+          "progress_pct": 22.8
         }
       },
       {
@@ -455,53 +455,53 @@
         "label": "学習Qwen（Claude先生）",
         "kind": "local",
         "baseline": {
-          "n": 1002,
-          "graded_races": 1002,
-          "purchased_races": 1002,
-          "hits": 336,
-          "hit_rate_pct": 33.5,
-          "invest_yen": 500800,
-          "return_yen": 341860,
-          "profit_yen": -158940,
-          "roi_pct": 68.3,
-          "max_drawdown_yen": 163000,
+          "n": 1022,
+          "graded_races": 1022,
+          "purchased_races": 1022,
+          "hits": 345,
+          "hit_rate_pct": 33.8,
+          "invest_yen": 510800,
+          "return_yen": 351770,
+          "profit_yen": -159030,
+          "roi_pct": 68.9,
+          "max_drawdown_yen": 163500,
           "longest_losing_streak": 22,
           "largest_single_race_return_yen": 6310,
           "largest_single_race_profit_yen": 5810,
           "largest_return_share_pct": 1.8,
-          "top3_return_share_pct": 5.1,
-          "profit_without_largest_win_yen": -164750,
-          "roi_without_largest_win_pct": 67.1,
-          "profit_without_top3_wins_yen": -175030,
-          "roi_without_top3_wins_pct": 64.9
+          "top3_return_share_pct": 5.0,
+          "profit_without_largest_win_yen": -164840,
+          "roi_without_largest_win_pct": 67.7,
+          "profit_without_top3_wins_yen": -175120,
+          "roi_without_top3_wins_pct": 65.6
         },
         "playbook": {
-          "n": 1002,
-          "graded_races": 1002,
-          "purchased_races": 1002,
-          "hits": 343,
-          "hit_rate_pct": 34.2,
-          "invest_yen": 500900,
-          "return_yen": 365610,
-          "profit_yen": -135290,
-          "roi_pct": 73.0,
-          "max_drawdown_yen": 140220,
+          "n": 1022,
+          "graded_races": 1022,
+          "purchased_races": 1022,
+          "hits": 348,
+          "hit_rate_pct": 34.1,
+          "invest_yen": 510900,
+          "return_yen": 369820,
+          "profit_yen": -141080,
+          "roi_pct": 72.4,
+          "max_drawdown_yen": 141080,
           "longest_losing_streak": 15,
           "largest_single_race_return_yen": 12320,
           "largest_single_race_profit_yen": 11820,
-          "largest_return_share_pct": 3.4,
+          "largest_return_share_pct": 3.3,
           "top3_return_share_pct": 6.7,
-          "profit_without_largest_win_yen": -147110,
-          "roi_without_largest_win_pct": 70.6,
-          "profit_without_top3_wins_yen": -158430,
-          "roi_without_top3_wins_pct": 68.3
+          "profit_without_largest_win_yen": -152900,
+          "roi_without_largest_win_pct": 70.0,
+          "profit_without_top3_wins_yen": -164220,
+          "roi_without_top3_wins_pct": 67.8
         },
         "diff": {
-          "n": 1002,
-          "mean_diff_yen": 23.6,
+          "n": 1022,
+          "mean_diff_yen": 17.6,
           "ci95": [
-            -31.7,
-            79.5
+            -40.3,
+            73.3
           ]
         },
         "verdict": "no_difference",
@@ -513,53 +513,53 @@
         "label": "学習Qwen（Grok+X先生）",
         "kind": "local",
         "baseline": {
-          "n": 1002,
-          "graded_races": 1002,
-          "purchased_races": 1002,
-          "hits": 390,
+          "n": 1022,
+          "graded_races": 1022,
+          "purchased_races": 1022,
+          "hits": 398,
           "hit_rate_pct": 38.9,
-          "invest_yen": 497800,
-          "return_yen": 372290,
-          "profit_yen": -125510,
-          "roi_pct": 74.8,
-          "max_drawdown_yen": 129030,
+          "invest_yen": 507800,
+          "return_yen": 377490,
+          "profit_yen": -130310,
+          "roi_pct": 74.3,
+          "max_drawdown_yen": 130650,
           "longest_losing_streak": 15,
           "largest_single_race_return_yen": 4420,
           "largest_single_race_profit_yen": 3920,
           "largest_return_share_pct": 1.2,
-          "top3_return_share_pct": 3.2,
-          "profit_without_largest_win_yen": -129430,
-          "roi_without_largest_win_pct": 74.0,
-          "profit_without_top3_wins_yen": -135760,
-          "roi_without_top3_wins_pct": 72.6
+          "top3_return_share_pct": 3.1,
+          "profit_without_largest_win_yen": -134230,
+          "roi_without_largest_win_pct": 73.5,
+          "profit_without_top3_wins_yen": -140560,
+          "roi_without_top3_wins_pct": 72.2
         },
         "playbook": {
-          "n": 1002,
-          "graded_races": 1002,
-          "purchased_races": 1002,
-          "hits": 382,
-          "hit_rate_pct": 38.1,
-          "invest_yen": 500300,
-          "return_yen": 398220,
-          "profit_yen": -102080,
-          "roi_pct": 79.6,
-          "max_drawdown_yen": 104570,
+          "n": 1022,
+          "graded_races": 1022,
+          "purchased_races": 1022,
+          "hits": 392,
+          "hit_rate_pct": 38.4,
+          "invest_yen": 510300,
+          "return_yen": 405680,
+          "profit_yen": -104620,
+          "roi_pct": 79.5,
+          "max_drawdown_yen": 105900,
           "longest_losing_streak": 12,
           "largest_single_race_return_yen": 7700,
           "largest_single_race_profit_yen": 7200,
           "largest_return_share_pct": 1.9,
-          "top3_return_share_pct": 5.0,
-          "profit_without_largest_win_yen": -109280,
+          "top3_return_share_pct": 4.9,
+          "profit_without_largest_win_yen": -111820,
           "roi_without_largest_win_pct": 78.1,
-          "profit_without_top3_wins_yen": -120590,
+          "profit_without_top3_wins_yen": -123130,
           "roi_without_top3_wins_pct": 75.8
         },
         "diff": {
-          "n": 1002,
-          "mean_diff_yen": 23.4,
+          "n": 1022,
+          "mean_diff_yen": 25.1,
           "ci95": [
-            -24.9,
-            72.2
+            -22.2,
+            75.2
           ]
         },
         "verdict": "no_difference",
@@ -569,42 +569,42 @@
     ]
   },
   "jev_summary": {
-    "latest_result_date": "2026-12-11",
-    "graded_races": 1269,
+    "latest_result_date": "2026-12-12",
+    "graded_races": 1289,
     "comparisons": [
       {
         "key": "codex",
         "label": "Codex",
-        "graded_races": 1269,
-        "selected_races": 377,
-        "raw_roi_pct": 76.7,
-        "jev_roi_pct": 67.0,
-        "roi_delta_pt": -9.7,
+        "graded_races": 1289,
+        "selected_races": 381,
+        "raw_roi_pct": 76.5,
+        "jev_roi_pct": 66.3,
+        "roi_delta_pt": -10.2,
         "raw_hit_rate_pct": 10.9,
-        "jev_hit_rate_pct": 11.9
+        "jev_hit_rate_pct": 11.8
       },
       {
         "key": "claude",
         "label": "Claude",
-        "graded_races": 1269,
-        "selected_races": 294,
-        "raw_roi_pct": 76.9,
-        "jev_roi_pct": 70.7,
-        "roi_delta_pt": -6.2,
-        "raw_hit_rate_pct": 11.6,
-        "jev_hit_rate_pct": 12.9
+        "graded_races": 1289,
+        "selected_races": 297,
+        "raw_roi_pct": 76.8,
+        "jev_roi_pct": 71.5,
+        "roi_delta_pt": -5.3,
+        "raw_hit_rate_pct": 11.7,
+        "jev_hit_rate_pct": 13.1
       }
     ],
     "action_purchased_races": 0,
     "value_experiment": {
-      "graded_races": 640,
-      "raw_roi_pct": 68.3,
-      "fixed_jev_forced_roi_pct": 80.8,
+      "graded_races": 660,
+      "raw_roi_pct": 66.8,
+      "fixed_jev_forced_roi_pct": 80.9,
       "fixed_jev_action_purchased_races": 0
     }
   },
   "playbooks": {
-    "week_start": "2026-12-06",
+    "week_start": "2026-12-07",
     "models": [
       {
         "key": "codex",
@@ -612,10 +612,10 @@
         "reflector": "claude",
         "status": "ok",
         "active_count": 22,
-        "updated_for": "2026-12-12",
+        "updated_for": "2026-12-13",
         "week_changes": {
           "add": 1,
-          "update": 4,
+          "update": 5,
           "disable": 0
         },
         "top_items": [
@@ -623,28 +623,28 @@
             "id": "codex-003",
             "text": "1号艇が1着本線のとき、4号艇の勝率が3.7以上なら1-4-2か1-4-3を必ず1点入れ、1-2-x/1-3-xだけで固めない。4号艇が4.5以上、または2号艇より高ければ両方入れる。1-4-xは2点以内(蒲郡11は1-4-3、児島6・津2・大村12は1-4-2、児島7・戸田7は1-4-3)。",
             "status": "active",
-            "n": 419,
-            "hits": 177,
-            "profit_yen": -33470,
-            "roi_pct": 84.0
+            "n": 427,
+            "hits": 178,
+            "profit_yen": -36780,
+            "roi_pct": 82.8
           },
           {
             "id": "codex-004",
             "text": "1号艇がstrongまたはmiddleで2号艇が勝率3.8以上なら、5点中に1-2-3を必ず1点入れる。5・6号艇を2着にした1-5-x/1-6-xや1-4-2など4〜6号艇絡みだけで固めない(唐津10・蒲郡11は1-2-3、多摩川9・住之江1・若松10は1-2-3を外し、住之江1・若松10は結果1-2-3)。",
             "status": "active",
-            "n": 409,
-            "hits": 183,
-            "profit_yen": -31640,
-            "roi_pct": 84.5
+            "n": 417,
+            "hits": 185,
+            "profit_yen": -34350,
+            "roi_pct": 83.5
           },
           {
             "id": "codex-002",
-            "text": "1号艇strongの本線では、5点を2〜4号艇だけの2・3着で固めない。5号艇が勝率5.0以上なら1-2-5/1-3-5/1-5-xを1〜2点必ず入れ、3着5号艇(1-x-5)を最低1点含める。5.0未満でも5点に5号艇が1点も無いなら1点は1-x-5に替える(多摩川12は1-3-5、福岡7は1-4-5、鳴門3は1-2-5、下関12は1-3-5)。6号艇が上位なら1-6-xも1点。",
+            "text": "1号艇strongの本線では5号艇を2・3着から外さない。5号艇5.0以上は1-5-x/1-x-5を1〜2点、未満でも1-x-5を1点入れる。さらに1-5-4か1-5-2を1点入れる(下関11・住之江5は1-5-4、下関2・児島11は1-5-2が結果)。",
             "status": "active",
-            "n": 401,
-            "hits": 163,
-            "profit_yen": -39770,
-            "roi_pct": 80.2
+            "n": 411,
+            "hits": 166,
+            "profit_yen": -43030,
+            "roi_pct": 79.1
           }
         ]
       },
@@ -654,7 +654,7 @@
         "reflector": "codex",
         "status": "ok",
         "active_count": 30,
-        "updated_for": "2026-12-12",
+        "updated_for": "2026-12-13",
         "week_changes": {
           "add": 0,
           "update": 9,
@@ -674,19 +674,19 @@
             "id": "claude-001",
             "text": "低～中風・低～中波で6号艇がA級または勝率5.0以上なら、1号艇の強弱を問わず6号艇3着を最低1点入れる。1号艇weakで6号艇がA級・勝率6.0以上なら、6号艇2着も最低1点検討する。",
             "status": "active",
-            "n": 168,
+            "n": 171,
             "hits": 72,
-            "profit_yen": -19170,
-            "roi_pct": 77.2
+            "profit_yen": -20670,
+            "roi_pct": 75.8
           },
           {
             "id": "claude-002",
             "text": "1号艇weakでも低～中風・低～中波で勝率4.1以上なら、1頭を最低2点残す。2号艇が勝率4.7以上なら1-2を最低1点、5号艇が勝率4.7以上なら1-2-5または1-5を加え、外艇の級別優位だけで1号艇を頭から外さない。",
             "status": "active",
-            "n": 127,
+            "n": 128,
             "hits": 29,
-            "profit_yen": -24580,
-            "roi_pct": 61.3
+            "profit_yen": -25080,
+            "roi_pct": 60.8
           }
         ]
       },
@@ -710,7 +710,7 @@
         "reflector": "claude",
         "status": "ok",
         "active_count": 20,
-        "updated_for": "2026-12-12",
+        "updated_for": "2026-12-13",
         "week_changes": {
           "add": 2,
           "update": 5,
@@ -724,10 +724,10 @@
         "reflector": "claude",
         "status": "ok",
         "active_count": 26,
-        "updated_for": "2026-12-10",
+        "updated_for": "2026-12-13",
         "week_changes": {
           "add": 3,
-          "update": 3,
+          "update": 5,
           "disable": 0
         },
         "top_items": []
@@ -739,26 +739,26 @@
     "note": "過去30日（9/15〜10/14）の検証はまだ実施していません。"
   },
   "overall": {
-    "latest_result_date": "2026-12-11",
+    "latest_result_date": "2026-12-12",
     "periods": {
       "weekly": {
         "label": "直近7日",
-        "start_date": "2026-12-05",
-        "end_date": "2026-12-11",
+        "start_date": "2026-12-06",
+        "end_date": "2026-12-12",
         "combined": {
-          "n": 695,
-          "hits": 291,
-          "invest": 344500,
-          "return": 286060,
-          "profit": -58440,
-          "roi": 83.0,
-          "hit_rate": 41.9,
-          "max_drawdown": 70600,
-          "longest_losing_streak": 23,
-          "roi_without_largest_win": 81.9,
-          "roi_without_top3_wins": 79.5,
-          "largest_return_share": 1.5,
-          "top3_return_share": 4.6,
+          "n": 686,
+          "hits": 286,
+          "invest": 340500,
+          "return": 268980,
+          "profit": -71520,
+          "roi": 79.0,
+          "hit_rate": 41.7,
+          "max_drawdown": 76260,
+          "longest_losing_streak": 30,
+          "roi_without_largest_win": 77.8,
+          "roi_without_top3_wins": 75.4,
+          "largest_return_share": 1.6,
+          "top3_return_share": 4.9,
           "assessment": {
             "code": "loss_unconfirmed",
             "label": "赤字・優位未確認",
@@ -769,30 +769,30 @@
           }
         },
         "top_model": {
-          "label": "Codex",
-          "profit": -3200,
-          "roi": 95.0,
-          "n": 128
+          "label": "Gemini",
+          "profit": -6260,
+          "roi": 81.4,
+          "n": 71
         },
         "positive_models": 0,
         "measured_models": 6
       },
       "monthly": {
         "label": "直近30日",
-        "start_date": "2026-11-12",
-        "end_date": "2026-12-11",
+        "start_date": "2026-11-13",
+        "end_date": "2026-12-12",
         "combined": {
-          "n": 2967,
-          "hits": 1095,
-          "invest": 1466900,
-          "return": 1088380,
-          "profit": -378520,
-          "roi": 74.2,
-          "hit_rate": 36.9,
-          "max_drawdown": 390680,
+          "n": 2978,
+          "hits": 1102,
+          "invest": 1472300,
+          "return": 1093420,
+          "profit": -378880,
+          "roi": 74.3,
+          "hit_rate": 37.0,
+          "max_drawdown": 388900,
           "longest_losing_streak": 35,
-          "roi_without_largest_win": 72.7,
-          "roi_without_top3_wins": 71.9,
+          "roi_without_largest_win": 72.8,
+          "roi_without_top3_wins": 72.0,
           "largest_return_share": 2.0,
           "top3_return_share": 3.2,
           "assessment": {
@@ -806,9 +806,9 @@
         },
         "top_model": {
           "label": "Gemini",
-          "profit": -23850,
-          "roi": 82.8,
-          "n": 306
+          "profit": -27550,
+          "roi": 80.9,
+          "n": 317
         },
         "positive_models": 0,
         "measured_models": 6
@@ -816,15 +816,14 @@
     },
     "decision_sample": 500
   },
-  "errors": [],
   "research": {
     "start": "2026-12-13",
-    "updated_at": "2026-12-12T21:06:24.016914+09:00",
+    "updated_at": "2026-12-13T10:02:18.601047+09:00",
     "astra_scheduled_date": "2026-12-13",
     "astra_schedule_expired": false,
     "pick_strategies": {
-      "target_races": 0,
-      "captured": 0,
+      "target_races": 20,
+      "captured": 16,
       "settled": 0,
       "primary_common_races": 0,
       "sample_goal": 500,
@@ -1421,5 +1420,6 @@
         }
       }
     ]
-  }
+  },
+  "errors": []
 }
