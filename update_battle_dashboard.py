@@ -6,8 +6,8 @@
   1. 必要な当日CSVを daily_data/ -> dashboard/public/daily_data/ にコピー
   2. generate_battle_data.py  (1回目: daily_race_info.json を生成)
   3. generate_gemini_predictions.py  (race_info.json を読んで Gemini 予測)
-  4. predict_gemma_ft.py  (race_info.json を読んで 学習版Gemma 予測 / Ollama)
-  5. generate_battle_data.py  (2回目: Gemini と 学習版Gemma を取り込んだ最終版)
+  4. predict_gemma_ft.py  (race_info.json を読んで 学習Qwen 2系統を予測 / Ollama)
+  5. generate_battle_data.py  (2回目: Gemini と 学習Qwen を取り込んだ最終版)
   6. model_performance.py  (モデル比較の7日/30日/全期間集計)
   7. jev_shadow.py  (既存買い目をJevでシャドー審査。実購入は変更しない)
   8. jev_pairing_performance.py  (Codex/ClaudeとJevの確定済み比較成績)
@@ -26,6 +26,7 @@
   --skip-codex  : Codex 予測をスキップ (ChatGPT利用枠を使わない)
   --skip-claude : Claude 予測をスキップ (Claude Max利用枠を使わない)
   --skip-jev    : Jevシャドー審査をスキップ (既存の購入判断には影響しない)
+  BOAT_LOCAL_LLM=off : 学習版ローカルLLMを呼ばない
 
 心得集の振り返り (playbook_reflect.py) はここでは動かさない。2026-10-17 に朝に入れたところ
 Claude の応答待ちで予測が約2時間遅れたため、夜の run_daily.bat へ移した。
@@ -34,6 +35,7 @@ import os
 import sys
 import io
 import time
+from utils.local_llm import local_llm_enabled
 import shutil
 import subprocess
 from datetime import datetime
@@ -238,14 +240,14 @@ def main():
         run_py("generate_claude_predictions.py", allow_fail=True)
 
     # 学習済みローカルLLM 予測（Ollama 未起動/未登録でも、他を止めず続行）
+    # 学習Gemma（Gemini先生）は2026-11-07でテスト終了。履歴は残し、新規生成だけ止める。
     # 2026-09-07: Claude先生枠・Grok+X先生枠をQwen弟子へ切替
     # （115レースバックテストで同一教師のGemma弟子を全指標で上回ったため。
     #   CSV/タグ名は対戦履歴の連続性維持のため従来のまま）
-    if skip_gemma:
-        log("--skip-gemma 指定のため 学習版ローカルLLM 予測をスキップ")
+    if skip_gemma or not local_llm_enabled():
+        reason = "--skip-gemma" if skip_gemma else "BOAT_LOCAL_LLM=off"
+        log(f"{reason} 指定のため 学習版ローカルLLM 予測をスキップ")
     else:
-        run_py("predict_gemma_ft.py", allow_fail=True, extra_args=[
-            "--learning-key", "gemma_ft"])  # Gemini先生版(既定 gemma-boat:1b)
         run_py("predict_gemma_ft.py", allow_fail=True, extra_args=[
             "--model", "qwen-boat-claude:1.7b",
             "--out", "daily_gemma_claude_predictions.csv",

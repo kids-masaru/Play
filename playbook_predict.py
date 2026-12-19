@@ -2,7 +2,8 @@
 
 - 既存の予測と同じ入力（daily_race_info.json・同じ学習情報）に、その日の心得集だけを足して予測する。
   違いを心得集だけにして「なし／あり」を同じレースで比べるため。
-- 対象：Codex・Claude・学習Gemma（Gemini先生）・学習Qwen（Claude先生）・学習Qwen（Grok+X先生）。
+- 対象：Codex・Claude・学習Qwen（Claude先生）・学習Qwen（Grok+X先生）。
+  学習Gemma（Gemini先生）は2026-11-07で新規テストを終了し、履歴だけを残す。
 - 出力は既存とは別のCSV（daily_<model>_playbook_predictions.csv）。既存の予測・買い目・
   LINE・実購入には一切使わない。
 - 心得集が空のモデルは予測しない（入力が既存と同じになり比較の意味がないため）。
@@ -26,6 +27,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 import playbook as pb
+from utils.local_llm import local_llm_enabled
 
 # 既存の予測スクリプトの部品を使い回す。predict_gemma_ft は読み込み時に sys.stdout を
 # 差し替えるため、何かを表示する前（ここ）で読み込む。途中で読み込むと、それまでの表示が
@@ -78,6 +80,9 @@ STREAMS: dict[str, dict[str, str]] = {
         "ollama_model": "qwen-boat-grok-x-v2:1.7b",
     },
 }
+
+# STREAMSには過去データの再現用としてGemma FTを残すが、日次の既定対象からは外す。
+ACTIVE_MODEL_KEYS = ("codex", "claude", "qwen_claude", "qwen_grok_x")
 
 # Codex・Claude 用の出力形式：既存の5点予測に「実際に使った心得のID」を足す。
 # 既存のスキーマファイル（Codexと共用）は変えずに、ここで別に持つ。
@@ -419,6 +424,8 @@ def predict_model(
     stream = STREAMS[model_key]
     out_path = Path(data_dir) / stream["file"]
     result: dict[str, Any] = {"model_key": model_key, "target_date": target_date}
+    if stream["kind"] == "local" and not local_llm_enabled():
+        return {**result, "status": "local_disabled"}
     try:
         snapshot = pb.load_snapshot(model_key, target_date, base_dir)
         if snapshot is None or snapshot["active_count"] == 0:
@@ -494,6 +501,8 @@ def format_result(outcome: dict[str, Any]) -> str:
         return f"{head}: 今日の分は保存済み"
     if status == "dry_run":
         return f"{head}: DRY-RUN 対象 {outcome['pending']}レース（心得 {outcome['items']}件・{outcome['playbook_date']}版）"
+    if status == "local_disabled":
+        return f"{head}: BOAT_LOCAL_LLM=off のためスイッチで停止中"
     return f"[WARN] {head}: 失敗: {outcome.get('error')}"
 
 
@@ -501,8 +510,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="心得集あり版の予測を作ります（実験用）。")
     parser.add_argument(
         "--models",
-        default=",".join(pb.MODEL_KEYS),
-        help=f"対象モデル（カンマ区切り。既定: {','.join(pb.MODEL_KEYS)}）",
+        default=None,
+        help=f"対象モデル（カンマ区切り。既定: {','.join(ACTIVE_MODEL_KEYS)}。BOAT_LOCAL_LLM=off ではローカルモデルを除外）",
     )
     parser.add_argument("--force", action="store_true", help="今日の保存済み分も作り直す")
     parser.add_argument("--dry-run", action="store_true", help="モデルを呼ばず、対象と心得集の版だけ確認")
@@ -511,11 +520,19 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    models = [m.strip() for m in args.models.split(",") if m.strip()]
+    models = list(ACTIVE_MODEL_KEYS) if args.models is None else [m.strip() for m in args.models.split(",") if m.strip()]
     unknown = [m for m in models if m not in STREAMS]
     if unknown:
         print(f"[ERROR] 心得集の対象外のモデルです: {', '.join(unknown)}", file=sys.stderr)
         return 2
+    if not local_llm_enabled():
+        disabled = [m for m in models if STREAMS[m]["kind"] == "local"]
+        if disabled:
+            prefix = "[WARN] " if args.models is not None else ""
+            print(f"{prefix}BOAT_LOCAL_LLM=off のためスイッチで停止中: {', '.join(disabled)}")
+        models = [m for m in models if STREAMS[m]["kind"] != "local"]
+        if not models:
+            return 0
     try:
         target_date, races = load_input()
     except (OSError, ValueError, json.JSONDecodeError) as error:

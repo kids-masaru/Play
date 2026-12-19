@@ -21,6 +21,7 @@ wheels/
 .installed.cfg
 *.egg
 .env
+.env.*
 .venv
 venv/
 ENV/
@@ -39,6 +40,8 @@ dashboard/public/daily_data/daily_odds_3t.csv
 # Logs
 *.log
 logs/
+logs*.txt
+logs*/**/*.txt
 main_run_out.txt
 debug_out.txt
 debug_out_utf8.txt
@@ -51,6 +54,10 @@ boatrace_result_*.txt
 
 # Artifacts & Temp
 /tmp/
+.codex-remote-attachments/
+unsloth_compiled*cache/
+/C*out_check.txt
+NOW.previous-*.md
 .gemini/
 .agents/
 
@@ -65,6 +72,11 @@ dashboard/.env.production.local
 
 # Credentials
 credentials.env
+*.pem
+*.key
+credentials*.json
+*service-account*.json
+secrets/
 *.json
 !expert_knowledge.json
 !toto/codex_toto_schema.json
@@ -98,6 +110,9 @@ data/
 !gemma_finetune/data/
 gemma_finetune/data/*.jsonl
 gemma_finetune/outputs/
+gemma_finetune/data/claude_batches/
+toto/qwen_data/
+reports/smoke_*.csv
 
 # CLV: 予測買い目の永続ログ（増え続ける内部生成物・ローカルに残せば十分）。締切オッズも同様。
 **/clv_prediction_log.csv
@@ -116,5 +131,8 @@ dashboard/.vite-check-dist/
 # 心得集（プレイブック）本体・日付版・変更履歴は非公開。公開は overview.json の要約だけ。
 daily_data/playbooks/
 dashboard/public/daily_data/playbooks/
+# 心得集あり版の予測には内部の心得ID・ハッシュ・推論ログが含まれる。移行時は別途コピーする。
+daily_data/*_playbook_predictions.csv
+dashboard/public/daily_data/*_playbook_predictions.csv
 # 心得集の週1見直しレポートは心得の本文を含むため非公開。
 reports/playbook_weekly_*.md

@@ -68,6 +68,10 @@ DET_EV_MIN = 2.0         # EV 2.0未満は除外（LLM版より厳しめ）
 DET_ODDS_MAX = 500       # 500倍超は除外（極端 moonshot）
 DET_TOP_N_COMBOS = 4     # 1レース最大 4 combo
 
+# 基本GemmaのLLM並走テストは2026-11-07で終了。過去のStakes履歴は残すが、
+# 新しい推論・買い目は作らない。LightGBMの決定論版は引き続き生成する。
+BASIC_GEMMA_MONITORING_ENABLED = False
+
 # LINE通知（main_runner.py と同じ）
 from linebot import LineBotApi
 from linebot.models import TextSendMessage
@@ -425,11 +429,15 @@ EV = AI推定確率 × 実オッズ。EV > 1.0 は長期的にプラス収支が
 ■最終推奨買い目
 （EV > 1.0 の買い目から、1-2-3, 1-3-2 のように記載。EV値も併記すること）"""
 
-        print("    -> EV強化版AI 推論中...", end=" ", flush=True)
-        start_time = time.time()
-        response = call_deepseek(prompt)
-        elapsed = time.time() - start_time
-        print(f"完了 ({elapsed:.0f}秒)")
+        if BASIC_GEMMA_MONITORING_ENABLED:
+            print("    -> EV強化版AI 推論中...", end=" ", flush=True)
+            start_time = time.time()
+            response = call_deepseek(prompt)
+            elapsed = time.time() - start_time
+            print(f"完了 ({elapsed:.0f}秒)")
+        else:
+            response = "【基本Gemmaテスト終了】新規のLLM予測は生成していません。"
+            print("    -> 基本Gemmaテスト終了のためLLM推論をスキップ")
 
         # Kelly stakes: EV買い目ごとにケリー基準でステーク額を算出
         kelly_stakes_map = {}
@@ -440,7 +448,7 @@ EV = AI推定確率 × 実オッズ。EV > 1.0 は長期的にプラス収支が
 
         # ===== LLM版 =====
         # AIが選んだ買い目にケリー額を割り当て（EVデータにない買い目は最低100円）
-        chosen_eyes = parse_buy_str(response)
+        chosen_eyes = parse_buy_str(response) if BASIC_GEMMA_MONITORING_ENABLED else []
         stakes_for_race = {eye: kelly_stakes_map.get(eye, 100) for eye in chosen_eyes}
 
         # ===== 決定論版（並走、LLM不使用） =====

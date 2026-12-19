@@ -1,6 +1,7 @@
 """強いモデルが各モデルの結果を振り返り、心得集の差分を作って反映する（たすき掛け）。
 
-- Claude が Codex・学習Gemma・学習Qwen2種を、Codex が Claude を振り返る（自己採点しない）。
+- Claude が Codex・学習Qwen2種を、Codex が Claude を振り返る（自己採点しない）。
+  学習Gemmaは2026-11-07で新規テストを終了し、過去の心得と成績だけを残す。
 - 材料は対象モデル自身の確定済み予測と、レース結果・事前情報だけ。他モデルの買い目は見せない。
 - 呼び出しは1モデル1日1回。前回の振り返り以降の新しいレースだけを、新しい順に最大20件使う
   （旧反省会のように古い順に処理して遅れが積み上がるのを避ける）。
@@ -53,6 +54,7 @@ MAX_EXPLANATION_CHARS = 200  # 材料に入れる各予測の理由文の上限
 CALL_TIMEOUT_SEC = 900
 
 LOCAL_MODELS = {"gemma_ft", "qwen_claude", "qwen_grok_x"}
+ACTIVE_MODEL_KEYS = ("codex", "claude", "qwen_claude", "qwen_grok_x")
 
 # 振り返り役の出力形式。Codex の構造化出力にも通るよう、全項目を required にして
 # 使わない項目は null を返させる。
@@ -603,8 +605,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--night", action="store_true", help="夜のバッチ用：18時以降なら翌日を対象日にする")
     parser.add_argument(
         "--models",
-        default=",".join(pb.MODEL_KEYS),
-        help=f"対象モデル（カンマ区切り。既定: {','.join(pb.MODEL_KEYS)}）",
+        default=",".join(ACTIVE_MODEL_KEYS),
+        help=f"対象モデル（カンマ区切り。既定: {','.join(ACTIVE_MODEL_KEYS)}）",
     )
     parser.add_argument("--force", action="store_true", help="今日済みでも振り返り直す")
     parser.add_argument("--dry-run", action="store_true", help="振り返り役を呼ばず、材料と指示文の大きさだけ確認")

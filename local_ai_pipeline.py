@@ -6,6 +6,7 @@ import requests
 import lightgbm as lgb
 from datetime import datetime, timedelta, timezone
 import database as db
+from utils.local_llm import local_llm_enabled
 
 # --- 設定 ---
 OLLAMA_URL = "http://localhost:11434/api/generate"
@@ -464,6 +465,9 @@ def score_race_with_lgb(model, features_dict):
 # =========================================================
 def run_predictions():
     print("\n=== Phase 1: 明日のレース予測（マルチエージェント討論） ===", flush=True)
+    use_local_llm = local_llm_enabled()
+    if not use_local_llm:
+        print("  > 統合天才AIの予測は BOAT_LOCAL_LLM=off のスイッチで停止中。", flush=True)
     df_prog = load_data(PROG_FILE)
     if df_prog.empty:
         print("  > 出走表データがありません。")
@@ -553,6 +557,10 @@ def run_predictions():
         
     if skipped_count > 0:
         print(f"  > 予測済み {skipped_count} 件をスキップ")
+
+    # LightGBMの計算は継続し、統合天才AIの予測・保存だけを止める。
+    if not use_local_llm:
+        return
         
     knowledge = load_knowledge()
     knowledge_str = json.dumps(knowledge, ensure_ascii=False, indent=2)
@@ -729,6 +737,9 @@ def run_predictions():
 # =========================================================
 def run_reflection():
     print("\n=== Phase 2: 昨日の予測の反省会（自動自己改善） ===", flush=True)
+    if not local_llm_enabled():
+        print("  > 統合天才AIの反省会は BOAT_LOCAL_LLM=off のスイッチで停止中。", flush=True)
+        return
     df_pred = load_data(PRED_FILE)
     df_res = load_data(RES_FILE)
 
