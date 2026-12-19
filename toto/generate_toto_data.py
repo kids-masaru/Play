@@ -5,6 +5,7 @@
   toto/data/gemini_round_<回号>.json    (predict_gemini.py) ※あれば
   toto/data/codex_round_<回号>.json     (predict_codex.py) ※あれば
   toto/data/claude_round_<回号>.json    (predict_claude.py) ※あれば
+  toto/data/grok_round_<回号>.json      (predict_grok.py) ※あれば
 出力:
   dashboard/public/daily_data/toto_info.json
 
@@ -138,6 +139,9 @@ def build(round_no, kuji_key=None, stats_model=None):
     clpath = os.path.join(DATA_DIR, f"claude_round_{round_no}.json")
     claude = load_json(clpath) if os.path.exists(clpath) else None
     clidx = prediction_index(claude)
+    grpath = os.path.join(DATA_DIR, f"grok_round_{round_no}.json")
+    grok = load_json(grpath) if os.path.exists(grpath) else None
+    gridx = prediction_index(grok)
     game_actual = load_game_actual(round_no)
     payouts = load_payouts()
 
@@ -155,22 +159,37 @@ def build(round_no, kuji_key=None, stats_model=None):
 
     matches = []
     official_actual = load_official_actual(round_no, kuji_key)
-    stat_n = stat_h = gem_n = gem_h = codex_n = codex_h = claude_n = claude_h = 0
+    stat_n = stat_h = gem_n = gem_h = codex_n = codex_h = claude_n = claude_h = grok_n = grok_h = 0
     for match_index, m in enumerate(sec["matches"]):
         key = (m.get("date"), m.get("home"), m.get("away"))
         g = gidx.get(key) or {}
         c = cidx.get(key) or {}
         cl = clidx.get(key) or {}
+        gr = gridx.get(key) or {}
         # toto公式のくじ結果を最優先にし、未取得時だけJリーグ収集結果へ戻す。
         actual = official_actual[match_index] if match_index < len(official_actual) else game_actual.get(key, "")
         gp = g.get("pick", "")
         cp = c.get("pick", "")
         clp = cl.get("pick", "")
-        # 統計確率はAI予測の成否と切り離す。古い予測ファイルに無い場合も最新履歴から補う。
-        stats = g.get("stats") or c.get("stats") or cl.get("stats")
-        if not stats and stats_model:
-            _, stats = build_context(m, stats_model)
+        grp = gr.get("pick", "")
+        # 統計確率はAI予測の成否と切り離し、現在の統計版で毎回再計算する。
+        # 各対象日より前だけを参照するため、過去回でも未来結果は混ざらない。
+        stats = g.get("stats") or c.get("stats") or cl.get("stats") or gr.get("stats")
+        if stats_model:
+            _, current_stats = build_context(m, stats_model)
+            if current_stats:
+                stats = current_stats
         sp = (stats or {}).get("pick", "")
+        vote_rates = (stats or {}).get("vote_rates") or m.get("vote_rates")
+        market_pick = ""
+        if isinstance(vote_rates, dict):
+            choices = {
+                "H": vote_rates.get("p_H"),
+                "D": vote_rates.get("p_D"),
+                "A": vote_rates.get("p_A"),
+            }
+            if all(value is not None for value in choices.values()):
+                market_pick = max(choices.items(), key=lambda item: float(item[1]))[0]
         if actual:
             if gp:
                 gem_n += 1
@@ -184,6 +203,10 @@ def build(round_no, kuji_key=None, stats_model=None):
                 claude_n += 1
                 if clp == actual:
                     claude_h += 1
+            if grp:
+                grok_n += 1
+                if grp == actual:
+                    grok_h += 1
             if sp:
                 stat_n += 1
                 if sp == actual:
@@ -198,6 +221,8 @@ def build(round_no, kuji_key=None, stats_model=None):
             "home": m.get("home"),
             "away": m.get("away"),
             "stats": stats,
+            "market_pick": market_pick,
+            "vote_rates": vote_rates,
             "gemini_pick": gp,
             "gemini_confidence": g.get("confidence", ""),
             "gemini_reasoning": g.get("reasoning", ""),
@@ -207,6 +232,9 @@ def build(round_no, kuji_key=None, stats_model=None):
             "claude_pick": clp,
             "claude_confidence": cl.get("confidence", ""),
             "claude_reasoning": cl.get("reasoning", ""),
+            "grok_pick": grp,
+            "grok_confidence": gr.get("confidence", ""),
+            "grok_reasoning": gr.get("reasoning", ""),
             "result": actual,  # 確定結果 H/D/A（未確定は空）
         })
 
@@ -227,11 +255,13 @@ def build(round_no, kuji_key=None, stats_model=None):
         "has_gemini": gem is not None,
         "has_codex": codex is not None,
         "has_claude": claude is not None,
+        "has_grok": grok is not None,
         "settled": bool(n_settled),
         "summary": {"stat": {"n": stat_n, "hits": stat_h},
                     "gemini": {"n": gem_n, "hits": gem_h},
                     "codex": {"n": codex_n, "hits": codex_h},
-                    "claude": {"n": claude_n, "hits": claude_h}},
+                    "claude": {"n": claude_n, "hits": claude_h},
+                    "grok": {"n": grok_n, "hits": grok_h}},
         "matches": matches,
     }
 
@@ -283,13 +313,14 @@ def main():
     n_gem = sum(1 for m in data["matches"] if m["gemini_pick"])
     n_codex = sum(1 for m in data["matches"] if m["codex_pick"])
     n_claude = sum(1 for m in data["matches"] if m["claude_pick"])
+    n_grok = sum(1 for m in data["matches"] if m["grok_pick"])
     n_stat = sum(1 for m in data["matches"] if m["stats"])
     print(f"=== toto表示データ生成 ===")
     print(f"第{data['round']}回 ({data['kuji']}) 試合{len(data['matches'])} "
           f"/ 締切 {data['deadline']}")
     print(
         f"Gemini予想あり {n_gem} / Codex予想あり {n_codex} / "
-        f"Claude予想あり {n_claude} / 統計予想あり {n_stat}"
+        f"Claude予想あり {n_claude} / Grok予想あり {n_grok} / 統計予想あり {n_stat}"
     )
     print(f"→ {os.path.abspath(OUT_JSON)}")
 

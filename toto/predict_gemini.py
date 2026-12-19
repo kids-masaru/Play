@@ -27,7 +27,8 @@ import time
 import datetime
 from pathlib import Path
 
-from model_feedback import STRATEGY_VERSION, load_model_feedback
+from model_feedback import PICK_GUIDANCE, STRATEGY_VERSION, load_model_feedback, match_key
+from runtime_env import get_runtime_value
 import unicodedata
 import pandas as pd
 
@@ -42,7 +43,6 @@ DATA_DIR = os.path.join(ROOT, "data")
 MATCHES_CSV = os.path.join(DATA_DIR, "jleague_matches.csv")
 
 MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
-SLEEP_BETWEEN_CALLS = 1.5
 KUJI_ORDER = ["toto", "mini_a", "mini_b", "goal3"]
 
 # toto公式とJリーグ履歴CSVで異なる代表的なチーム表記。
@@ -64,29 +64,41 @@ TEAM_ALIASES = {
 
 # fetch_toto_round の予測対象（mini/goal3 は toto の部分集合とは限らないため和集合を取る）
 
-PROMPT_TEMPLATE = """あなたはサッカーの予想に詳しいアナリストです。
-以下の1試合について、結果を「ホーム勝(H) / 引分(D) / アウェイ勝(A)」の3択で予想してください。
+BATCH_PROMPT_TEMPLATE = """あなたはサッカーの予想に詳しいアナリストです。
+これは予測精度を比較するシミュレーションです。実際の購入を勧めないでください。
 
-【試合】{home}（ホーム） vs {away}（アウェイ）
-【キックオフ】{date} {kickoff}
-{context}
-必ず次のフォーマットで日本語で回答してください（学習教材なので推論を丁寧に）。
+MATCH_DATA_JSONに含まれる全試合を、各1回ずつ「ホーム勝(H) / 引分(D) /
+アウェイ勝(A)」の3択で予想してください。統計確率と直近フォームは参考材料であり、
+そのままコピーする答えではありません。
 
-[推論]
-（なぜその結果になりそうか。チーム力・直近の調子・ホームアドバンテージ・データの見立てなどを3-5行で）
+{pick_guidance}
 
-[予想]
-（H か D か A のいずれか1文字だけ）
+HISTORICAL_MODEL_FEEDBACKは、対象回より前に確定したGemini自身の予測だけの集計です。
+サンプル数を確認し、直近の外れへ過剰反応しないでください。
 
-[自信度]
-（高 / 中 / 低 のいずれか）
+回答は説明文やMarkdownを付けず、次の形のJSONだけにしてください。
+{{"predictions":[{{"match_key":"入力と完全一致","pick":"H|D|A",
+"confidence":"高|中|低","reasoning":"日本語で簡潔に理由"}}]}}
+
+MATCH_DATA_JSON:
+{matches_json}
+
+HISTORICAL_MODEL_FEEDBACK:
+{feedback_json}
 """
 
 STATS_CONTEXT = """【参考データ（統計モデルによる推定）】
 - 勝敗確率の推定: ホーム勝 {ph:.0%} / 引分 {pd:.0%} / アウェイ勝 {pa:.0%}
 - {home} 直近フォーム: {home_form}
 - {away} 直近フォーム: {away_form}
-（この推定は得点期待値ベースの簡易モデル。鵜呑みにせず参考程度に）
+- Elo（ホーム補正前）: {home_elo:.0f} vs {away_elo:.0f}
+- 対戦前の直接対戦（最大5試合）: ホーム側{h2h_home}勝 / 引分{h2h_draw} / アウェイ側{h2h_away}勝
+（Poisson・Elo・直接対戦を合成した独立統計。鵜呑みにせず参考程度に）
+"""
+
+VOTE_CONTEXT = """【公式toto投票率（独立した市場ベースライン）】
+- ホーム勝 {ph:.1%} / 引分 {pd:.1%} / アウェイ勝 {pa:.1%}
+（人気の分布であって正解確率とは限らない。統計モデルとは別情報として扱う）
 """
 
 NO_STATS_CONTEXT = """【参考データ】
@@ -139,9 +151,12 @@ def normalize_team(toto_name, jleague_teams):
     return None
 
 
-def recent_form(df, team, n=5):
-    """直近n試合の W/D/L 文字列を返す（新しい順）。"""
-    rows = df[(df["home"] == team) | (df["away"] == team)].sort_values(
+def recent_form(df, team, before_date, n=5):
+    """予測日より前の直近n試合だけから W/D/L を返す（新しい順）。"""
+    rows = df[
+        ((df["home"] == team) | (df["away"] == team))
+        & (df["date"].astype(str) < str(before_date))
+    ].sort_values(
         ["date", "kickoff"]).tail(n)
     out = []
     for _, r in rows.iterrows():
@@ -164,45 +179,84 @@ def build_context(match, stats):
     a = normalize_team(match["away"], teams)
     if not h or not a:
         return NO_STATS_CONTEXT, None
-    pr = model.predict(h, a, match.get("date") or "9999-99-99")
+    target_date = match.get("date") or "9999-99-99"
+    pr = model.predict(h, a, target_date)
     ctx = STATS_CONTEXT.format(
         ph=pr["p_H"], pd=pr["p_D"], pa=pr["p_A"],
         home=match["home"], away=match["away"],
-        home_form=recent_form(df, h), away_form=recent_form(df, a),
+        home_form=recent_form(df, h, target_date),
+        away_form=recent_form(df, a, target_date),
+        home_elo=pr["elo_home"], away_elo=pr["elo_away"],
+        h2h_home=pr["h2h"]["home_wins"], h2h_draw=pr["h2h"]["draws"],
+        h2h_away=pr["h2h"]["away_wins"],
     )
-    stat_out = {"p_H": round(pr["p_H"], 4), "p_D": round(pr["p_D"], 4),
-                "p_A": round(pr["p_A"], 4), "pick": pr["pick"]}
+    vote = match.get("vote_rates") if isinstance(match.get("vote_rates"), dict) else None
+    if vote and all(vote.get(key) is not None for key in ("p_H", "p_D", "p_A")):
+        ctx += VOTE_CONTEXT.format(
+            ph=float(vote["p_H"]), pd=float(vote["p_D"]), pa=float(vote["p_A"])
+        )
+    stat_out = {
+        "p_H": round(pr["p_H"], 4),
+        "p_D": round(pr["p_D"], 4),
+        "p_A": round(pr["p_A"], 4),
+        "pick": pr["pick"],
+        "method": pr["method"],
+        "elo_home": round(pr["elo_home"], 1),
+        "elo_away": round(pr["elo_away"], 1),
+        "h2h": pr["h2h"],
+        "vote_rates": vote,
+    }
     return ctx, stat_out
 
 
 # ---------- Gemini応答のパース ----------
 
-def parse_response(text):
-    """[推論]/[予想]/[自信度] を取り出す。pick は H/D/A に正規化。"""
-    sec = {"reasoning": "", "pick": "", "confidence": ""}
-    cur = None
-    for line in text.split("\n"):
-        s = line.strip()
-        if s.startswith("[推論]"):
-            cur = "reasoning"; continue
-        if s.startswith("[予想]"):
-            cur = "pick"; continue
-        if s.startswith("[自信度]"):
-            cur = "confidence"; continue
-        if not s:
+def parse_batch_response(text):
+    """GeminiのJSON応答を読み、predictions配列を返す。"""
+    cleaned = str(text or "").strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE)
+    candidates = [cleaned]
+    first, last = cleaned.find("{"), cleaned.rfind("}")
+    if first >= 0 and last > first:
+        candidates.append(cleaned[first:last + 1])
+    for candidate in candidates:
+        try:
+            payload = json.loads(candidate)
+        except json.JSONDecodeError:
             continue
-        if cur == "reasoning":
-            sec["reasoning"] += s + "\n"
-        elif cur == "pick" and not sec["pick"]:
-            m = re.search(r"[HDA]", s)
-            if m:
-                sec["pick"] = m.group(0)
-        elif cur == "confidence" and not sec["confidence"]:
-            m = re.search(r"[高中低]", s)
-            if m:
-                sec["confidence"] = m.group(0)
-    sec["reasoning"] = sec["reasoning"].strip()
-    return sec
+        predictions = payload.get("predictions") if isinstance(payload, dict) else None
+        if isinstance(predictions, list):
+            return predictions
+    raise ValueError("Geminiの一括JSON応答にpredictions配列がありません")
+
+
+def validate_batch_predictions(raw_predictions, expected):
+    """全試合が重複なくH/D/Aで返ったことを検証する。"""
+    output = {}
+    for item in raw_predictions:
+        if not isinstance(item, dict):
+            raise ValueError("Geminiの一括予測にobject以外が含まれています")
+        key = str(item.get("match_key") or "")
+        if key not in expected:
+            raise ValueError(f"Geminiが不明な試合を返しました: {key}")
+        if key in output:
+            raise ValueError(f"Geminiが同じ試合を重複して返しました: {key}")
+        pick = str(item.get("pick") or "").upper()
+        if pick not in {"H", "D", "A"}:
+            raise ValueError(f"{key}: Geminiの予測がH/D/Aではありません")
+        confidence = str(item.get("confidence") or "")
+        if confidence not in {"高", "中", "低"}:
+            confidence = "中"
+        output[key] = {
+            "pick": pick,
+            "confidence": confidence,
+            "reasoning": str(item.get("reasoning") or "").strip()[:2000],
+        }
+    missing = set(expected) - set(output)
+    if missing:
+        raise ValueError(f"Geminiの一括予測に不足があります: {sorted(missing)}")
+    return output
 
 
 # ---------- 予測本体 ----------
@@ -217,63 +271,91 @@ def collect_unique_matches(round_data):
         for m in sec.get("matches", []):
             key = (m.get("date"), m.get("home"), m.get("away"))
             if key not in seen:
-                seen[key] = {"date": m.get("date"), "kickoff": m.get("kickoff"),
-                             "home": m.get("home"), "away": m.get("away")}
+                seen[key] = {
+                    "date": m.get("date"),
+                    "kickoff": m.get("kickoff"),
+                    "home": m.get("home"),
+                    "away": m.get("away"),
+                    "vote_rates": m.get("vote_rates"),
+                }
     # 日付→KO順に整列
     return sorted(seen.values(), key=lambda x: (x["date"] or "", x["kickoff"] or ""))
 
 
 def predict_round(round_data, stats, model_obj, dry_run=False, existing_preds=None, feedback=None):
+    """回号内の未予測試合を1回のAPI呼び出しでまとめて予測する。"""
     matches = collect_unique_matches(round_data)
     print(f"  対象 {len(matches)} 試合（toto/mini/goal3 和集合）")
     existing = {
-        (p.get("date"), p.get("home"), p.get("away")): p
+        match_key(p): p
         for p in (existing_preds or [])
         if p.get("pick") in {"H", "D", "A"}
     }
-    preds = []
-    for i, m in enumerate(matches, 1):
-        ctx, stat_out = build_context(m, stats)
-        key = (m.get("date"), m.get("home"), m.get("away"))
-        if not dry_run and key in existing:
-            # 前回の部分成功を再利用し、日次API枠を未予測試合へ集中させる。
-            prior = {**existing[key], **m, "stats": stat_out}
-            preds.append(prior)
-            print(f"  [{i}/{len(matches)}] {m['home']} vs {m['away']}: "
-                  f"{prior['pick']} (前回の部分結果を再利用)")
-            continue
-        prompt = PROMPT_TEMPLATE.format(
-            home=m["home"], away=m["away"],
-            date=m["date"], kickoff=m["kickoff"], context=ctx)
-        if feedback:
-            prompt += """
 
-【Gemini自身の確定済み予測フィードバック】
-対象回より前に確定したGemini自身の予測だけを集計したJSONです。他モデルの予測は
-含まれません。サンプル数を確認し、直近の外れへ過剰反応せず今回の統計を優先してください。
-""" + json.dumps(feedback, ensure_ascii=False, separators=(",", ":"))
-        if dry_run:
-            print(f"\n--- [{i}/{len(matches)}] {m['home']} vs {m['away']} "
-                  f"({m['date']} {m['kickoff']}) stats={'有' if stat_out else '無'}")
-            print(prompt)
-            preds.append({**m, "pick": "", "confidence": "",
-                          "reasoning": "(dry-run)", "stats": stat_out})
-            continue
+    prepared = []
+    for match in matches:
+        context, stat_out = build_context(match, stats)
+        prepared.append({
+            **match,
+            "match_key": match_key(match),
+            "stats": stat_out,
+            "context": context,
+        })
+    pending = [item for item in prepared if item["match_key"] not in existing]
+    prompt_matches = [
+        {
+            "match_key": item["match_key"],
+            "date": item.get("date"),
+            "kickoff": item.get("kickoff"),
+            "home": item.get("home"),
+            "away": item.get("away"),
+            "stats_model": item.get("stats"),
+            "reference_context": item.get("context"),
+        }
+        for item in pending
+    ]
+    prompt = BATCH_PROMPT_TEMPLATE.format(
+        pick_guidance=PICK_GUIDANCE,
+        matches_json=json.dumps(prompt_matches, ensure_ascii=False, separators=(",", ":")),
+        feedback_json=json.dumps(feedback or {}, ensure_ascii=False, separators=(",", ":")),
+    )
+
+    if dry_run:
+        print(f"  DRY-RUN: 一括API呼び出し1回 / 入力 {len(pending)}試合")
+        print(prompt)
+        batch = {}
+    elif not pending:
+        print("  全試合の部分結果があるためAPI呼び出しは不要です")
+        batch = {}
+    else:
         try:
-            t0 = time.time()
-            resp = model_obj.generate_content(prompt)
-            parsed = parse_response(resp.text)
-            print(f"  [{i}/{len(matches)}] {m['home']} vs {m['away']}: "
-                  f"{parsed['pick'] or '?'} (自信 {parsed['confidence'] or '?'}) "
-                  f"{time.time()-t0:.1f}s")
-        except Exception as e:
-            print(f"  [{i}/{len(matches)}] {m['home']} vs {m['away']} "
-                  f"[ERR] {type(e).__name__}: {e}")
-            parsed = {"reasoning": "", "pick": "", "confidence": ""}
-        preds.append({**m, "pick": parsed["pick"], "confidence": parsed["confidence"],
-                      "reasoning": parsed["reasoning"][:2000], "stats": stat_out})
-        time.sleep(SLEEP_BETWEEN_CALLS)
-    return preds
+            started = time.time()
+            response = model_obj.generate_content(prompt)
+            raw_predictions = parse_batch_response(response.text)
+            expected = {item["match_key"]: item for item in pending}
+            batch = validate_batch_predictions(raw_predictions, expected)
+            print(f"  一括予測成功: {len(batch)}試合 / API 1回 / {time.time()-started:.1f}秒")
+        except Exception as error:
+            print(f"  [ERR] 一括予測失敗: {type(error).__name__}: {error}")
+            batch = {}
+
+    predictions = []
+    for item in prepared:
+        key = item["match_key"]
+        base = {field: item.get(field) for field in ("date", "home", "away", "kickoff")}
+        if key in existing:
+            prediction = {**existing[key], **base, "stats": item.get("stats")}
+            print(f"  {item['home']} vs {item['away']}: {prediction['pick']} (部分結果を再利用)")
+        elif key in batch:
+            prediction = {**base, **batch[key], "stats": item.get("stats")}
+            print(f"  {item['home']} vs {item['away']}: {prediction['pick']} "
+                  f"(自信 {prediction['confidence']})")
+        else:
+            prediction = {**base, "pick": "", "confidence": "",
+                          "reasoning": "(dry-run)" if dry_run else "",
+                          "stats": item.get("stats")}
+        predictions.append(prediction)
+    return predictions
 
 
 def save(round_no, preds, today, partial=False, feedback_count=0):
@@ -311,7 +393,7 @@ def main():
     # Gemini クライアント（dry-run 時は不要）
     model_obj = None
     if not dry_run:
-        api_key = os.environ.get("GEMINI_API_KEY")
+        api_key = get_runtime_value("GEMINI_API_KEY")
         if not api_key:
             print("[ERROR] 環境変数 GEMINI_API_KEY が未設定です。")
             print("       credentials.env に GEMINI_API_KEY=AIza... を設定し、")

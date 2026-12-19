@@ -49,6 +49,18 @@ def load_json(path: Path) -> dict[str, Any]:
         return json.load(handle)
 
 
+def load_claude_schema(path: Path = SCHEMA_PATH) -> dict[str, Any]:
+    """Claude CLIへ渡せるよう、共有スキーマから版宣言だけを除く。
+
+    CodexはDraft 2020-12の宣言を受け付ける一方、現在のClaude CLIは
+    ``$schema`` のURLを未知の参照として拒否する。定義本体は共用したまま、
+    Claudeへ渡すコピーだけを調整する。
+    """
+    schema = load_json(path)
+    schema.pop("$schema", None)
+    return schema
+
+
 def is_on_sale(round_data: dict[str, Any]) -> bool:
     """締切日が今日以降のくじが1つでもある場合だけ新規予測を許可する。"""
     today = date.today().isoformat()
@@ -147,7 +159,7 @@ def _extract_structured_output(stdout: str) -> dict[str, Any]:
 
 def run_claude(prompt: str) -> dict[str, Any]:
     cli = find_claude_cli()
-    schema = load_json(SCHEMA_PATH)
+    schema = load_claude_schema()
     command = [
         cli,
         "-p",

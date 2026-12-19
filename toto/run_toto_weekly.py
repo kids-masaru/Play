@@ -9,8 +9,9 @@
                                ※統計モデルの確率も予測内に同梱される
   6. predict_codex.py <回号>   ChatGPT認証の Codex で未予測回を一括予測
   7. predict_claude.py <回号>  Claude Max認証の Claude で未予測回を一括予測
-  8. generate_toto_data.py     表示データ → dashboard/public/daily_data/toto_info.json
-  9. git add/commit/push       GitHub Pages へ公開
+  8. predict_grok.py <回号>    xAI Grokで未予測回を一括予測
+  9. generate_toto_data.py     表示データ → dashboard/public/daily_data/toto_info.json
+ 10. git add/commit/push       GitHub Pages へ公開
 
 壊れにくさ: スクレイピングや API が失敗しても表示データ生成までは続ける。
 ただし予測失敗は終了コード1で呼び出し元へ通知し、タスク上で発見できるようにする。
@@ -20,6 +21,7 @@
   --skip-gemini     Gemini 予測をスキップ（API を呼ばない）
   --skip-codex      Codex 予測をスキップ
   --skip-claude     Claude 予測をスキップ
+  --skip-grok       Grok 予測をスキップ
   --force-predict   既に予測済みの回も予測し直す
 
 前提: GEMINI_API_KEY を環境に展開した状態で実行（run_toto_weekly.bat 経由 / credentials.env）。
@@ -130,6 +132,7 @@ def main():
     skip_gemini = "--skip-gemini" in sys.argv
     skip_codex = "--skip-codex" in sys.argv
     skip_claude = "--skip-claude" in sys.argv
+    skip_grok = "--skip-grok" in sys.argv
     force_predict = "--force-predict" in sys.argv
 
     t0 = datetime.now()
@@ -142,13 +145,17 @@ def main():
     # 2. 販売中の回を取得（失敗したら以降は既存 round_*.json で続行）
     run_py("toto/fetch_toto_round.py", allow_fail=True)
 
-    # 3. 先に答え合わせし、最新の結果を Codex の次回予測材料にする。
+    # 3. 公式投票率を独立市場ベースラインとして対象試合へ追加（失敗時は既存データで続行）。
+    for n in round_numbers(on_sale_only=True):
+        run_py("toto/fetch_toto_vote_rates.py", str(n), allow_fail=True)
+
+    # 4. 先に答え合わせし、最新の結果を Codex の次回予測材料にする。
     run_py("toto/settle_results.py", allow_fail=True)
 
-    # 4. toto公式の確定結果と等級別当せん金を取得（未発表の回はそのまま続行）。
+    # 5. toto公式の確定結果と等級別当せん金を取得（未発表の回はそのまま続行）。
     run_py("toto/fetch_toto_results.py", allow_fail=True)
 
-    # 5. 未予測の回だけ Gemini 予測
+    # 6. 未予測の回だけ Gemini 予測
     if skip_gemini:
         log("--skip-gemini 指定のため Gemini 予測をスキップ")
     else:
@@ -160,7 +167,7 @@ def main():
             else:
                 log(f"第{n}回はGemini予測済み（スキップ）")
 
-    # 6. 未予測の回だけ Codex で一括予測（ChatGPT契約側の利用枠）
+    # 7. 未予測の回だけ Codex で一括予測（ChatGPT契約側の利用枠）
     if skip_codex:
         log("--skip-codex 指定のため Codex 予測をスキップ")
     else:
@@ -172,7 +179,7 @@ def main():
             else:
                 log(f"第{n}回はCodex予測済み（スキップ）")
 
-    # 7. 未予測の回だけClaudeで一括予測（Claude Max契約側の利用枠）
+    # 8. 未予測の回だけClaudeで一括予測（Claude Max契約側の利用枠）
     if skip_claude:
         log("--skip-claude 指定のため Claude 予測をスキップ")
     else:
@@ -185,10 +192,23 @@ def main():
             else:
                 log(f"第{n}回はClaude予測済み（スキップ）")
 
-    # 8. 表示データ生成
+    # 9. 未予測の回だけGrokで一括予測
+    if skip_grok:
+        log("--skip-grok 指定のため Grok 予測をスキップ")
+    else:
+        for n in round_numbers(on_sale_only=True):
+            grok = os.path.join(DATA_DIR, f"grok_round_{n}.json")
+            if force_predict or not os.path.exists(grok):
+                extra = ("--force",) if force_predict else ()
+                if not run_py("toto/predict_grok.py", str(n), *extra, allow_fail=True):
+                    prediction_failed = True
+            else:
+                log(f"第{n}回はGrok予測済み（スキップ）")
+
+    # 10. 表示データ生成
     run_py("toto/generate_toto_data.py", allow_fail=True)
 
-    # 9. 公開
+    # 11. 公開
     publish(no_push=no_push)
 
     log(f"===== 完了（所要 {datetime.now() - t0}） =====")
