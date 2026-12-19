@@ -20,6 +20,8 @@ from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+import jev_value_score
+
 
 # Windowsのタスク実行時も日本語ログが文字化けしないようUTF-8へ固定する。
 try:
@@ -36,6 +38,8 @@ DEFAULT_CLV = PUBLIC_DATA_DIR / "clv_summary.json"
 DEFAULT_OUTPUT = PUBLIC_DATA_DIR / "jev_shadow_decisions.json"
 DEFAULT_HISTORY = ROOT / "daily_data" / "jev_shadow_history.jsonl"
 DEFAULT_EXPERIMENT_PERFORMANCE = PUBLIC_DATA_DIR / "jev_pairing_performance.json"
+DEFAULT_VALUE_ODDS = ROOT / "daily_data" / "daily_odds_3t.csv"
+DEFAULT_VALUE_RESULTS = PUBLIC_DATA_DIR / "daily_history_results.csv"
 
 JST = timezone(timedelta(hours=9))
 API_ENDPOINT = "https://api.typesafe.ai/v1/systemone"
@@ -43,12 +47,27 @@ JEV_MODEL = "jev-latest"
 STRATEGY_VERSION = "jev_shadow_v2"
 QUESTION_VERSION = "jev_boatrace_gate_v1"
 SELECTOR_QUESTION_VERSION = "jev_boatrace_selector_v1"
-EXPERIMENT_VERSION = "jev_pairing_v2"
-# v2 は心得集あり版の4アームを足しただけで、既存5アームの質問・入力は v1 と同じ。
-# v1 の記録も同じ実験として再利用・採点し、これまでの蓄積を捨てない。
-COMPATIBLE_EXPERIMENT_VERSIONS = frozenset({"jev_pairing_v1", EXPERIMENT_VERSION})
+VALUE_FIXED_QUESTION_VERSION = "jev_boatrace_value_fixed_v1"
+VALUE_SCORE_QUESTION_VERSION = "jev_boatrace_value_score_v1"
+VALUE_JEV_MODEL = "jev-1.13.0"
+EXPERIMENT_VERSION = "jev_pairing_v3"
+# v3 は独立した価値スコア4アームを追加した。既存アームの定義は変えないため、
+# v1/v2 の記録も従来アームの採点には再利用する。
+COMPATIBLE_EXPERIMENT_VERSIONS = frozenset(
+    {"jev_pairing_v1", "jev_pairing_v2", EXPERIMENT_VERSION}
+)
 MAX_CANDIDATES = 12
 MIN_ACTIVE_MODELS = 2
+
+# 終了済みのBasic Gemma/Gemma FTは価値スコア実験へ含めない。
+VALUE_SOURCE_IDS = (
+    "gemini",
+    "grok",
+    "qwen_claude",
+    "qwen_grok_x",
+    "codex",
+    "claude",
+)
 
 
 MODEL_SOURCES = (
@@ -191,6 +210,32 @@ PAIRING_ARMS = (
         "type": "jev_selector",
         "source_ids": ("claude_playbook",),
         "minimum_models": 1,
+    },
+    # v3の価値スコア実験。同じ現役モデル候補を1点100円で比較し、
+    # 既存アームや実購入へ影響させない。
+    {
+        "id": "value_raw_control",
+        "type": "value_raw_control",
+        "source_ids": VALUE_SOURCE_IDS,
+        "minimum_models": MIN_ACTIVE_MODELS,
+    },
+    {
+        "id": "value_fixed_jev",
+        "type": "value_fixed_jev",
+        "source_ids": VALUE_SOURCE_IDS,
+        "minimum_models": MIN_ACTIVE_MODELS,
+    },
+    {
+        "id": "value_score",
+        "type": "value_score",
+        "source_ids": VALUE_SOURCE_IDS,
+        "minimum_models": MIN_ACTIVE_MODELS,
+    },
+    {
+        "id": "value_score_jev",
+        "type": "value_score_jev",
+        "source_ids": VALUE_SOURCE_IDS,
+        "minimum_models": MIN_ACTIVE_MODELS,
     },
 )
 
@@ -525,6 +570,81 @@ def build_questions(
     return questions, candidate_map
 
 
+def build_value_questions(
+    state: dict[str, Any], *, scored: bool
+) -> tuple[dict[str, Any], dict[str, str]]:
+    """価値実験用に、候補選択と見送りだけへ限定した質問を作る。"""
+
+    candidate_map = {"no_candidate": ""}
+    criteria: dict[str, Any] = {
+        "no_candidate": "No supplied candidate should be selected in this shadow comparison."
+    }
+    for candidate in state.get("candidates", []):
+        combo = str(candidate.get("combo") or "")
+        if not combo:
+            continue
+        key = _candidate_key(combo)
+        candidate_map[key] = combo
+        if scored:
+            criteria[key] = {
+                "combo": combo,
+                "odds": candidate.get("odds"),
+                "model_count": candidate.get("model_count"),
+                "support_ratio": candidate.get("support_ratio"),
+                "market_probability": candidate.get("market_probability"),
+                "calibrated_probability": candidate.get("calibrated_probability"),
+                "lower_probability": candidate.get("lower_probability"),
+                "conservative_expected_value": candidate.get(
+                    "conservative_expected_value"
+                ),
+                "calibration_rows": candidate.get("calibration_rows"),
+            }
+        else:
+            criteria[key] = {
+                "combo": combo,
+                "odds": candidate.get("odds"),
+                "model_count": candidate.get("model_count"),
+                "models": candidate.get("models"),
+            }
+
+    instructions = (
+        "Select at most one supplied candidate for shadow evaluation, or no_candidate. "
+        "This does not authorize a wager. Use only the structured pre-race evidence."
+    )
+    if scored:
+        instructions += (
+            " Only candidates with positive conservative_expected_value are eligible. "
+            "Treat calibrated_probability as an estimate and Jev confidence as non-probabilistic."
+        )
+    return (
+        {
+            "candidate": {
+                "type": "choice",
+                "instructions": instructions,
+                "criteria": criteria,
+            },
+            "data_sufficient": {
+                "type": "noul",
+                "instructions": (
+                    "The supplied full odds book, candidate set, and pre-race history are "
+                    "sufficient for this shadow-only comparison."
+                ),
+            },
+            "variance_risk": {
+                "type": "score",
+                "instructions": "Rate instability from sparse, conflicting, or high-variance evidence.",
+                "criteria": [
+                    "Low instability risk.",
+                    "Moderate instability risk.",
+                    "High instability risk.",
+                    "Extreme instability risk.",
+                ],
+            },
+        },
+        candidate_map,
+    )
+
+
 def validate_temporal_boundary(target_date: str, performance: dict[str, Any]) -> None:
     """対象日当日以降の結果が履歴集計へ混ざることを拒否する。"""
 
@@ -700,6 +820,7 @@ def make_jev_record(
     *,
     experiment_id: str = "all_models_jev",
     question_version: str = QUESTION_VERSION,
+    requested_model: str = JEV_MODEL,
 ) -> dict[str, Any]:
     """API応答と、その時点で使った事前情報を監査可能な形へまとめる。"""
 
@@ -724,7 +845,10 @@ def make_jev_record(
         "question_version": question_version,
         "experiment_version": EXPERIMENT_VERSION,
         "experiment_id": experiment_id,
-        "jev_model": response.get("model") or JEV_MODEL,
+        "requested_model": requested_model,
+        "resolved_model": response.get("model") or requested_model,
+        # 旧画面との互換用。新しい監査では requested/resolved を分けて使う。
+        "jev_model": response.get("model") or requested_model,
         "input_sha256": state_hash,
         "action": action,
         "action_confidence": action_confidence,
@@ -735,6 +859,7 @@ def make_jev_record(
         "data_quality": state.get("data_quality", {}),
         "candidate_snapshot": state.get("candidates", []),
         "historical_cutoff": state.get("historical_cutoff"),
+        "value_score": state.get("value_score"),
     }
 
 
@@ -812,12 +937,72 @@ def make_raw_model_record(
     }
 
 
+def make_value_rule_record(
+    state: dict[str, Any], *, experiment_id: str, use_score: bool
+) -> dict[str, Any]:
+    """APIを使わない価値実験アームを、1点100円の同条件で記録する。"""
+
+    candidates = state.get("candidates", [])
+    selected = ""
+    if isinstance(candidates, list) and candidates:
+        if use_score:
+            positive = [
+                item
+                for item in candidates
+                if float(item.get("conservative_expected_value") or -1.0) > 0
+            ]
+            if positive:
+                selected = str(positive[0].get("combo") or "")
+        else:
+            # 生コントロールはスコアを見る前の候補順位（支持数、提案額、オッズ順）を再現する。
+            original_order = sorted(
+                candidates,
+                key=lambda item: (
+                    -int(item.get("model_count") or 0),
+                    -int(item.get("original_proposed_stake_yen") or 0),
+                    float(item.get("odds") or float("inf")),
+                    str(item.get("combo") or ""),
+                ),
+            )
+            selected = str(original_order[0].get("combo") or "") if original_order else ""
+
+    state_hash = hashlib.sha256(
+        json.dumps(state, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode(
+            "utf-8"
+        )
+    ).hexdigest()
+    return {
+        "race_id": state["race"].get("race_id"),
+        "date": state["race"].get("date"),
+        "venue": state["race"].get("venue"),
+        "race_number": state["race"].get("race_number"),
+        "created_at": datetime.now(JST).isoformat(timespec="seconds"),
+        "shadow_only": True,
+        "decision_source": "value_score" if use_score else "raw_control",
+        "strategy_version": STRATEGY_VERSION,
+        "question_version": None,
+        "experiment_version": EXPERIMENT_VERSION,
+        "experiment_id": experiment_id,
+        "input_sha256": state_hash,
+        "action": "standard" if selected else "skip",
+        "selected_candidate": selected,
+        "candidate_snapshot": candidates,
+        "agreement": state.get("agreement", {}),
+        "data_quality": state.get("data_quality", {}),
+        "historical_cutoff": state.get("historical_cutoff"),
+        "value_score": state.get("value_score"),
+    }
+
+
 # 入力がそろえば判定できる見送り理由。これらは後の実行で判定し直してよい。
 RETRYABLE_SKIP_REASONS = frozenset(
     {
         "usable_odds_missing",
         "source_model_prediction_missing",
         "fewer_than_two_active_models",
+        "complete_odds_missing",
+        "value_score_unavailable",
+        "no_positive_conservative_value",
     }
 )
 
@@ -884,6 +1069,7 @@ def build_arm_record(
     arm: dict[str, Any],
     args: argparse.Namespace,
     api_key: str,
+    value_context: dict[str, Any] | None = None,
 ) -> tuple[dict[str, Any], bool]:
     """1実験アームのレコードを作り、Jev APIを呼んだかも返す。"""
 
@@ -903,6 +1089,167 @@ def build_arm_record(
         source_ids=arm.get("source_ids"),
         selector_feedback=feedback,
     )
+
+    if arm_type.startswith("value_"):
+        quality = state["data_quality"]
+        if quality["active_model_count"] < int(arm["minimum_models"]):
+            return (
+                make_rule_skip_record(
+                    state,
+                    "fewer_than_two_active_models",
+                    experiment_id=arm_id,
+                    question_version=(
+                        VALUE_SCORE_QUESTION_VERSION
+                        if arm_type == "value_score_jev"
+                        else VALUE_FIXED_QUESTION_VERSION
+                        if arm_type == "value_fixed_jev"
+                        else None
+                    ),
+                ),
+                False,
+            )
+        race_id = str(state["race"].get("race_id") or "")
+        odds_map = (
+            (value_context or {}).get("odds_by_race", {}).get(race_id, {})
+            if value_context
+            else {}
+        )
+        profile = (value_context or {}).get("profile") if value_context else None
+        if len(odds_map) < jev_value_score.MIN_COMPLETE_ODDS:
+            return (
+                make_rule_skip_record(
+                    state,
+                    "complete_odds_missing",
+                    experiment_id=arm_id,
+                    question_version=None,
+                ),
+                False,
+            )
+        if not isinstance(profile, jev_value_score.CalibrationProfile):
+            return (
+                make_rule_skip_record(
+                    state,
+                    "value_score_unavailable",
+                    experiment_id=arm_id,
+                    question_version=None,
+                ),
+                False,
+            )
+
+        original_order = [str(item.get("combo") or "") for item in state["candidates"]]
+        scored_state = jev_value_score.score_state(state, odds_map, profile)
+        if not scored_state["candidates"]:
+            return (
+                make_rule_skip_record(
+                    scored_state,
+                    "value_score_unavailable",
+                    experiment_id=arm_id,
+                    question_version=None,
+                ),
+                False,
+            )
+        if arm_type in {"value_raw_control", "value_score"}:
+            return (
+                make_value_rule_record(
+                    scored_state,
+                    experiment_id=arm_id,
+                    use_score=arm_type == "value_score",
+                ),
+                False,
+            )
+
+        if args.dry_run:
+            return (
+                make_rule_skip_record(
+                    scored_state,
+                    "dry_run_no_api_call",
+                    experiment_id=arm_id,
+                    question_version=(
+                        VALUE_SCORE_QUESTION_VERSION
+                        if arm_type == "value_score_jev"
+                        else VALUE_FIXED_QUESTION_VERSION
+                    ),
+                ),
+                False,
+            )
+
+        if arm_type == "value_fixed_jev":
+            order_index = {combo: index for index, combo in enumerate(original_order)}
+            fixed_state = json.loads(json.dumps(scored_state, ensure_ascii=False))
+            fixed_state["candidates"].sort(
+                key=lambda item: order_index.get(str(item.get("combo") or ""), 999)
+            )
+            for candidate in fixed_state["candidates"]:
+                for key in (
+                    "market_probability",
+                    "calibrated_probability",
+                    "lower_probability",
+                    "expected_value",
+                    "conservative_expected_value",
+                    "support_ratio",
+                    "calibration_bucket",
+                    "calibration_rows",
+                    "score_version",
+                ):
+                    candidate.pop(key, None)
+            fixed_state.pop("value_score", None)
+            questions, candidate_map = build_questions(fixed_state)
+            response = call_jev(
+                fixed_state,
+                questions,
+                api_key,
+                endpoint=args.endpoint,
+                model=VALUE_JEV_MODEL,
+                timeout=args.timeout,
+            )
+            return (
+                make_jev_record(
+                    fixed_state,
+                    response,
+                    candidate_map,
+                    experiment_id=arm_id,
+                    question_version=VALUE_FIXED_QUESTION_VERSION,
+                    requested_model=VALUE_JEV_MODEL,
+                ),
+                True,
+            )
+
+        # スコア＋Jevは、保守的期待値が正の候補だけを有限選択肢として渡す。
+        scored_state["candidates"] = [
+            candidate
+            for candidate in scored_state["candidates"]
+            if float(candidate.get("conservative_expected_value") or -1.0) > 0
+        ]
+        if not scored_state["candidates"]:
+            return (
+                make_rule_skip_record(
+                    scored_state,
+                    "no_positive_conservative_value",
+                    experiment_id=arm_id,
+                    question_version=VALUE_SCORE_QUESTION_VERSION,
+                ),
+                False,
+            )
+        questions, candidate_map = build_value_questions(scored_state, scored=True)
+        response = call_jev(
+            scored_state,
+            questions,
+            api_key,
+            endpoint=args.endpoint,
+            model=VALUE_JEV_MODEL,
+            timeout=args.timeout,
+        )
+        record = make_jev_record(
+            scored_state,
+            response,
+            candidate_map,
+            experiment_id=arm_id,
+            question_version=VALUE_SCORE_QUESTION_VERSION,
+            requested_model=VALUE_JEV_MODEL,
+        )
+        record["action"] = "standard" if record["selected_candidate"] else "skip"
+        return record, True
+
     if arm_type == "raw_model":
         if arm.get("source_ids") and not state["model_predictions"]:
             # 元モデルの予測がまだ無い（心得集あり版は朝バッチの最後に出る）。
@@ -971,6 +1318,7 @@ def build_arm_record(
             candidate_map,
             experiment_id=arm_id,
             question_version=question_version,
+            requested_model=args.model,
         ),
         True,
     )
@@ -1010,6 +1358,36 @@ def run(args: argparse.Namespace) -> int:
         races, load_playbook_picks(Path(args.playbook_dir), target_date)
     )
     history = load_history(Path(args.history))
+    arms = (
+        tuple(arm for arm in PAIRING_ARMS if arm["id"] == "all_models_jev")
+        if args.no_pairing_experiments
+        else PAIRING_ARMS
+    )
+    value_profile = jev_value_score.CalibrationProfile.empty()
+    value_odds_by_race: dict[str, dict[str, float]] = {}
+    if any(str(arm["type"]).startswith("value_") for arm in arms):
+        value_results = jev_value_score.load_results(Path(args.value_results), target_date)
+        value_records = jev_value_score.calibration_records(history.values(), value_results)
+        value_race_ids = set(value_records)
+        value_race_ids.update(
+            str(race.get("race_id") or "") for race in races if isinstance(race, dict)
+        )
+        value_odds_by_race = jev_value_score.load_odds_maps(
+            Path(args.value_odds), {race_id for race_id in value_race_ids if race_id}
+        )
+        value_profile = jev_value_score.build_profile(
+            value_records, value_results, value_odds_by_race
+        )
+    value_context = {
+        "profile": value_profile,
+        "odds_by_race": value_odds_by_race,
+    }
+    log(
+        "価値スコア校正: "
+        f"{value_profile.source_races}レース / "
+        f"{value_profile.global_stats.rows}候補 / "
+        f"結果締切{value_profile.latest_result_date or 'なし'}"
+    )
     existing_for_date = {
         (key[1], key[3]): record
         for key, record in history.items()
@@ -1022,11 +1400,6 @@ def run(args: argparse.Namespace) -> int:
     if not api_key and not args.dry_run:
         log("TYPESAFE_API_KEYが未設定のため、Jev実験アームは既存判定だけを使用します")
 
-    arms = (
-        tuple(arm for arm in PAIRING_ARMS if arm["id"] == "all_models_jev")
-        if args.no_pairing_experiments
-        else PAIRING_ARMS
-    )
     decisions: list[dict[str, Any]] = []
     comparisons: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
@@ -1059,8 +1432,16 @@ def run(args: argparse.Namespace) -> int:
                 record = None
             else:
                 previous_skip = None
+            arm_type = str(arm["type"])
             needs_api_key = (
-                str(arm["type"]).startswith("jev_") and not api_key and not args.dry_run
+                arm_type in {
+                    "jev_selector",
+                    "jev_gate_and_selector",
+                    "value_fixed_jev",
+                    "value_score_jev",
+                }
+                and not api_key
+                and not args.dry_run
             )
             if record is None and previous_skip is not None and needs_api_key:
                 # APIキーが無く判定し直せない時は、以前の見送りをそのまま使う。
@@ -1087,6 +1468,7 @@ def run(args: argparse.Namespace) -> int:
                         arm,
                         args,
                         api_key,
+                        value_context,
                     )
                     stats["api_calls"] += int(api_called)
                     if previous_skip is not None and is_same_skip(previous_skip, record):
@@ -1146,6 +1528,14 @@ def run(args: argparse.Namespace) -> int:
             "enabled": not args.no_pairing_experiments,
             "arms": arm_stats,
         },
+        "value_score_summary": {
+            "version": jev_value_score.SCORE_VERSION,
+            "calibration_races": value_profile.source_races,
+            "calibration_candidate_rows": value_profile.global_stats.rows,
+            "calibration_cutoff": value_profile.latest_result_date,
+            "fixed_jev_model": VALUE_JEV_MODEL,
+            "standard_stake_yen": jev_value_score.STANDARD_STAKE_YEN,
+        },
         "decisions": decisions,
         "comparisons": comparisons,
         "errors": errors,
@@ -1171,6 +1561,16 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument("--output", default=str(DEFAULT_OUTPUT))
     parser.add_argument("--history", default=str(DEFAULT_HISTORY))
+    parser.add_argument(
+        "--value-odds",
+        default=str(DEFAULT_VALUE_ODDS),
+        help="価値スコアの市場確率に使う予測時点3連単オッズCSV",
+    )
+    parser.add_argument(
+        "--value-results",
+        default=str(DEFAULT_VALUE_RESULTS),
+        help="価値スコア校正に使う確定結果CSV（対象日より前だけ使用）",
+    )
     parser.add_argument(
         "--playbook-dir",
         default=str(DEFAULT_PLAYBOOK_DIR),

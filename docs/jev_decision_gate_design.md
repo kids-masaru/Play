@@ -251,7 +251,54 @@ Jevが安全と判定しても、ハードルールを上書きできない。Je
 
 この順序は準備案であり、本書の作成だけではコードや運用を変更しない。
 
-## 12. 参考資料
+## 12. 2026-11-07 次期「価値スコア＋Jev」実験
+
+### 現状から直す点
+
+- 現行の全モデルゲートは見送りへ偏り、買う／見送る能力を評価できていない。
+- Jevの`confidence`は的中確率ではないので、その値へ閾値を置いて期待値を計算しない。
+- 買ったレースだけのROIでは、全見送りや極端な少数購入を正しく比較できない。
+
+### 候補ごとに事前計算する値
+
+結果確定前に取得できる情報だけで、各3連単候補へ次を付ける。
+
+- 全120通りのオッズから求める市場の暗黙確率
+- LightGBM 3着順モデルの候補確率
+- モデル支持数・支持率・支持モデルID
+- モデル別CLVと、予測時点までの校正成績
+- 会場、レース番号、進入・展示・風・波、欠損フラグ
+- 過去データで校正した候補的中確率と、その不確実性
+- `校正確率 × オッズ` の価値倍率。ただし推定誤差を考慮した保守値も併記する
+
+校正器は、まず解釈しやすいロジスティック回帰とBeta-Binomial縮約を比較する。
+データが十分になってから等張回帰または勾配ブースティングを追加する。学習は常に対象日より
+前のデータだけを使い、ホールドアウト期間中に重みや閾値を変更しない。
+
+### 比較アーム
+
+同じレース、候補集合、オッズ、入力ハッシュで次を並走する。
+
+1. `raw_control`: 元モデル先頭候補
+2. `jev_selector_control`: 固定版Jevだけで候補選択
+3. `calibrated_score`: 機械的な校正確率と価値倍率だけで選択・見送り
+4. `score_plus_jev`: 同じ価値スコアを渡した上でJevが選択・見送り
+
+これにより「点数化が効いたのか」「Jevが点数以上の情報を使えたのか」を分離する。
+複数の点数式を同じホールドアウトで後付け比較せず、パイロットで1方式に固定してから評価する。
+
+### 指標と停止条件
+
+- 主指標: 全対象レースを分母にした1レース当たり収支差（見送りは0円）
+- 補助指標: 購入ROI、購入率、的中率、最大ドローダウン、CLV、最大／上位3的中除外ROI
+- 校正指標: Brier score、log loss、確率帯別の予測値と実的中率
+- パイロット100レースで配線・偏り・費用を確認し、その後500レースを固定仕様で評価する
+- 全見送り、版混在、入力差、未来情報混入、主指標悪化は不採用または実験やり直しとする
+
+Jevを本番購入へつなぐのは、`score_plus_jev`が`calibrated_score`と`raw_control`の双方に対し、
+事前に決めた主指標を改善し、安全指標も悪化させなかった場合だけとする。
+
+## 13. 参考資料
 
 - TypeSafe: [Jev / System One](https://typesafe.ai/)
 - TypeSafe: [Introducing System One Models and Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
@@ -261,3 +308,5 @@ Jevが安全と判定しても、ハードルールを上書きできない。Je
 - BOAT RACE公式: [払戻金の決まり方](https://www.boatrace.jp/owsp/sp/extra/enjoy/guide/jiten/26/y_213.html)
 - JRA公式: [払戻率](https://www.jra.go.jp/faq/pop03/1_17.html)
 - American Economic Review: [The Favorite-Longshot Bias](https://www.aeaweb.org/articles?id=10.1257/aer.99.5.2129)
+- JMLR: [Optimal Strategies for Reject Option Classifiers](https://www.jmlr.org/papers/v24/21-0048.html)
+- Machine Learning with Applications: [Machine learning for sports betting: Should model selection be based on accuracy or calibration?](https://www.sciencedirect.com/science/article/pii/S266682702400015X)

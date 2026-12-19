@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Bar, CartesianGrid, ComposedChart, Legend, Line, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import { VenueMotorComparison } from './ResearchComparison';
 
 const PERIOD_LABEL = { weekly: '直近7日', monthly: '直近30日', total: '全期間' };
 
@@ -297,6 +298,7 @@ export const JevPairingSection = () => {
 
 const ModelDashboard = ({ period = 'weekly' }) => {
   const [data, setData] = useState(null);
+  const [venueMotorTrial, setVenueMotorTrial] = useState(null);
   const [error, setError] = useState('');
   const [chartMode, setChartMode] = useState('rollingRoi');
   const [mobileModel, setMobileModel] = useState('combined');
@@ -308,6 +310,10 @@ const ModelDashboard = ({ period = 'weekly' }) => {
       .then(response => response.ok ? response.json() : Promise.reject(new Error(`HTTP ${response.status}`)))
       .then(setData)
       .catch(() => setError('モデル比較データを読み込めませんでした。次回の自動更新後にもう一度お試しください。'));
+    fetch(`./daily_data/overview.json${cb}`)
+      .then(response => response.ok ? response.json() : null)
+      .then(overview => setVenueMotorTrial(overview?.research?.pick_strategies?.venue_motor ?? null))
+      .catch(() => setVenueMotorTrial(null));
   }, []);
 
   useEffect(() => {
@@ -360,6 +366,8 @@ const ModelDashboard = ({ period = 'weekly' }) => {
         <span>{current.start_date || '開始'} 〜 {current.end_date || '—'}</span>
       </div>
     </section>
+
+    {venueMotorTrial && <VenueMotorComparison trial={venueMotorTrial} />}
 
     <section className="combined-panel">
       <div className="combined-heading">

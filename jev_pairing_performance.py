@@ -175,7 +175,7 @@ def build_report(
         }
         if arm["type"] == "raw_model":
             arm_report["raw_portfolio"] = metrics(rows, "raw_portfolio")
-        if arm["type"] == "jev_gate_and_selector":
+        if arm["type"] in {"jev_gate_and_selector", "value_fixed_jev"}:
             arm_report["action_selected"] = metrics(rows, "action_selected")
         arms[arm_id] = arm_report
 
@@ -187,6 +187,7 @@ def build_report(
         "latest_result_date": max(graded_dates) if graded_dates else "",
         "arms": arms,
         "playbook_effect": build_playbook_effect(grouped),
+        "value_experiment": build_value_experiment(grouped),
     }
 
 
@@ -238,6 +239,60 @@ def build_playbook_effect(grouped: dict[str, list[dict[str, Any]]]) -> dict[str,
             for kind, (base_arm, playbook_arm, key) in kinds.items()
         }
         for model, kinds in PLAYBOOK_PAIRS.items()
+    }
+
+
+VALUE_ARM_KEYS = {
+    "value_raw_control": "forced_selected",
+    "value_fixed_jev": "action_selected",
+    "value_score": "forced_selected",
+    "value_score_jev": "forced_selected",
+}
+
+
+def build_value_experiment(grouped: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
+    """4アームが同時に存在するレースだけで、公平な1点100円比較を作る。"""
+
+    indexed = {
+        arm_id: {row["race_id"]: row for row in grouped.get(arm_id, [])}
+        for arm_id in VALUE_ARM_KEYS
+    }
+    common_ids: set[str] | None = None
+    for rows in indexed.values():
+        common_ids = set(rows) if common_ids is None else common_ids & set(rows)
+    ordered_ids = sorted(common_ids or set())
+
+    arm_metrics: dict[str, Any] = {}
+    raw_profits: dict[str, float] = {}
+    for arm_id, key in VALUE_ARM_KEYS.items():
+        graded = [indexed[arm_id][race_id][key] for race_id in ordered_ids]
+        arm_metrics[arm_id] = paired_stats.robustness_metrics(graded)
+        if arm_id == "value_raw_control":
+            raw_profits = {
+                race_id: float(indexed[arm_id][race_id][key].get("profit") or 0)
+                for race_id in ordered_ids
+            }
+
+    differences: dict[str, Any] = {}
+    for arm_id, key in VALUE_ARM_KEYS.items():
+        if arm_id == "value_raw_control":
+            continue
+        diffs = [
+            float(indexed[arm_id][race_id][key].get("profit") or 0)
+            - raw_profits[race_id]
+            for race_id in ordered_ids
+        ]
+        differences[arm_id] = paired_stats.paired_bootstrap(diffs)
+
+    return {
+        "status": "pilot" if len(ordered_ids) < 500 else "decision_ready",
+        "main_metric": "全4アーム共通対象レース当たり損益（見送りは0円）",
+        "common_graded_races": len(ordered_ids),
+        "standard_stake_yen": jev_shadow.jev_value_score.STANDARD_STAKE_YEN,
+        "score_version": jev_shadow.jev_value_score.SCORE_VERSION,
+        "fixed_jev_model": jev_shadow.VALUE_JEV_MODEL,
+        "arms": arm_metrics,
+        "profit_difference_vs_raw": differences,
     }
 
 

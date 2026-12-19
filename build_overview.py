@@ -676,7 +676,7 @@ def build_research(path: Path) -> dict[str, Any]:
         return {"status": "unavailable"}
     ranks = report["pick_strategies"]
     pilots = report["model_pilots"]
-    # 研究の公開部分は集計数値のみ。試行入力、ハッシュ、個別予測は公開しない。
+    # 研究の公開部分は集計と確定着順の差分。試行入力、ハッシュ、個別予測は公開しない。
     return {
         "start": report["start"], "updated_at": report["updated_at"],
         "astra_scheduled_date": report.get("astra_scheduled_date"),
@@ -684,7 +684,8 @@ def build_research(path: Path) -> dict[str, Any]:
         "pick_strategies": {key: ranks[key] for key in (
             "target_races", "captured", "settled", "primary_common_races", "sample_goal", "primary_common",
         )} | {"primary_timeline": ranks.get("primary_timeline", []),
-             "by_strategy": ranks.get("by_strategy", {}), "jev_three_ranks_common": ranks.get("jev_three_ranks_common", {})},
+             "by_strategy": ranks.get("by_strategy", {}), "jev_three_ranks_common": ranks.get("jev_three_ranks_common", {}),
+             "venue_motor": ranks.get("venue_motor")},
         "model_pilots": [
             {key: run.get(key) for key in (
                 "date", "family", "target_races", "settled", "common", "both_predicted_races",

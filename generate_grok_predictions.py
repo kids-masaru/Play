@@ -28,6 +28,32 @@ API_KEY = os.environ.get("XAI_API_KEY")
 MODEL_NAME = os.environ.get("GROK_MODEL", "grok-4.5")
 API_URL = "https://api.x.ai/v1/chat/completions"
 
+# koto側のダッシュボードに「どのアプリがGrokをいくら使ったか」を報告するURL
+KOTO_USAGE_URL = os.environ.get(
+    "KOTO_USAGE_URL", "https://web-production-25bb0.up.railway.app/api/grok-usage/log"
+)
+
+
+def report_grok_usage(usage, app):
+    """使ったトークンをkotoのダッシュボードに報告する（失敗しても本処理は止めない）。"""
+    try:
+        if not usage:
+            return
+        pt = usage.get("prompt_tokens") or usage.get("input_tokens") or 0
+        ct = usage.get("completion_tokens") or usage.get("output_tokens") or 0
+        if not pt and not ct:
+            return
+        body = json.dumps({
+            "app": app, "model": MODEL_NAME,
+            "prompt_tokens": pt, "completion_tokens": ct,
+        }).encode("utf-8")
+        req = request.Request(KOTO_USAGE_URL, data=body,
+                              headers={"Content-Type": "application/json"}, method="POST")
+        request.urlopen(req, timeout=5)
+    except Exception:
+        pass
+
+
 def format_race(race, learning_context=None):
     boats = "\n".join(
         f"{b['lane']}号艇 {b['name']} ({b.get('rank', '-')}) 勝率{b.get('win_rate', '-')}, モーター{b.get('motor_no', '-')}"
@@ -68,6 +94,7 @@ def call_grok(prompt):
     try:
         with request.urlopen(req, timeout=90) as response:
             data = json.loads(response.read().decode("utf-8"))
+        report_grok_usage(data.get("usage"), "play-boat-predict")
         return data["choices"][0]["message"]["content"]
     except (error.HTTPError, error.URLError, KeyError, json.JSONDecodeError) as exc:
         raise RuntimeError(f"Grok API error: {exc}") from exc

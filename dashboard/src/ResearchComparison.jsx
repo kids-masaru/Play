@@ -134,6 +134,63 @@ function PickComparison({ picks, start }) {
   </article>;
 }
 
+export function VenueMotorComparison({ trial }) {
+  const methods = [
+    { key: 'baseline', label: 'Codexの2・3番手', stress: trial.baseline_stress_roi_pct },
+    { key: 'challenger', label: '当地＋モーターで最大1点差し替え', stress: trial.challenger_stress_roi_pct },
+  ];
+  return <article className="research-panel" id="venue-motor-comparison">
+    <div className="research-panel-heading">
+      <div>
+        <h4>当地・モーターで1点差し替え</h4>
+        <p>{trial.start}からの累計。同じレースで各100円の2点を仮想購入します。</p>
+      </div>
+    </div>
+    <div className="research-counts">
+      <div><span>比較できたレース</span><strong>{trial.settled}<small> / 保存済み{trial.saved}件</small></strong></div>
+      <div><span>新たに拾った的中</span><strong>{trial.settled ? trial.gained_hits : '—'}<small> 件</small></strong></div>
+      <div><span>取り逃した的中</span><strong>{trial.settled ? trial.lost_hits : '—'}<small> 件</small></strong></div>
+    </div>
+    {trial.settled > 0 ? <>
+      <div className="research-table-wrap">
+        <table className="research-venue-motor-table">
+          <thead><tr><th scope="col">選び方</th><th scope="col">的中</th><th scope="col">回収率</th>
+            <th scope="col">高配当を除く回収率</th></tr></thead>
+          <tbody>{methods.map(({ key, label, stress }) => <tr key={key}>
+            <th scope="row">{label}</th><td>{trial[key].hits}件</td>
+            <td>{formatPercent(trial[key].roi_pct)}</td><td>{formatPercent(stress)}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+      <p className="research-chart-note">差し替えは{trial.changed}レース。どちらかが的中したうち払戻の大きい上位3レース（今回{trial.excluded_races}件）を、両方の投資額と払戻額から外して再計算します。</p>
+      {trial.hit_changes?.length > 0 && <details className="research-details">
+        <summary>的中が入れ替わったレース</summary>
+        <div className="research-table-wrap">
+          <table className="research-venue-motor-table">
+            <thead><tr><th scope="col">レース</th><th scope="col">差し替え後</th><th scope="col">確定着順</th>
+              <th scope="col">払戻（100円）</th></tr></thead>
+            <tbody>{trial.hit_changes.map(row => {
+              const [date, venue, number] = row.race_id.split('_');
+              return <tr key={row.race_id}>
+                <th scope="row">{date.slice(0, 4)}/{date.slice(4, 6)}/{date.slice(6)} {venue}{number}R</th>
+                <td>{row.outcome === 'gained' ? '拾えた' : '取り逃した'}</td>
+                <td>{row.result}</td><td>{row.payout.toLocaleString('ja-JP')}円</td>
+              </tr>;
+            })}</tbody>
+          </table>
+        </div>
+      </details>}
+    </> : <p className="research-chart-note">{trial.saved ? '締切前の買い目を保存済みです。確定結果を待っています。' : '締切前に比較用の2点が揃うと、ここに成績が表示されます。'}</p>}
+    {trial.missing_inputs > 0 && <p className="research-chart-note">比較用の2点を締切前に保存できなかった{trial.missing_inputs}レースは、集計から外しています。</p>}
+    <details className="research-details">
+      <summary>差し替えの条件</summary>
+      <p>Codex・Gemini・Claudeのうち2モデル以上が2・3番手に挙げた候補を、Codexの2点と比べます。
+        選手の当地成績と同じ会場・番号のモーターの過去45日成績を前日までの結果から計算し、1着艇に最も重みを置きます。
+        条件が合うときは1点だけ差し替えます。個別の返還は集計に含みません。</p>
+    </details>
+  </article>;
+}
+
 function Pilot({ run }) {
   const [rank, setRank] = useState('all');
   const names = PILOT_NAMES[run.family] || ['対照モデル', '比較モデル'];
@@ -183,6 +240,7 @@ export default function ResearchComparison({ research }) {
       <div><h3>予測研究の進み具合</h3><p>選ぶ買い目や使うモデルを変えると、成績がどう変わるかを確かめています。</p></div>
     </div>
     {!research?.pick_strategies ? <div className="research-empty">研究データの更新後に比較が表示されます。</div> : <>
+      {research.pick_strategies.venue_motor && <VenueMotorComparison trial={research.pick_strategies.venue_motor} />}
       <PickComparison picks={research.pick_strategies} start={research.start} />
       <article className="research-panel">
         <div className="research-panel-heading">

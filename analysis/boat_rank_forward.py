@@ -14,6 +14,7 @@ import re
 import requests
 from bs4 import BeautifulSoup
 
+from analysis import boat_venue_motor
 from analysis.boat_model_trial import OUTPUT as TRIAL_OUTPUT, run as run_model_trial, trial_report
 from analysis.boat_research_metrics import (
     PUBLIC, RANK_MODELS, agreed_pick, cashflow, metrics, saved_choice_scores, saved_picks,
@@ -26,6 +27,8 @@ from utils.boat_venues import VENUE_MAP
 
 
 OUTPUT = PUBLIC.parents[2] / "tmp" / "boat-rank-research"
+RACE_CARDS = PUBLIC.parents[2] / "daily_data" / "daily_raw_race_data.csv"
+PAST_RESULTS = PUBLIC.parents[2] / "past_data" / "past_history_results.csv"
 ASTRA_REQUEST = TRIAL_OUTPUT / "astra-initial-request.json"
 ASTRA_ATTEMPT = TRIAL_OUTPUT / "astra-initial-attempt.json"
 START = "2026-12-13"
@@ -105,6 +108,37 @@ def jev_ranks(history, race_id, day, captured_at, models):
     return ranks
 
 
+def capture_venue_motor(targets, day, results):
+    if day < boat_venue_motor.START:
+        return False
+    now = datetime.now(JST)
+    eligible = {key: entry for key, entry in targets.items()
+                if entry["status"] == "captured" and "venue_motor" not in entry and key not in results
+                and now < datetime.fromisoformat(entry["deadline"]) and boat_venue_motor.eligible_models(entry["picks"])}
+    if not eligible:
+        return False
+    try:
+        history = {**load_results(PAST_RESULTS), **results}
+        contexts = boat_venue_motor.context_for_day(RACE_CARDS, day, eligible, history)
+    except (OSError, ValueError, KeyError) as error:
+        print(f"当地・モーターの比較データを読み込めませんでした: {type(error).__name__}")
+        return False
+    saved = False
+    for key, boats in contexts.items():
+        entry = eligible[key]
+        picks = {model: entry["picks"][model][:3] for model in RANK_MODELS}
+        baseline, challenger = boat_venue_motor.select(picks, boats)
+        captured_at = datetime.now(JST)
+        if captured_at >= datetime.fromisoformat(entry["deadline"]):
+            continue
+        entry["venue_motor"] = {
+            "version": boat_venue_motor.VERSION, "captured_at": captured_at.isoformat(),
+            "baseline": baseline, "challenger": challenger,
+        }
+        saved = True
+    return saved
+
+
 def capture(path, race_info, results):
     day = datetime.now(JST).date()
     date_text = day.isoformat()
@@ -124,6 +158,8 @@ def capture(path, race_info, results):
         if race.get("date") == date_text and targets.get(race["race_id"], {}).get("status") != "captured"
     }
     if not incoming:
+        if capture_venue_motor(targets, date_text, results):
+            write_output(path, snapshot)
         return
     venues = sorted({race["venue"] for race in incoming.values() if race["venue"] in VENUE_CODES
                      and race["race_id"] not in results})
@@ -152,6 +188,7 @@ def capture(path, race_info, results):
                 jev=jev_ranks(history, race_id, date_text, captured_at, models),
             )
         targets[race_id] = entry
+    capture_venue_motor(targets, date_text, results)
     write_output(path, snapshot)
 
 
@@ -271,6 +308,7 @@ def comparisons(targets, results):
         "by_strategy": by_strategy,
         "jev_three_ranks_common": jev_common,
         "primary_timeline": timeline,
+        "venue_motor": boat_venue_motor.report(targets, settled, results),
     }
 
 
@@ -312,6 +350,8 @@ def main():
         "astra_schedule_expired": bool(scheduled and scheduled < now.date().isoformat()),
     })
     print(f"順位比較: 締切前保存 {report['captured']}/{report['target_races']}、主要4方式の共通確定 {report['primary_common_races']}")
+    venue_motor = report["venue_motor"]
+    print(f"当地・モーター比較: 締切前保存 {venue_motor['saved']}件、共通確定 {venue_motor['settled']}件")
 
 
 if __name__ == "__main__":

@@ -56,7 +56,7 @@ class SourceSeparationTest(unittest.TestCase):
         ids = {arm["id"] for arm in jev_shadow.PAIRING_ARMS}
         for arm_id in ("codex_playbook_raw", "codex_playbook_jev", "claude_playbook_raw", "claude_playbook_jev"):
             self.assertIn(arm_id, ids)
-        self.assertEqual(jev_shadow.EXPERIMENT_VERSION, "jev_pairing_v2")
+        self.assertEqual(jev_shadow.EXPERIMENT_VERSION, "jev_pairing_v3")
         self.assertIn("jev_pairing_v1", jev_shadow.COMPATIBLE_EXPERIMENT_VERSIONS)
 
 
@@ -94,7 +94,7 @@ class RawArmRetryTest(unittest.TestCase):
     def test_raw_playbook_arm_with_prediction_records_all_picks(self) -> None:
         record, _ = jev_shadow.build_arm_record(RACE, PERFORMANCE, {}, {}, _arm("codex_playbook_raw"), _args(), "")
         self.assertEqual(record["decision_source"], "raw_model")
-        self.assertEqual(record["experiment_version"], "jev_pairing_v2")
+        self.assertEqual(record["experiment_version"], "jev_pairing_v3")
         self.assertEqual([p["combo"] for p in record["raw_picks"]], ["2-1-3", "1-2-4"])
 
 

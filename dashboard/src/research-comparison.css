@@ -161,6 +161,8 @@
 .research-table-wrap table { border-collapse: collapse; width: 100%; min-width: 32rem; font-size: .75rem; }
 .research-table-wrap :is(th, td) { padding: 7px; text-align: right; border-bottom: 1px solid #e2eaf2; }
 .research-table-wrap th:first-child { text-align: left; }
+.research-table-wrap .research-venue-motor-table { min-width: 0; }
+.research-venue-motor-table td { white-space: nowrap; }
 
 @media (max-width: 600px) {
   .research-counts > div, .research-model-grid > div { padding: 8px; }

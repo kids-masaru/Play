@@ -40,7 +40,9 @@ MODELS = [
     {"key": "stakes_codex", "label": "Codex", "short": "Codex", "color": "#0d9488"},
     {"key": "stakes_claude", "label": "Claude", "short": "Claude", "color": "#d97706"},
 ]
-DASHBOARD_MODELS = [model for model in MODELS if model["key"] != "stakes"]
+# 終了済みの基本Gemma・学習Gemmaは履歴集計には残し、現役ランキングから外す。
+RETIRED_MODEL_KEYS = {"stakes", "stakes_gemmaft"}
+DASHBOARD_MODELS = [model for model in MODELS if model["key"] not in RETIRED_MODEL_KEYS]
 MODEL_BY_KEY = {model["key"]: model for model in MODELS}
 PERIODS = {
     "weekly": {"label": "直近7日", "days": 7},
@@ -262,7 +264,7 @@ def build_performance_payload() -> dict[str, Any]:
         combined_metrics = _metrics(combined_records)
         dashboard_model_rows = []
         for index, model_row in enumerate(
-            (row for row in model_rows if row["key"] != "stakes"),
+            (row for row in model_rows if row["key"] not in RETIRED_MODEL_KEYS),
             1,
         ):
             dashboard_model_rows.append({**model_row, "rank": index})
@@ -285,7 +287,7 @@ def build_performance_payload() -> dict[str, Any]:
                 **combined_metrics,
             },
             "trend": _trend(MODELS, current_by_model, records_by_model, start, end),
-            # 基本Gemmaの予測記録は保持するが、表示用の比較・合計からは除外する。
+            # 終了済みGemma 2系統の記録は保持するが、表示用の比較・合計からは除外する。
             "dashboard": {
                 "models": dashboard_model_rows,
                 "combined": {
@@ -331,7 +333,7 @@ def format_line_report(payload: dict[str, Any] | None = None, period_key: str = 
     """個別買い目・答え合わせを含めない、モデル比較専用LINE文面。"""
     data = payload or build_performance_payload()
     period = data["periods"][period_key]
-    # LINEもダッシュボードと同じ表示対象モデルを使い、基本Gemmaは合計・順位から除外する。
+    # LINEもダッシュボードと同じ表示対象モデルを使い、終了済みGemmaは合計・順位から除外する。
     report = period.get("dashboard", period)
     combined = report["combined"]
     lines = [
