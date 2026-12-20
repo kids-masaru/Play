@@ -1,6 +1,6 @@
 {
   "schema": "overview_v3",
-  "generated_at": "2026-12-20T00:13:51",
+  "generated_at": "2026-12-20T10:05:27",
   "today": "2026-12-20",
   "latest_result_date": "2026-12-19",
   "briefing": {
@@ -33,22 +33,22 @@
       {
         "key": "ops",
         "eyebrow": "運用状態",
-        "title": "今日の予測は朝9時の更新待ちです",
-        "body": "夜の結果処理は完了しています。朝9時から不足モデルを含む今日分を更新するため、利用者の作業はありません。",
+        "title": "自動運用中ですが、一部の予測が欠けています",
+        "body": "不足: Gemini 16/20件。自動処理は継続し、2日以上の連続失敗だけを要対応として扱います。",
         "tone": "watch"
       }
     ]
   },
   "ops": {
     "date": "2026-12-20",
-    "target_races": 10,
-    "phase": "waiting_for_morning",
+    "target_races": 20,
+    "phase": "active",
     "models": [
       {
         "key": "codex",
         "label": "Codex",
-        "today_count": 10,
-        "target_races": 10,
+        "today_count": 20,
+        "target_races": 20,
         "last_success_date": "2026-12-20",
         "fail_streak_days": 0,
         "status": "ok",
@@ -57,8 +57,8 @@
       {
         "key": "claude",
         "label": "Claude",
-        "today_count": 10,
-        "target_races": 10,
+        "today_count": 20,
+        "target_races": 20,
         "last_success_date": "2026-12-20",
         "fail_streak_days": 0,
         "status": "ok",
@@ -67,18 +67,18 @@
       {
         "key": "gemini",
         "label": "Gemini",
-        "today_count": 0,
-        "target_races": 10,
-        "last_success_date": "2026-12-19",
-        "fail_streak_days": 1,
-        "status": "failed",
+        "today_count": 16,
+        "target_races": 20,
+        "last_success_date": "2026-12-20",
+        "fail_streak_days": 0,
+        "status": "partial",
         "alert": false
       },
       {
         "key": "grok",
         "label": "Grok",
-        "today_count": 10,
-        "target_races": 10,
+        "today_count": 20,
+        "target_races": 20,
         "last_success_date": "2026-12-20",
         "fail_streak_days": 0,
         "status": "ok",
@@ -87,21 +87,21 @@
       {
         "key": "qwen_claude",
         "label": "学習Qwen（Claude先生）",
-        "today_count": 0,
-        "target_races": 10,
-        "last_success_date": "2026-12-19",
-        "fail_streak_days": 1,
-        "status": "failed",
+        "today_count": 20,
+        "target_races": 20,
+        "last_success_date": "2026-12-20",
+        "fail_streak_days": 0,
+        "status": "ok",
         "alert": false
       },
       {
         "key": "qwen_grok_x",
         "label": "学習Qwen（Grok+X先生）",
-        "today_count": 0,
-        "target_races": 10,
-        "last_success_date": "2026-12-19",
-        "fail_streak_days": 1,
-        "status": "failed",
+        "today_count": 20,
+        "target_races": 20,
+        "last_success_date": "2026-12-20",
+        "fail_streak_days": 0,
+        "status": "ok",
         "alert": false
       }
     ],
@@ -109,8 +109,8 @@
       {
         "key": "reflect",
         "label": "振り返り（心得集の更新）",
-        "detail": "0/5モデルが今日用に更新済み",
-        "status": "failed",
+        "detail": "4/5モデルが今日用に更新済み",
+        "status": "partial",
         "note": "前夜23時のバッチで実行"
       },
       {
@@ -123,7 +123,7 @@
       {
         "key": "jev",
         "label": "Jev判定（シャドー）",
-        "detail": "10/10レース判定",
+        "detail": "20/20レース判定",
         "status": "ok",
         "note": "実購入には未接続"
       }
@@ -611,10 +611,10 @@
         "label": "Codex",
         "reflector": "claude",
         "status": "ok",
-        "active_count": 25,
-        "updated_for": "2026-12-19",
+        "active_count": 27,
+        "updated_for": "2026-12-20",
         "week_changes": {
-          "add": 3,
+          "add": 5,
           "update": 5,
           "disable": 0
         },
@@ -654,10 +654,10 @@
         "reflector": "codex",
         "status": "ok",
         "active_count": 30,
-        "updated_for": "2026-12-19",
+        "updated_for": "2026-12-20",
         "week_changes": {
           "add": 0,
-          "update": 8,
+          "update": 11,
           "disable": 0
         },
         "top_items": [
@@ -710,10 +710,10 @@
         "reflector": "claude",
         "status": "ok",
         "active_count": 19,
-        "updated_for": "2026-12-19",
+        "updated_for": "2026-12-20",
         "week_changes": {
           "add": 1,
-          "update": 9,
+          "update": 11,
           "disable": 2
         },
         "top_items": []
@@ -723,11 +723,11 @@
         "label": "学習Qwen（Grok+X先生）",
         "reflector": "claude",
         "status": "ok",
-        "active_count": 23,
-        "updated_for": "2026-12-19",
+        "active_count": 24,
+        "updated_for": "2026-12-20",
         "week_changes": {
-          "add": 2,
-          "update": 7,
+          "add": 3,
+          "update": 8,
           "disable": 5
         },
         "top_items": []
@@ -818,12 +818,12 @@
   },
   "research": {
     "start": "2026-12-13",
-    "updated_at": "2026-12-20T00:13:44.479354+09:00",
+    "updated_at": "2026-12-20T10:05:17.471493+09:00",
     "astra_scheduled_date": "2026-12-13",
     "astra_schedule_expired": true,
     "pick_strategies": {
-      "target_races": 133,
-      "captured": 109,
+      "target_races": 153,
+      "captured": 126,
       "settled": 133,
       "primary_common_races": 68,
       "sample_goal": 500,
@@ -2970,9 +2970,9 @@
       "venue_motor": {
         "start": "2026-12-18",
         "version": "boat_venue_motor_v1",
-        "saved": 21,
+        "saved": 36,
         "settled": 21,
-        "missing_inputs": 7,
+        "missing_inputs": 9,
         "changed": 4,
         "gained_hits": 1,
         "lost_hits": 0,
