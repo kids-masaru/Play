@@ -1,6 +1,6 @@
 {
-  "default_round": 1681,
-  "default_key": "1681-toto",
+  "default_round": 1684,
+  "default_key": "1684-toto",
   "rounds": [
     {
       "round": 1684,
@@ -10,8 +10,8 @@
       "payout_detail": null,
       "deadline": "2026-12-26 19:00",
       "result_date": "2026-12-28",
-      "generated_date": "2026-12-19",
-      "has_gemini": false,
+      "generated_date": "2026-12-21",
+      "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
@@ -49,9 +49,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "H",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "チーム力・格ともに優位なアストン・ヴィラがホームで勝利を収める可能性が高い。",
           "codex_pick": "H",
           "codex_confidence": "62%",
           "codex_reasoning": "ホームの地力と開催地の優位を重視。リーズにも抵抗力はあり、ヴィラの勝ち切りには一定の不確実性がある。",
@@ -73,9 +73,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "H",
+          "gemini_confidence": "中",
+          "gemini_reasoning": "実力は拮抗しているが、ホームアドバンテージを持つフラムを優先。",
           "codex_pick": "H",
           "codex_confidence": "53%",
           "codex_reasoning": "両者の実力は近いが、ホームアドバンテージを優先してフラム。ブライトンの攻撃力による引き分けが主な不確実性。",
@@ -97,9 +97,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "H",
+          "gemini_confidence": "低",
+          "gemini_reasoning": "接戦が予想されるが、ホーム有利の法則に従いイプスウィッチ勝利を推す。",
           "codex_pick": "A",
           "codex_confidence": "61%",
           "codex_reasoning": "ブレントフォードの総合力と試合運びを評価し、アウェー勝ちを選択。イプスウィッチのホームでの粘りが不確実要素。",
@@ -121,9 +121,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "A",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "チーム力に明確な格差があり、アウェイでもリヴァプール優位は揺るがない。",
           "codex_pick": "A",
           "codex_confidence": "86%",
           "codex_reasoning": "リヴァプールの戦力差が大きく、アウェーでも勝利が最も妥当。ハルのホーム抵抗はあるが、波乱要因は限定的。",
@@ -145,9 +145,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "A",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "クラブ格差が大きく、チェルシーが問題なく勝ち切ると判断。",
           "codex_pick": "A",
           "codex_confidence": "72%",
           "codex_reasoning": "チェルシーの総合戦力を優先してアウェー勝ち。コヴェントリーのホームでの運動量と守備的展開には注意が必要。",
@@ -169,8 +169,8 @@
       "payout_detail": null,
       "deadline": "2026-12-26 19:00",
       "result_date": "2026-12-28",
-      "generated_date": "2026-12-19",
-      "has_gemini": false,
+      "generated_date": "2026-12-21",
+      "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
@@ -208,9 +208,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "H",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "実績で勝るエヴァートンがホームの利を生かして試合を優位に進める。",
           "codex_pick": "H",
           "codex_confidence": "57%",
           "codex_reasoning": "エヴァートンのホーム守備と経験を重視。サンダーランドの勢い次第では接戦やドローに傾く可能性がある。",
@@ -232,9 +232,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "H",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "選手層・チーム力ともにトテナムが大きく上回り、ホームで堅実に勝利すると予想。",
           "codex_pick": "H",
           "codex_confidence": "58%",
           "codex_reasoning": "ホームのトテナムを地力でやや上位と判断。ボーンマウスの速い攻撃で試合が乱れる点は不確実性として残る。",
@@ -256,9 +256,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "A",
+          "gemini_confidence": "中",
+          "gemini_reasoning": "難所アウェイだが王者マンチェスター・シティの総合力がニューカッスルを上回る。",
           "codex_pick": "A",
           "codex_confidence": "75%",
           "codex_reasoning": "マンチェスター・シティの選手層と攻撃力を明確に評価。ニューカッスルのホーム圧力と展開次第の失点が不確実性。",
@@ -280,9 +280,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "A",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "タイトルを狙うアーセナルの総合力が勝り、アウェイでも白星が期待できる。",
           "codex_pick": "A",
           "codex_confidence": "70%",
           "codex_reasoning": "アーセナルの守備力と総合的な戦力を明確に上位評価。パレスのホーム守備で接戦化する可能性は残る。",
@@ -304,9 +304,9 @@
           "stats": null,
           "market_pick": "",
           "vote_rates": null,
-          "gemini_pick": "",
-          "gemini_confidence": "",
-          "gemini_reasoning": "",
+          "gemini_pick": "H",
+          "gemini_confidence": "高",
+          "gemini_reasoning": "オールド・トラッフォードでの戦いでありマンチェスター・Uが優勢。",
           "codex_pick": "H",
           "codex_confidence": "60%",
           "codex_reasoning": "ホーム開催と個の能力を踏まえマンチェスター・ユナイテッド。フォレストの速攻での失点と引き分けが主なリスク。",
@@ -324,36 +324,52 @@
       "round": 1682,
       "kuji": "toto",
       "kuji_label": "toto (13試合)",
-      "payout": null,
-      "payout_detail": null,
+      "payout": 700510,
+      "payout_detail": [
+        {
+          "rank": "1等",
+          "amount": 700510,
+          "count": 44
+        },
+        {
+          "rank": "2等",
+          "amount": 6560,
+          "count": 1006
+        },
+        {
+          "rank": "3等",
+          "amount": 710,
+          "count": 9205
+        }
+      ],
       "deadline": "2026-12-19 19:00",
       "result_date": "2026-12-21",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
           "n": 0,
           "hits": 0
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 13,
+          "hits": 9
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 13,
+          "hits": 9
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 13,
+          "hits": 9
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 13,
+          "hits": 9
         }
       },
       "matches": [
@@ -385,7 +401,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "レヴァークーゼンのホーム優位と総合力で明確に優勢",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-2",
@@ -415,7 +431,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホーム優位を優先、両者拮抗も明確なアウェイ優位なし",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1682-3",
@@ -445,7 +461,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホーム優位優先、拮抗もアウェイ明確優位なし",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-4",
@@ -475,7 +491,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホームアドバンテージを基本に選択",
-          "result": ""
+          "result": "A"
         },
         {
           "match_id": "1682-5",
@@ -505,7 +521,7 @@
           "grok_pick": "H",
           "grok_confidence": "低",
           "grok_reasoning": "ホームから開始、グラードバッハ優勢も決定的でない",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-6",
@@ -535,7 +551,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホームアドバンテージとアウグスブルクの安定性",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-7",
@@ -565,7 +581,7 @@
           "grok_pick": "H",
           "grok_confidence": "低",
           "grok_reasoning": "ホームから開始、ハンブルガー優勢も決定的差なし",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1682-8",
@@ -595,7 +611,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホームから開始、ドルトも強いが明確アウェイ優位なし",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-9",
@@ -625,7 +641,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "ブライトンのホーム優位と戦力差",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-10",
@@ -655,7 +671,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "シティの圧倒的戦力差でホーム勝利濃厚",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-11",
@@ -685,7 +701,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "リバプールのホーム強さと総合力で優勢",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-12",
@@ -715,7 +731,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホーム優位を優先、明確なアウェイ優勢なし",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-13",
@@ -745,7 +761,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホームチームの地力とホームアドバンテージ",
-          "result": ""
+          "result": "D"
         }
       ]
     },
@@ -753,36 +769,42 @@
       "round": 1682,
       "kuji": "mini_a",
       "kuji_label": "mini toto-A (5試合)",
-      "payout": null,
-      "payout_detail": null,
+      "payout": 1810,
+      "payout_detail": [
+        {
+          "rank": "1等",
+          "amount": 1810,
+          "count": 1247
+        }
+      ],
       "deadline": "2026-12-19 19:00",
       "result_date": "2026-12-21",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
           "n": 0,
           "hits": 0
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         }
       },
       "matches": [
@@ -808,7 +830,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "レヴァークーゼンのホーム優位と総合力で明確に優勢",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-2",
@@ -832,7 +854,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホーム優位を優先、両者拮抗も明確なアウェイ優位なし",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1682-3",
@@ -856,7 +878,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホーム優位優先、拮抗もアウェイ明確優位なし",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-4",
@@ -880,7 +902,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホームアドバンテージを基本に選択",
-          "result": ""
+          "result": "A"
         },
         {
           "match_id": "1682-5",
@@ -904,7 +926,7 @@
           "grok_pick": "H",
           "grok_confidence": "低",
           "grok_reasoning": "ホームから開始、グラードバッハ優勢も決定的でない",
-          "result": ""
+          "result": "H"
         }
       ]
     },
@@ -912,36 +934,42 @@
       "round": 1682,
       "kuji": "mini_b",
       "kuji_label": "mini toto-B (5試合)",
-      "payout": null,
-      "payout_detail": null,
+      "payout": 1760,
+      "payout_detail": [
+        {
+          "rank": "1等",
+          "amount": 1760,
+          "count": 1397
+        }
+      ],
       "deadline": "2026-12-19 19:00",
       "result_date": "2026-12-21",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
           "n": 0,
           "hits": 0
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 4
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 4
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 4
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 4
         }
       },
       "matches": [
@@ -967,7 +995,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "ブライトンのホーム優位と戦力差",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-10",
@@ -991,7 +1019,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "シティの圧倒的戦力差でホーム勝利濃厚",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-11",
@@ -1015,7 +1043,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "リバプールのホーム強さと総合力で優勢",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-12",
@@ -1039,7 +1067,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホーム優位を優先、明確なアウェイ優勢なし",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1682-13",
@@ -1063,7 +1091,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "ホームチームの地力とホームアドバンテージ",
-          "result": ""
+          "result": "D"
         }
       ]
     },
@@ -1071,36 +1099,42 @@
       "round": 1681,
       "kuji": "mini_a",
       "kuji_label": "mini toto-A (5試合)",
-      "payout": null,
-      "payout_detail": null,
+      "payout": 11280,
+      "payout_detail": [
+        {
+          "rank": "1等",
+          "amount": 11280,
+          "count": 638
+        }
+      ],
       "deadline": "2026-12-19 12:50",
       "result_date": "2026-12-19",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 2
         }
       },
       "matches": [
@@ -1141,7 +1175,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでHが約59%と明確首位。ELO差とH2Hもホーム優勢でホーム勝が最有力。",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1681-2",
@@ -1180,7 +1214,7 @@
           "grok_pick": "A",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでA約56%と明確。ELO差大きくアウェイ優勢でA。",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1681-3",
@@ -1219,7 +1253,7 @@
           "grok_pick": "A",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelでA約53%首位。ELOで広島優位が明確なためA。",
-          "result": ""
+          "result": "A"
         },
         {
           "match_id": "1681-4",
@@ -1258,7 +1292,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelでH約52%首位。ELOやや不利だがモデルとホーム優位でH。",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1681-5",
@@ -1297,7 +1331,7 @@
           "grok_pick": "A",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelでA約49%首位。ELOで柏優位が明確なためA。",
-          "result": ""
+          "result": "H"
         }
       ]
     },
@@ -1305,36 +1339,42 @@
       "round": 1681,
       "kuji": "mini_b",
       "kuji_label": "mini toto-B (5試合)",
-      "payout": null,
-      "payout_detail": null,
+      "payout": 7880,
+      "payout_detail": [
+        {
+          "rank": "1等",
+          "amount": 7880,
+          "count": 804
+        }
+      ],
       "deadline": "2026-12-19 12:50",
       "result_date": "2026-12-19",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
       "has_grok": true,
-      "settled": false,
+      "settled": true,
       "summary": {
         "stat": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "gemini": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "codex": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "claude": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         },
         "grok": {
-          "n": 0,
-          "hits": 0
+          "n": 5,
+          "hits": 3
         }
       },
       "matches": [
@@ -1375,7 +1415,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelでH約55%首位。ELOほぼ互角だがホーム優位を優先しH。",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1681-2",
@@ -1414,7 +1454,7 @@
           "grok_pick": "A",
           "grok_confidence": "低",
           "grok_reasoning": "3択拮抗だがstats_modelがAを僅差首位。H2Hもアウェイ寄りでA。",
-          "result": ""
+          "result": "D"
         },
         {
           "match_id": "1681-3",
@@ -1453,7 +1493,7 @@
           "grok_pick": "H",
           "grok_confidence": "高",
           "grok_reasoning": "stats_modelでH約69%と突出。ELO差・H2Hともホーム圧倒でH。",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1681-4",
@@ -1492,7 +1532,7 @@
           "grok_pick": "H",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelでH約44%首位。ELOホーム優位とH2HでH。",
-          "result": ""
+          "result": "H"
         },
         {
           "match_id": "1681-5",
@@ -1531,7 +1571,7 @@
           "grok_pick": "A",
           "grok_confidence": "中",
           "grok_reasoning": "stats_modelでA約52%首位。ELO差とH2Hアウェイ寄りでA。",
-          "result": ""
+          "result": "H"
         }
       ]
     },
@@ -1549,7 +1589,7 @@
       ],
       "deadline": "2026-12-09 17:50",
       "result_date": "2026-12-09",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -1799,7 +1839,7 @@
       ],
       "deadline": "2026-12-05 12:50",
       "result_date": "2026-12-06",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -2507,7 +2547,7 @@
       ],
       "deadline": "2026-12-05 12:50",
       "result_date": "2026-12-05",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -2747,7 +2787,7 @@
       ],
       "deadline": "2026-12-05 13:50",
       "result_date": "2026-12-06",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -2997,7 +3037,7 @@
       ],
       "deadline": "2026-11-28 13:50",
       "result_date": "2026-11-29",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -3705,7 +3745,7 @@
       ],
       "deadline": "2026-11-28 13:50",
       "result_date": "2026-11-29",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -3945,7 +3985,7 @@
       ],
       "deadline": "2026-11-28 13:50",
       "result_date": "2026-11-29",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -4195,7 +4235,7 @@
       ],
       "deadline": "2026-11-25 18:50",
       "result_date": "2026-11-25",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -4903,7 +4943,7 @@
       ],
       "deadline": "2026-11-25 18:50",
       "result_date": "2026-11-25",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -5143,7 +5183,7 @@
       ],
       "deadline": "2026-11-25 18:50",
       "result_date": "2026-11-25",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -5393,7 +5433,7 @@
       ],
       "deadline": "2026-11-21 13:50",
       "result_date": "2026-11-21",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -6101,7 +6141,7 @@
       ],
       "deadline": "2026-11-21 13:50",
       "result_date": "2026-11-21",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -6341,7 +6381,7 @@
       ],
       "deadline": "2026-11-21 13:50",
       "result_date": "2026-11-21",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -6591,7 +6631,7 @@
       ],
       "deadline": "2026-11-14 13:50",
       "result_date": "2026-11-15",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -7299,7 +7339,7 @@
       ],
       "deadline": "2026-11-14 13:50",
       "result_date": "2026-11-15",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -7539,7 +7579,7 @@
       ],
       "deadline": "2026-11-14 13:50",
       "result_date": "2026-11-15",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -7789,7 +7829,7 @@
       ],
       "deadline": "2026-11-07 12:50",
       "result_date": "2026-11-08",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -8497,7 +8537,7 @@
       ],
       "deadline": "2026-11-07 12:50",
       "result_date": "2026-11-07",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -8737,7 +8777,7 @@
       ],
       "deadline": "2026-11-07 13:50",
       "result_date": "2026-11-08",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -8987,7 +9027,7 @@
       ],
       "deadline": "2026-11-03 13:45",
       "result_date": "2026-11-03",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -9539,7 +9579,7 @@
       ],
       "deadline": "2026-11-03 13:45",
       "result_date": "2026-11-03",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -9779,7 +9819,7 @@
       ],
       "deadline": "2026-11-03 13:50",
       "result_date": "2026-11-03",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -10029,7 +10069,7 @@
       ],
       "deadline": "2026-10-31 13:50",
       "result_date": "2026-11-01",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -10581,7 +10621,7 @@
       ],
       "deadline": "2026-10-31 13:50",
       "result_date": "2026-10-31",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -10821,7 +10861,7 @@
       ],
       "deadline": "2026-10-31 13:50",
       "result_date": "2026-11-01",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -11071,7 +11111,7 @@
       ],
       "deadline": "2026-10-24 13:50",
       "result_date": "2026-10-25",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -11623,7 +11663,7 @@
       ],
       "deadline": "2026-10-24 13:50",
       "result_date": "2026-10-25",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -11863,7 +11903,7 @@
       ],
       "deadline": "2026-10-24 14:50",
       "result_date": "2026-10-25",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -12113,7 +12153,7 @@
       ],
       "deadline": "2026-10-10 13:50",
       "result_date": "2026-10-11",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -12665,7 +12705,7 @@
       ],
       "deadline": "2026-10-10 13:50",
       "result_date": "2026-10-11",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -12905,7 +12945,7 @@
       ],
       "deadline": "2026-10-10 13:50",
       "result_date": "2026-10-11",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -13145,7 +13185,7 @@
       ],
       "deadline": "2026-10-07 18:20",
       "result_date": "2026-10-07",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -13385,7 +13425,7 @@
       ],
       "deadline": "2026-10-07 17:50",
       "result_date": "2026-10-07",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -13635,7 +13675,7 @@
       ],
       "deadline": "2026-10-03 13:50",
       "result_date": "2026-10-04",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14187,7 +14227,7 @@
       ],
       "deadline": "2026-10-03 13:50",
       "result_date": "2026-10-03",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14427,7 +14467,7 @@
       ],
       "deadline": "2026-10-03 13:50",
       "result_date": "2026-10-04",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14667,7 +14707,7 @@
       ],
       "deadline": "2026-09-23 16:50",
       "result_date": "2026-09-23",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -14917,7 +14957,7 @@
       ],
       "deadline": "2026-09-19 17:50",
       "result_date": "2026-09-20",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -15469,7 +15509,7 @@
       ],
       "deadline": "2026-09-19 17:50",
       "result_date": "2026-09-19",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -15709,7 +15749,7 @@
       ],
       "deadline": "2026-09-19 18:20",
       "result_date": "2026-09-20",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -15959,7 +15999,7 @@
       ],
       "deadline": "2026-09-12 17:50",
       "result_date": "2026-09-13",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -16511,7 +16551,7 @@
       ],
       "deadline": "2026-09-12 17:50",
       "result_date": "2026-09-12",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -16751,7 +16791,7 @@
       ],
       "deadline": "2026-09-12 17:50",
       "result_date": "2026-09-13",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -16991,7 +17031,7 @@
       ],
       "deadline": "2026-09-09 18:20",
       "result_date": "2026-09-09",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -17241,7 +17281,7 @@
       ],
       "deadline": "2026-09-05 18:50",
       "result_date": "2026-09-06",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -17793,7 +17833,7 @@
       ],
       "deadline": "2026-09-05 18:50",
       "result_date": "2026-09-06",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -18033,7 +18073,7 @@
       ],
       "deadline": "2026-09-05 18:50",
       "result_date": "2026-09-06",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -18283,7 +18323,7 @@
       ],
       "deadline": "2026-09-02 18:50",
       "result_date": "2026-09-02",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -18835,7 +18875,7 @@
       ],
       "deadline": "2026-09-02 18:50",
       "result_date": "2026-09-02",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -19075,7 +19115,7 @@
       ],
       "deadline": "2026-09-02 18:50",
       "result_date": "2026-09-02",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": true,
@@ -19325,7 +19365,7 @@
       ],
       "deadline": "2026-08-29 17:50",
       "result_date": "2026-08-29",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -19877,7 +19917,7 @@
       ],
       "deadline": "2026-08-29 17:50",
       "result_date": "2026-08-29",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -20117,7 +20157,7 @@
       ],
       "deadline": "2026-08-29 17:50",
       "result_date": "2026-08-29",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -20367,7 +20407,7 @@
       ],
       "deadline": "2026-08-22 14:50",
       "result_date": "2026-08-22",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -20919,7 +20959,7 @@
       ],
       "deadline": "2026-08-22 17:50",
       "result_date": "2026-08-22",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -21159,7 +21199,7 @@
       ],
       "deadline": "2026-08-22 14:50",
       "result_date": "2026-08-22",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": true,
       "has_claude": false,
@@ -21409,7 +21449,7 @@
       ],
       "deadline": "2026-08-15 17:50",
       "result_date": "2026-08-15",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": false,
       "has_codex": true,
       "has_claude": false,
@@ -21961,7 +22001,7 @@
       ],
       "deadline": "2026-08-15 17:50",
       "result_date": "2026-08-15",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": false,
       "has_codex": true,
       "has_claude": false,
@@ -22201,7 +22241,7 @@
       ],
       "deadline": "2026-08-15 17:50",
       "result_date": "2026-08-15",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": false,
       "has_codex": true,
       "has_claude": false,
@@ -22451,7 +22491,7 @@
       ],
       "deadline": "2026-06-25 19:00",
       "result_date": "2026-06-28",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -22808,7 +22848,7 @@
       ],
       "deadline": "2026-06-25 19:00",
       "result_date": "2026-06-28",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -22973,7 +23013,7 @@
       ],
       "deadline": "2026-06-25 19:00",
       "result_date": "2026-06-28",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -23148,7 +23188,7 @@
       ],
       "deadline": "2026-06-20 19:00",
       "result_date": "2026-06-24",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -23505,7 +23545,7 @@
       ],
       "deadline": "2026-06-20 19:00",
       "result_date": "2026-06-24",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -23670,7 +23710,7 @@
       ],
       "deadline": "2026-06-20 19:00",
       "result_date": "2026-06-24",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -23845,7 +23885,7 @@
       ],
       "deadline": "2026-06-16 19:00",
       "result_date": "2026-06-20",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -24202,7 +24242,7 @@
       ],
       "deadline": "2026-06-16 19:00",
       "result_date": "2026-06-20",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -24367,7 +24407,7 @@
       ],
       "deadline": "2026-06-16 19:00",
       "result_date": "2026-06-20",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -24542,7 +24582,7 @@
       ],
       "deadline": "2026-06-12 19:00",
       "result_date": "2026-06-16",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -24899,7 +24939,7 @@
       ],
       "deadline": "2026-06-12 19:00",
       "result_date": "2026-06-16",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
@@ -25064,7 +25104,7 @@
       ],
       "deadline": "2026-06-12 19:00",
       "result_date": "2026-06-16",
-      "generated_date": "2026-12-19",
+      "generated_date": "2026-12-21",
       "has_gemini": true,
       "has_codex": false,
       "has_claude": false,
