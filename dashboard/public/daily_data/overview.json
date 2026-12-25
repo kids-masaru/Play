@@ -1,20 +1,20 @@
 {
   "schema": "overview_v3",
-  "generated_at": "2026-12-24T09:11:43",
-  "today": "2026-12-24",
-  "latest_result_date": "2026-12-23",
+  "generated_at": "2026-12-25T09:09:14",
+  "today": "2026-12-25",
+  "latest_result_date": "2026-12-24",
   "briefing": {
     "status": "hold",
     "headline": "まだ実購入の段階ではありません",
-    "summary": "直近30日はROI 74.3%・収支 -359,920円です。",
+    "summary": "直近30日はROI 74.1%・収支 -355,100円です。",
     "next_action": "条件を変えずに比較を続け、黒字と再現性の両方を待ちます。",
     "cards": [
       {
         "key": "recent",
         "eyebrow": "最近の一番",
-        "title": "直近7日は全モデルが赤字",
-        "body": "75件でROI 91.4%・収支 -3,240円。黒字は0/6モデルで、短期間のため次週も確認します。",
-        "tone": "caution"
+        "title": "学習Qwen（Claude先生）が直近7日で唯一の黒字",
+        "body": "56件でROI 103.7%・収支 +1,040円。黒字は1/6モデルで、短期間のため次週も確認します。",
+        "tone": "positive"
       },
       {
         "key": "learning",
@@ -27,7 +27,7 @@
         "key": "jev",
         "eyebrow": "Jev",
         "title": "候補選びには可能性、購入判断は慎重すぎます",
-        "body": "同じ1点買いではCodex 75.5%→70.3%、Claude 75.8%→74.4%。改善は0/2モデルです。一方、全モデルの購入判断は1442件中0件で、今は実購入に使わず候補選択だけを評価します。",
+        "body": "同じ1点買いではCodex 76.1%→70.3%、Claude 76.1%→74.4%。改善は0/2モデルです。一方、全モデルの購入判断は1442件中0件で、今は実購入に使わず候補選択だけを評価します。",
         "tone": "watch"
       },
       {
@@ -40,7 +40,7 @@
     ]
   },
   "ops": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "target_races": 10,
     "phase": "active",
     "models": [
@@ -49,7 +49,7 @@
         "label": "Codex",
         "today_count": 10,
         "target_races": 10,
-        "last_success_date": "2026-12-24",
+        "last_success_date": "2026-12-25",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -59,7 +59,7 @@
         "label": "Claude",
         "today_count": 10,
         "target_races": 10,
-        "last_success_date": "2026-12-24",
+        "last_success_date": "2026-12-25",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -69,7 +69,7 @@
         "label": "Gemini",
         "today_count": 6,
         "target_races": 10,
-        "last_success_date": "2026-12-24",
+        "last_success_date": "2026-12-25",
         "fail_streak_days": 0,
         "status": "partial",
         "alert": false
@@ -79,7 +79,7 @@
         "label": "Grok",
         "today_count": 10,
         "target_races": 10,
-        "last_success_date": "2026-12-24",
+        "last_success_date": "2026-12-25",
         "fail_streak_days": 0,
         "status": "ok",
         "alert": false
@@ -90,7 +90,7 @@
         "today_count": 0,
         "target_races": 10,
         "last_success_date": "2026-12-20",
-        "fail_streak_days": 4,
+        "fail_streak_days": 5,
         "status": "failed",
         "alert": true
       },
@@ -100,7 +100,7 @@
         "today_count": 0,
         "target_races": 10,
         "last_success_date": "2026-12-20",
-        "fail_streak_days": 4,
+        "fail_streak_days": 5,
         "status": "failed",
         "alert": true
       }
@@ -116,7 +116,7 @@
       {
         "key": "playbook_predict",
         "label": "心得集あり版の予測",
-        "detail": "最終 2026-12-23",
+        "detail": "最終 2026-12-24",
         "status": "pending",
         "note": "朝バッチの最後に実行（この画面の公開より後のことがある）"
       },
@@ -137,53 +137,53 @@
         "label": "Codex",
         "kind": "strong",
         "baseline": {
-          "n": 1185,
-          "graded_races": 1185,
-          "purchased_races": 1185,
-          "hits": 439,
-          "hit_rate_pct": 37.0,
-          "invest_yen": 592500,
-          "return_yen": 460560,
-          "profit_yen": -131940,
-          "roi_pct": 77.7,
-          "max_drawdown_yen": 133570,
+          "n": 1195,
+          "graded_races": 1195,
+          "purchased_races": 1195,
+          "hits": 443,
+          "hit_rate_pct": 37.1,
+          "invest_yen": 597500,
+          "return_yen": 465100,
+          "profit_yen": -132400,
+          "roi_pct": 77.8,
+          "max_drawdown_yen": 134960,
           "longest_losing_streak": 14,
           "largest_single_race_return_yen": 7120,
           "largest_single_race_profit_yen": 6620,
           "largest_return_share_pct": 1.5,
-          "top3_return_share_pct": 4.5,
-          "profit_without_largest_win_yen": -138560,
-          "roi_without_largest_win_pct": 76.6,
-          "profit_without_top3_wins_yen": -150990,
-          "roi_without_top3_wins_pct": 74.5
+          "top3_return_share_pct": 4.4,
+          "profit_without_largest_win_yen": -139020,
+          "roi_without_largest_win_pct": 76.7,
+          "profit_without_top3_wins_yen": -151450,
+          "roi_without_top3_wins_pct": 74.6
         },
         "playbook": {
-          "n": 1185,
-          "graded_races": 1185,
-          "purchased_races": 1185,
-          "hits": 451,
+          "n": 1195,
+          "graded_races": 1195,
+          "purchased_races": 1195,
+          "hits": 455,
           "hit_rate_pct": 38.1,
-          "invest_yen": 592500,
-          "return_yen": 463860,
-          "profit_yen": -128640,
-          "roi_pct": 78.3,
-          "max_drawdown_yen": 134760,
+          "invest_yen": 597500,
+          "return_yen": 468400,
+          "profit_yen": -129100,
+          "roi_pct": 78.4,
+          "max_drawdown_yen": 136150,
           "longest_losing_streak": 12,
           "largest_single_race_return_yen": 7060,
           "largest_single_race_profit_yen": 6560,
           "largest_return_share_pct": 1.5,
-          "top3_return_share_pct": 4.4,
-          "profit_without_largest_win_yen": -135200,
-          "roi_without_largest_win_pct": 77.2,
-          "profit_without_top3_wins_yen": -147320,
-          "roi_without_top3_wins_pct": 75.1
+          "top3_return_share_pct": 4.3,
+          "profit_without_largest_win_yen": -135660,
+          "roi_without_largest_win_pct": 77.3,
+          "profit_without_top3_wins_yen": -147780,
+          "roi_without_top3_wins_pct": 75.2
         },
         "diff": {
-          "n": 1185,
+          "n": 1195,
           "mean_diff_yen": 2.8,
           "ci95": [
-            -43.2,
-            47.2
+            -43.3,
+            46.4
           ]
         },
         "verdict": "no_difference",
@@ -198,7 +198,7 @@
           "hit_rate_pct": 12.1,
           "roi_without_largest_win_pct": 64.7
         },
-        "jev_note": "Jev実験の期間（確定 2026-12-23 まで）。心得集とは対象レースが違う参考値",
+        "jev_note": "Jev実験の期間（確定 2026-12-24 まで）。心得集とは対象レースが違う参考値",
         "playbook_jev": {
           "n": 221,
           "graded_races": 1155,
@@ -267,53 +267,53 @@
         "label": "Claude",
         "kind": "strong",
         "baseline": {
-          "n": 1101,
-          "graded_races": 1101,
-          "purchased_races": 1101,
-          "hits": 434,
+          "n": 1111,
+          "graded_races": 1111,
+          "purchased_races": 1111,
+          "hits": 438,
           "hit_rate_pct": 39.4,
-          "invest_yen": 550500,
-          "return_yen": 405540,
-          "profit_yen": -144960,
-          "roi_pct": 73.7,
-          "max_drawdown_yen": 145800,
+          "invest_yen": 555500,
+          "return_yen": 410080,
+          "profit_yen": -145420,
+          "roi_pct": 73.8,
+          "max_drawdown_yen": 147980,
           "longest_losing_streak": 13,
           "largest_single_race_return_yen": 5210,
           "largest_single_race_profit_yen": 4710,
           "largest_return_share_pct": 1.3,
           "top3_return_share_pct": 3.6,
-          "profit_without_largest_win_yen": -149670,
-          "roi_without_largest_win_pct": 72.8,
-          "profit_without_top3_wins_yen": -158100,
-          "roi_without_top3_wins_pct": 71.2
+          "profit_without_largest_win_yen": -150130,
+          "roi_without_largest_win_pct": 72.9,
+          "profit_without_top3_wins_yen": -158560,
+          "roi_without_top3_wins_pct": 71.4
         },
         "playbook": {
-          "n": 1101,
-          "graded_races": 1101,
-          "purchased_races": 1101,
-          "hits": 448,
+          "n": 1111,
+          "graded_races": 1111,
+          "purchased_races": 1111,
+          "hits": 452,
           "hit_rate_pct": 40.7,
-          "invest_yen": 550500,
-          "return_yen": 423160,
-          "profit_yen": -127340,
-          "roi_pct": 76.9,
-          "max_drawdown_yen": 130740,
+          "invest_yen": 555500,
+          "return_yen": 427700,
+          "profit_yen": -127800,
+          "roi_pct": 77.0,
+          "max_drawdown_yen": 131280,
           "longest_losing_streak": 10,
           "largest_single_race_return_yen": 11620,
           "largest_single_race_profit_yen": 11120,
           "largest_return_share_pct": 2.7,
-          "top3_return_share_pct": 4.8,
-          "profit_without_largest_win_yen": -138460,
-          "roi_without_largest_win_pct": 74.8,
-          "profit_without_top3_wins_yen": -146000,
-          "roi_without_top3_wins_pct": 73.4
+          "top3_return_share_pct": 4.7,
+          "profit_without_largest_win_yen": -138920,
+          "roi_without_largest_win_pct": 75.0,
+          "profit_without_top3_wins_yen": -146460,
+          "roi_without_top3_wins_pct": 73.6
         },
         "diff": {
-          "n": 1101,
-          "mean_diff_yen": 16.0,
+          "n": 1111,
+          "mean_diff_yen": 15.9,
           "ci95": [
-            -26.0,
-            57.9
+            -25.9,
+            60.6
           ]
         },
         "verdict": "no_difference",
@@ -328,7 +328,7 @@
           "hit_rate_pct": 13.6,
           "roi_without_largest_win_pct": 69.6
         },
-        "jev_note": "Jev実験の期間（確定 2026-12-23 まで）。心得集とは対象レースが違う参考値",
+        "jev_note": "Jev実験の期間（確定 2026-12-24 まで）。心得集とは対象レースが違う参考値",
         "playbook_jev": {
           "n": 198,
           "graded_races": 1155,
@@ -569,7 +569,7 @@
     ]
   },
   "jev_summary": {
-    "latest_result_date": "2026-12-23",
+    "latest_result_date": "2026-12-24",
     "graded_races": 1442,
     "comparisons": [
       {
@@ -577,10 +577,10 @@
         "label": "Codex",
         "graded_races": 1442,
         "selected_races": 430,
-        "raw_roi_pct": 75.5,
+        "raw_roi_pct": 76.1,
         "jev_roi_pct": 70.3,
-        "roi_delta_pt": -5.2,
-        "raw_hit_rate_pct": 10.9,
+        "roi_delta_pt": -5.8,
+        "raw_hit_rate_pct": 11.0,
         "jev_hit_rate_pct": 12.1
       },
       {
@@ -588,10 +588,10 @@
         "label": "Claude",
         "graded_races": 1442,
         "selected_races": 337,
-        "raw_roi_pct": 75.8,
+        "raw_roi_pct": 76.1,
         "jev_roi_pct": 74.4,
-        "roi_delta_pt": -1.4,
-        "raw_hit_rate_pct": 11.6,
+        "roi_delta_pt": -1.7,
+        "raw_hit_rate_pct": 11.7,
         "jev_hit_rate_pct": 13.6
       }
     ],
@@ -604,7 +604,7 @@
     }
   },
   "playbooks": {
-    "week_start": "2026-12-18",
+    "week_start": "2026-12-19",
     "models": [
       {
         "key": "codex",
@@ -614,8 +614,8 @@
         "active_count": 27,
         "updated_for": "2026-12-23",
         "week_changes": {
-          "add": 3,
-          "update": 5,
+          "add": 2,
+          "update": 4,
           "disable": 0
         },
         "top_items": [
@@ -623,28 +623,28 @@
             "id": "codex-004",
             "text": "1号艇がstrong/middleで2号艇が勝率3.8以上なら1-2-3を必ず1点入れる。4〜6号艇の勝率が3号艇より高くても削らず、枠が足りなければ5・6号艇2着の目(1-5-x/1-6-x)から外す。2号艇5.5以上は最優先(常滑10は1-6-2、江戸川12は1-5-6を入れて1-2-3を逃した。唐津10・蒲郡11・住之江1・若松10も1-2-3)。",
             "status": "active",
-            "n": 508,
-            "hits": 228,
-            "profit_yen": -30670,
-            "roi_pct": 87.9
+            "n": 511,
+            "hits": 231,
+            "profit_yen": -29990,
+            "roi_pct": 88.3
           },
           {
             "id": "codex-003",
             "text": "1号艇が1着本線のとき、4号艇の勝率が3.7以上なら1-4-2か1-4-3を必ず1点入れ、1-2-x/1-3-xだけで固めない。4号艇が4.5以上、または2号艇より高ければ両方入れる。1-4-xは2点以内(蒲郡11は1-4-3、児島6・津2・大村12は1-4-2、児島7・戸田7は1-4-3)。",
             "status": "active",
-            "n": 485,
+            "n": 486,
             "hits": 203,
-            "profit_yen": -34610,
-            "roi_pct": 85.7
+            "profit_yen": -35110,
+            "roi_pct": 85.6
           },
           {
             "id": "codex-002",
             "text": "1号艇strongの本線では5号艇を外さない。5号艇が勝率4.0以上なら1-5-2/1-5-3/1-5-4のいずれか(5号艇2着)を必ず1点入れ、1-x-5も1点入れる。5.0以上は5号艇絡みを計2〜3点可。4.0未満は1-x-5を1点(宮島3は1-5-4、徳山1は1-5-2、浜名湖9は1-5-3で、5号艇4.0〜4.8の2着を取り逃した)。",
             "status": "active",
-            "n": 449,
-            "hits": 186,
-            "profit_yen": -36400,
-            "roi_pct": 83.8
+            "n": 452,
+            "hits": 189,
+            "profit_yen": -35720,
+            "roi_pct": 84.2
           }
         ]
       },
@@ -654,7 +654,7 @@
         "reflector": "codex",
         "status": "ok",
         "active_count": 30,
-        "updated_for": "2026-12-24",
+        "updated_for": "2026-12-25",
         "week_changes": {
           "add": 0,
           "update": 17,
@@ -665,10 +665,10 @@
             "id": "claude-001",
             "text": "低～中風・低～中波で6号艇がA級または勝率5.0以上なら6号艇3着を最低1点入れる。特に低風低波で1号艇weak～middle、2～4号艇に勝率6.0以上のA級がいて6号艇が勝率4.5以上なら、そのA級艇頭―6号艇2着を最低1点検討し、1号艇2着への集中を避ける。",
             "status": "active",
-            "n": 210,
-            "hits": 88,
-            "profit_yen": -26070,
-            "roi_pct": 75.2
+            "n": 213,
+            "hits": 89,
+            "profit_yen": -25210,
+            "roi_pct": 76.3
           },
           {
             "id": "claude-003",
@@ -683,9 +683,9 @@
             "id": "claude-016",
             "text": "1号艇strong・低～中風で2号艇との勝率差が1.3以内なら1-2を最低2点、2-1を最低1点入れる。低風低波の9Rで1号艇strong～middle、2号艇が勝率5.2以上で1号艇との差0.8以内、6号艇A1なら2-1-6を残す。徳山7～9Rの低風低波で1・2号艇がB1、2・3号艇が勝率4.2以上なら、1号艇絡みを最大4点とし、2-3-4か2-3-6を1点入れる。",
             "status": "active",
-            "n": 146,
-            "hits": 56,
-            "profit_yen": -27560,
+            "n": 148,
+            "hits": 57,
+            "profit_yen": -27970,
             "roi_pct": 62.2
           }
         ]
@@ -713,7 +713,7 @@
         "updated_for": "2026-12-21",
         "week_changes": {
           "add": 0,
-          "update": 6,
+          "update": 5,
           "disable": 0
         },
         "top_items": []
@@ -727,7 +727,7 @@
         "updated_for": "2026-12-21",
         "week_changes": {
           "add": 2,
-          "update": 3,
+          "update": 2,
           "disable": 0
         },
         "top_items": []
@@ -739,62 +739,62 @@
     "note": "過去30日（9/15〜10/14）の検証はまだ実施していません。"
   },
   "overall": {
-    "latest_result_date": "2026-12-23",
+    "latest_result_date": "2026-12-24",
     "periods": {
       "weekly": {
         "label": "直近7日",
-        "start_date": "2026-12-17",
-        "end_date": "2026-12-23",
+        "start_date": "2026-12-18",
+        "end_date": "2026-12-24",
         "combined": {
-          "n": 522,
-          "hits": 191,
-          "invest": 257600,
-          "return": 172500,
-          "profit": -85100,
-          "roi": 67.0,
-          "hit_rate": 36.6,
-          "max_drawdown": 86580,
+          "n": 452,
+          "hits": 174,
+          "invest": 223200,
+          "return": 155580,
+          "profit": -67620,
+          "roi": 69.7,
+          "hit_rate": 38.5,
+          "max_drawdown": 75090,
           "longest_losing_streak": 29,
-          "roi_without_largest_win": 64.8,
-          "roi_without_top3_wins": 61.9,
-          "largest_return_share": 3.5,
-          "top3_return_share": 8.1,
+          "roi_without_largest_win": 67.2,
+          "roi_without_top3_wins": 63.9,
+          "largest_return_share": 3.9,
+          "top3_return_share": 8.9,
           "assessment": {
             "code": "loss_unconfirmed",
             "label": "赤字・優位未確認",
             "note": "現時点の実収支は赤字です。高配当の有無にかかわらず優位性は未確認です。",
-            "sample_code": "enough",
-            "sample_label": "判定目安到達",
-            "sample_progress_pct": 100
+            "sample_code": "accruing",
+            "sample_label": "蓄積中",
+            "sample_progress_pct": 90.4
           }
         },
         "top_model": {
           "label": "学習Qwen（Claude先生）",
-          "profit": -3240,
-          "roi": 91.4,
-          "n": 75
+          "profit": 1040,
+          "roi": 103.7,
+          "n": 56
         },
-        "positive_models": 0,
+        "positive_models": 1,
         "measured_models": 6
       },
       "monthly": {
         "label": "直近30日",
-        "start_date": "2026-11-24",
-        "end_date": "2026-12-23",
+        "start_date": "2026-11-25",
+        "end_date": "2026-12-24",
         "combined": {
-          "n": 2830,
-          "hits": 1039,
-          "invest": 1398400,
-          "return": 1038480,
-          "profit": -359920,
-          "roi": 74.3,
-          "hit_rate": 36.7,
-          "max_drawdown": 373740,
+          "n": 2779,
+          "hits": 1041,
+          "invest": 1373100,
+          "return": 1018000,
+          "profit": -355100,
+          "roi": 74.1,
+          "hit_rate": 37.5,
+          "max_drawdown": 363260,
           "longest_losing_streak": 30,
-          "roi_without_largest_win": 72.7,
-          "roi_without_top3_wins": 71.8,
-          "largest_return_share": 2.1,
-          "top3_return_share": 3.4,
+          "roi_without_largest_win": 73.7,
+          "roi_without_top3_wins": 72.8,
+          "largest_return_share": 0.7,
+          "top3_return_share": 1.9,
           "assessment": {
             "code": "loss_unconfirmed",
             "label": "赤字・優位未確認",
@@ -806,9 +806,9 @@
         },
         "top_model": {
           "label": "Gemini",
-          "profit": -28620,
-          "roi": 78.6,
-          "n": 296
+          "profit": -22960,
+          "roi": 82.5,
+          "n": 291
         },
         "positive_models": 0,
         "measured_models": 6
@@ -818,13 +818,13 @@
   },
   "research": {
     "start": "2026-12-13",
-    "updated_at": "2026-12-24T09:11:39.140636+09:00",
+    "updated_at": "2026-12-25T09:09:10.474143+09:00",
     "astra_scheduled_date": "2026-12-13",
     "astra_schedule_expired": true,
     "pick_strategies": {
-      "target_races": 193,
-      "captured": 162,
-      "settled": 183,
+      "target_races": 203,
+      "captured": 170,
+      "settled": 193,
       "primary_common_races": 81,
       "sample_goal": 500,
       "primary_common": {
@@ -942,18 +942,18 @@
       "by_strategy": {
         "codex/1": {
           "vs": "codex/1",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4060,
-            "roi_pct": 73.6,
-            "roi_without_top3_wins_pct": 52.5,
-            "max_drawdown_yen": 5930,
-            "days": 11,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 18,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -3830,
+            "roi_pct": 76.4,
+            "roi_without_top3_wins_pct": 55.8,
+            "max_drawdown_yen": 6420,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -961,15 +961,15 @@
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4060,
-            "roi_pct": 73.6,
-            "roi_without_top3_wins_pct": 52.5,
-            "max_drawdown_yen": 5930,
-            "days": 11,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 18,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -3830,
+            "roi_pct": 76.4,
+            "roi_without_top3_wins_pct": 55.8,
+            "max_drawdown_yen": 6420,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -977,61 +977,61 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4060,
-            "roi_pct": 73.6,
-            "roi_without_top3_wins_pct": 52.5,
-            "max_drawdown_yen": 5930
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 18,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -3830,
+            "roi_pct": 76.4,
+            "roi_without_top3_wins_pct": 55.8,
+            "max_drawdown_yen": 6420
           }
         },
         "codex/2": {
           "vs": "codex/1",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
             "max_drawdown_yen": 9330,
-            "days": 11,
-            "delta_yen_per_race": -12.0,
+            "days": 12,
+            "delta_yen_per_race": -4.5,
             "ci95": [
-              -54.4,
-              38.1
+              -48.9,
+              46.2
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
             "max_drawdown_yen": 9330,
-            "days": 11,
-            "delta_yen_per_race": -14.3,
+            "days": 12,
+            "delta_yen_per_race": -5.4,
             "ci95": [
-              -64.1,
-              45.1
+              -57.8,
+              55.9
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4060,
-            "roi_pct": 73.6,
-            "roi_without_top3_wins_pct": 52.5,
-            "max_drawdown_yen": 5930
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 18,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -3830,
+            "roi_pct": 76.4,
+            "roi_without_top3_wins_pct": 55.8,
+            "max_drawdown_yen": 6420
           }
         },
         "jev/codex/2": {
@@ -1039,7 +1039,7 @@
           "available": 116,
           "same_races": 116,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 116,
             "hits": 7,
             "hit_rate_pct": 6.0,
@@ -1047,11 +1047,11 @@
             "roi_pct": 77.1,
             "roi_without_top3_wins_pct": 22.0,
             "max_drawdown_yen": 6150,
-            "days": 11,
-            "delta_yen_per_race": 19.7,
+            "days": 12,
+            "delta_yen_per_race": 10.6,
             "ci95": [
-              -35.3,
-              75.0
+              -45.2,
+              63.9
             ]
           },
           "both_available": {
@@ -1080,140 +1080,140 @@
         },
         "agree/gemini+claude/2": {
           "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -3360,
-            "roi_pct": 66.7,
-            "roi_without_top3_wins_pct": 40.9,
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -2830,
+            "roi_pct": 73.3,
+            "roi_without_top3_wins_pct": 46.9,
             "max_drawdown_yen": 5230,
-            "days": 11,
-            "delta_yen_per_race": 15.8,
+            "days": 12,
+            "delta_yen_per_race": 9.7,
             "ci95": [
-              -2.3,
-              34.3
+              -14.1,
+              30.3
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -3360,
-            "roi_pct": 66.7,
-            "roi_without_top3_wins_pct": 40.9,
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -2830,
+            "roi_pct": 73.3,
+            "roi_without_top3_wins_pct": 46.9,
             "max_drawdown_yen": 5230,
-            "days": 10,
-            "delta_yen_per_race": -5.6,
+            "days": 11,
+            "delta_yen_per_race": 4.3,
             "ci95": [
-              -18.2,
-              0.0
+              -14.1,
+              33.6
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230
           },
-          "matched": 18,
-          "changed": 5,
+          "matched": 20,
+          "changed": 6,
           "on_matched": {
-            "graded_races": 18,
-            "purchased_races": 18,
-            "hits": 3,
-            "hit_rate_pct": 16.7,
-            "profit_yen": 730,
-            "roi_pct": 140.6,
-            "roi_without_top3_wins_pct": 0.0,
+            "graded_races": 20,
+            "purchased_races": 20,
+            "hits": 4,
+            "hit_rate_pct": 20.0,
+            "profit_yen": 1560,
+            "roi_pct": 178.0,
+            "roi_without_top3_wins_pct": 43.5,
             "max_drawdown_yen": 600,
-            "days": 10,
-            "delta_yen_per_race": -31.7,
+            "days": 11,
+            "delta_yen_per_race": 23.0,
             "ci95": [
-              -85.5,
-              0.0
+              -68.4,
+              162.6
             ]
           },
           "baseline_on_matched": {
-            "graded_races": 18,
-            "purchased_races": 18,
+            "graded_races": 20,
+            "purchased_races": 20,
             "hits": 4,
-            "hit_rate_pct": 22.2,
-            "profit_yen": 1300,
-            "roi_pct": 172.2,
-            "roi_without_top3_wins_pct": 38.0,
+            "hit_rate_pct": 20.0,
+            "profit_yen": 1100,
+            "roi_pct": 155.0,
+            "roi_without_top3_wins_pct": 33.5,
             "max_drawdown_yen": 600
           }
         },
         "codex/3": {
           "vs": "codex/1",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
+            "graded_races": 193,
+            "purchased_races": 162,
             "hits": 15,
-            "hit_rate_pct": 9.7,
-            "profit_yen": 10160,
-            "roi_pct": 166.0,
-            "roi_without_top3_wins_pct": 83.0,
-            "max_drawdown_yen": 4590,
-            "days": 11,
-            "delta_yen_per_race": 77.7,
+            "hit_rate_pct": 9.3,
+            "profit_yen": 9360,
+            "roi_pct": 157.8,
+            "roi_without_top3_wins_pct": 78.9,
+            "max_drawdown_yen": 5390,
+            "days": 12,
+            "delta_yen_per_race": 68.3,
             "ci95": [
-              -13.2,
-              179.6
+              -19.9,
+              166.7
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 15,
-            "hit_rate_pct": 9.7,
-            "profit_yen": 10160,
-            "roi_pct": 166.0,
-            "roi_without_top3_wins_pct": 83.0,
-            "max_drawdown_yen": 4590,
-            "days": 11,
-            "delta_yen_per_race": 92.3,
+            "hit_rate_pct": 9.3,
+            "profit_yen": 9360,
+            "roi_pct": 157.8,
+            "roi_without_top3_wins_pct": 78.9,
+            "max_drawdown_yen": 5390,
+            "days": 12,
+            "delta_yen_per_race": 81.4,
             "ci95": [
-              -15.6,
-              216.8
+              -23.7,
+              200.5
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4060,
-            "roi_pct": 73.6,
-            "roi_without_top3_wins_pct": 52.5,
-            "max_drawdown_yen": 5930
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 18,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -3830,
+            "roi_pct": 76.4,
+            "roi_without_top3_wins_pct": 55.8,
+            "max_drawdown_yen": 6420
           }
         },
         "codex/1+2": {
           "vs": "codex/1+2",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -10320,
-            "roi_pct": 66.5,
-            "roi_without_top3_wins_pct": 56.5,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 31,
+            "hit_rate_pct": 19.1,
+            "profit_yen": -8530,
+            "roi_pct": 73.7,
+            "roi_without_top3_wins_pct": 59.9,
             "max_drawdown_yen": 14080,
-            "days": 11,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1221,15 +1221,15 @@
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -10320,
-            "roi_pct": 66.5,
-            "roi_without_top3_wins_pct": 56.5,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 31,
+            "hit_rate_pct": 19.1,
+            "profit_yen": -8530,
+            "roi_pct": 73.7,
+            "roi_without_top3_wins_pct": 59.9,
             "max_drawdown_yen": 14080,
-            "days": 11,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1237,124 +1237,124 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -10320,
-            "roi_pct": 66.5,
-            "roi_without_top3_wins_pct": 56.5,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 31,
+            "hit_rate_pct": 19.1,
+            "profit_yen": -8530,
+            "roi_pct": 73.7,
+            "roi_without_top3_wins_pct": 59.9,
             "max_drawdown_yen": 14080
           }
         },
         "codex/1+3": {
           "vs": "codex/1+2",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": 6100,
-            "roi_pct": 119.8,
-            "roi_without_top3_wins_pct": 79.1,
-            "max_drawdown_yen": 7790,
-            "days": 11,
-            "delta_yen_per_race": 89.7,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 33,
+            "hit_rate_pct": 20.4,
+            "profit_yen": 5530,
+            "roi_pct": 117.1,
+            "roi_without_top3_wins_pct": 78.3,
+            "max_drawdown_yen": 9190,
+            "days": 12,
+            "delta_yen_per_race": 72.8,
             "ci95": [
-              -3.9,
-              185.7
+              -26.4,
+              173.6
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": 6100,
-            "roi_pct": 119.8,
-            "roi_without_top3_wins_pct": 79.1,
-            "max_drawdown_yen": 7790,
-            "days": 11,
-            "delta_yen_per_race": 106.6,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 33,
+            "hit_rate_pct": 20.4,
+            "profit_yen": 5530,
+            "roi_pct": 117.1,
+            "roi_without_top3_wins_pct": 78.3,
+            "max_drawdown_yen": 9190,
+            "days": 12,
+            "delta_yen_per_race": 86.8,
             "ci95": [
-              -4.5,
-              222.5
+              -30.7,
+              208.8
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -10320,
-            "roi_pct": 66.5,
-            "roi_without_top3_wins_pct": 56.5,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 31,
+            "hit_rate_pct": 19.1,
+            "profit_yen": -8530,
+            "roi_pct": 73.7,
+            "roi_without_top3_wins_pct": 59.9,
             "max_drawdown_yen": 14080
           }
         },
         "codex/2+3": {
           "vs": "codex/1+2",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 27,
-            "hit_rate_pct": 17.5,
-            "profit_yen": 3900,
-            "roi_pct": 112.7,
-            "roi_without_top3_wins_pct": 71.8,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 28,
+            "hit_rate_pct": 17.3,
+            "profit_yen": 4660,
+            "roi_pct": 114.4,
+            "roi_without_top3_wins_pct": 75.5,
             "max_drawdown_yen": 10520,
-            "days": 11,
-            "delta_yen_per_race": 77.7,
+            "days": 12,
+            "delta_yen_per_race": 68.3,
             "ci95": [
-              -13.2,
-              179.6
+              -19.9,
+              166.7
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 27,
-            "hit_rate_pct": 17.5,
-            "profit_yen": 3900,
-            "roi_pct": 112.7,
-            "roi_without_top3_wins_pct": 71.8,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 28,
+            "hit_rate_pct": 17.3,
+            "profit_yen": 4660,
+            "roi_pct": 114.4,
+            "roi_without_top3_wins_pct": 75.5,
             "max_drawdown_yen": 10520,
-            "days": 11,
-            "delta_yen_per_race": 92.3,
+            "days": 12,
+            "delta_yen_per_race": 81.4,
             "ci95": [
-              -15.6,
-              216.8
+              -23.7,
+              200.5
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -10320,
-            "roi_pct": 66.5,
-            "roi_without_top3_wins_pct": 56.5,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 31,
+            "hit_rate_pct": 19.1,
+            "profit_yen": -8530,
+            "roi_pct": 73.7,
+            "roi_without_top3_wins_pct": 59.9,
             "max_drawdown_yen": 14080
           }
         },
         "gemini/1": {
           "vs": "gemini/1",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 11,
-            "hit_rate_pct": 10.9,
-            "profit_yen": -2780,
-            "roi_pct": 72.5,
-            "roi_without_top3_wins_pct": 47.0,
-            "max_drawdown_yen": 3770,
-            "days": 11,
+            "hit_rate_pct": 10.4,
+            "profit_yen": -3280,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 44.8,
+            "max_drawdown_yen": 3910,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1362,15 +1362,15 @@
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 11,
-            "hit_rate_pct": 10.9,
-            "profit_yen": -2780,
-            "roi_pct": 72.5,
-            "roi_without_top3_wins_pct": 47.0,
-            "max_drawdown_yen": 3770,
-            "days": 10,
+            "hit_rate_pct": 10.4,
+            "profit_yen": -3280,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 44.8,
+            "max_drawdown_yen": 3910,
+            "days": 11,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1378,124 +1378,124 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 11,
-            "hit_rate_pct": 10.9,
-            "profit_yen": -2780,
-            "roi_pct": 72.5,
-            "roi_without_top3_wins_pct": 47.0,
-            "max_drawdown_yen": 3770
+            "hit_rate_pct": 10.4,
+            "profit_yen": -3280,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 44.8,
+            "max_drawdown_yen": 3910
           }
         },
         "gemini/2": {
           "vs": "gemini/1",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 8,
-            "hit_rate_pct": 7.9,
-            "profit_yen": -2640,
-            "roi_pct": 73.9,
-            "roi_without_top3_wins_pct": 37.0,
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 9,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -2110,
+            "roi_pct": 80.1,
+            "roi_without_top3_wins_pct": 45.2,
             "max_drawdown_yen": 3310,
-            "days": 11,
-            "delta_yen_per_race": 0.8,
+            "days": 12,
+            "delta_yen_per_race": 6.1,
             "ci95": [
-              -35.1,
-              46.0
+              -29.9,
+              50.6
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 8,
-            "hit_rate_pct": 7.9,
-            "profit_yen": -2640,
-            "roi_pct": 73.9,
-            "roi_without_top3_wins_pct": 37.0,
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 9,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -2110,
+            "roi_pct": 80.1,
+            "roi_without_top3_wins_pct": 45.2,
             "max_drawdown_yen": 3310,
-            "days": 10,
-            "delta_yen_per_race": 1.4,
+            "days": 11,
+            "delta_yen_per_race": 11.0,
             "ci95": [
-              -59.8,
-              87.8
+              -49.3,
+              109.6
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 11,
-            "hit_rate_pct": 10.9,
-            "profit_yen": -2780,
-            "roi_pct": 72.5,
-            "roi_without_top3_wins_pct": 47.0,
-            "max_drawdown_yen": 3770
+            "hit_rate_pct": 10.4,
+            "profit_yen": -3280,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 44.8,
+            "max_drawdown_yen": 3910
           }
         },
         "gemini/3": {
           "vs": "gemini/1",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 7,
-            "hit_rate_pct": 6.9,
-            "profit_yen": -2370,
-            "roi_pct": 76.5,
-            "roi_without_top3_wins_pct": 29.5,
-            "max_drawdown_yen": 5000,
-            "days": 11,
-            "delta_yen_per_race": 2.2,
+            "hit_rate_pct": 6.6,
+            "profit_yen": -2870,
+            "roi_pct": 72.9,
+            "roi_without_top3_wins_pct": 28.1,
+            "max_drawdown_yen": 5500,
+            "days": 12,
+            "delta_yen_per_race": 2.1,
             "ci95": [
-              -34.3,
-              42.2
+              -32.0,
+              40.1
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 7,
-            "hit_rate_pct": 6.9,
-            "profit_yen": -2370,
-            "roi_pct": 76.5,
-            "roi_without_top3_wins_pct": 29.5,
-            "max_drawdown_yen": 5000,
-            "days": 10,
-            "delta_yen_per_race": 4.1,
+            "hit_rate_pct": 6.6,
+            "profit_yen": -2870,
+            "roi_pct": 72.9,
+            "roi_without_top3_wins_pct": 28.1,
+            "max_drawdown_yen": 5500,
+            "days": 11,
+            "delta_yen_per_race": 3.9,
             "ci95": [
-              -60.9,
-              75.2
+              -59.2,
+              75.0
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 11,
-            "hit_rate_pct": 10.9,
-            "profit_yen": -2780,
-            "roi_pct": 72.5,
-            "roi_without_top3_wins_pct": 47.0,
-            "max_drawdown_yen": 3770
+            "hit_rate_pct": 10.4,
+            "profit_yen": -3280,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 44.8,
+            "max_drawdown_yen": 3910
           }
         },
         "gemini/1+2": {
           "vs": "gemini/1+2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 19,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -5420,
-            "roi_pct": 73.2,
-            "roi_without_top3_wins_pct": 55.9,
-            "max_drawdown_yen": 6150,
-            "days": 11,
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 20,
+            "hit_rate_pct": 18.9,
+            "profit_yen": -5390,
+            "roi_pct": 74.6,
+            "roi_without_top3_wins_pct": 58.2,
+            "max_drawdown_yen": 6220,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1503,15 +1503,15 @@
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 19,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -5420,
-            "roi_pct": 73.2,
-            "roi_without_top3_wins_pct": 55.9,
-            "max_drawdown_yen": 6150,
-            "days": 10,
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 20,
+            "hit_rate_pct": 18.9,
+            "profit_yen": -5390,
+            "roi_pct": 74.6,
+            "roi_without_top3_wins_pct": 58.2,
+            "max_drawdown_yen": 6220,
+            "days": 11,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1519,124 +1519,124 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 19,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -5420,
-            "roi_pct": 73.2,
-            "roi_without_top3_wins_pct": 55.9,
-            "max_drawdown_yen": 6150
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 20,
+            "hit_rate_pct": 18.9,
+            "profit_yen": -5390,
+            "roi_pct": 74.6,
+            "roi_without_top3_wins_pct": 58.2,
+            "max_drawdown_yen": 6220
           }
         },
         "gemini/1+3": {
           "vs": "gemini/1+2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 18,
-            "hit_rate_pct": 17.8,
-            "profit_yen": -5150,
-            "roi_pct": 74.5,
-            "roi_without_top3_wins_pct": 52.1,
-            "max_drawdown_yen": 6620,
-            "days": 11,
-            "delta_yen_per_race": 1.5,
+            "hit_rate_pct": 17.0,
+            "profit_yen": -6150,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 49.6,
+            "max_drawdown_yen": 7620,
+            "days": 12,
+            "delta_yen_per_race": -3.9,
             "ci95": [
-              -46.5,
-              43.3
+              -51.3,
+              37.8
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 18,
-            "hit_rate_pct": 17.8,
-            "profit_yen": -5150,
-            "roi_pct": 74.5,
-            "roi_without_top3_wins_pct": 52.1,
-            "max_drawdown_yen": 6620,
-            "days": 10,
-            "delta_yen_per_race": 2.7,
+            "hit_rate_pct": 17.0,
+            "profit_yen": -6150,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 49.6,
+            "max_drawdown_yen": 7620,
+            "days": 11,
+            "delta_yen_per_race": -7.2,
             "ci95": [
-              -88.6,
-              79.2
+              -104.6,
+              65.2
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 19,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -5420,
-            "roi_pct": 73.2,
-            "roi_without_top3_wins_pct": 55.9,
-            "max_drawdown_yen": 6150
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 20,
+            "hit_rate_pct": 18.9,
+            "profit_yen": -5390,
+            "roi_pct": 74.6,
+            "roi_without_top3_wins_pct": 58.2,
+            "max_drawdown_yen": 6220
           }
         },
         "gemini/2+3": {
           "vs": "gemini/1+2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 15,
-            "hit_rate_pct": 14.9,
-            "profit_yen": -5010,
-            "roi_pct": 75.2,
-            "roi_without_top3_wins_pct": 52.4,
-            "max_drawdown_yen": 6940,
-            "days": 11,
-            "delta_yen_per_race": 2.2,
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 16,
+            "hit_rate_pct": 15.1,
+            "profit_yen": -4980,
+            "roi_pct": 76.5,
+            "roi_without_top3_wins_pct": 54.9,
+            "max_drawdown_yen": 7370,
+            "days": 12,
+            "delta_yen_per_race": 2.1,
             "ci95": [
-              -34.3,
-              42.2
+              -32.0,
+              40.1
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 15,
-            "hit_rate_pct": 14.9,
-            "profit_yen": -5010,
-            "roi_pct": 75.2,
-            "roi_without_top3_wins_pct": 52.4,
-            "max_drawdown_yen": 6940,
-            "days": 10,
-            "delta_yen_per_race": 4.1,
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 16,
+            "hit_rate_pct": 15.1,
+            "profit_yen": -4980,
+            "roi_pct": 76.5,
+            "roi_without_top3_wins_pct": 54.9,
+            "max_drawdown_yen": 7370,
+            "days": 11,
+            "delta_yen_per_race": 3.9,
             "ci95": [
-              -60.9,
-              75.2
+              -59.2,
+              75.0
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 19,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -5420,
-            "roi_pct": 73.2,
-            "roi_without_top3_wins_pct": 55.9,
-            "max_drawdown_yen": 6150
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 20,
+            "hit_rate_pct": 18.9,
+            "profit_yen": -5390,
+            "roi_pct": 74.6,
+            "roi_without_top3_wins_pct": 58.2,
+            "max_drawdown_yen": 6220
           }
         },
         "claude/1": {
           "vs": "claude/1",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
+            "graded_races": 193,
+            "purchased_races": 162,
             "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4700,
-            "roi_pct": 69.5,
-            "roi_without_top3_wins_pct": 50.4,
-            "max_drawdown_yen": 4700,
-            "days": 11,
+            "hit_rate_pct": 10.5,
+            "profit_yen": -5500,
+            "roi_pct": 66.0,
+            "roi_without_top3_wins_pct": 47.9,
+            "max_drawdown_yen": 5500,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1644,15 +1644,15 @@
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4700,
-            "roi_pct": 69.5,
-            "roi_without_top3_wins_pct": 50.4,
-            "max_drawdown_yen": 4700,
-            "days": 11,
+            "hit_rate_pct": 10.5,
+            "profit_yen": -5500,
+            "roi_pct": 66.0,
+            "roi_without_top3_wins_pct": 47.9,
+            "max_drawdown_yen": 5500,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1660,124 +1660,124 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4700,
-            "roi_pct": 69.5,
-            "roi_without_top3_wins_pct": 50.4,
-            "max_drawdown_yen": 4700
+            "hit_rate_pct": 10.5,
+            "profit_yen": -5500,
+            "roi_pct": 66.0,
+            "roi_without_top3_wins_pct": 47.9,
+            "max_drawdown_yen": 5500
           }
         },
         "claude/2": {
           "vs": "claude/1",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 15,
-            "hit_rate_pct": 9.7,
-            "profit_yen": -2430,
-            "roi_pct": 84.2,
-            "roi_without_top3_wins_pct": 58.0,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 17,
+            "hit_rate_pct": 10.5,
+            "profit_yen": 160,
+            "roi_pct": 101.0,
+            "roi_without_top3_wins_pct": 68.2,
             "max_drawdown_yen": 5930,
-            "days": 11,
-            "delta_yen_per_race": 12.4,
+            "days": 12,
+            "delta_yen_per_race": 29.3,
             "ci95": [
-              -29.4,
-              55.6
+              -21.4,
+              91.4
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 15,
-            "hit_rate_pct": 9.7,
-            "profit_yen": -2430,
-            "roi_pct": 84.2,
-            "roi_without_top3_wins_pct": 58.0,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 17,
+            "hit_rate_pct": 10.5,
+            "profit_yen": 160,
+            "roi_pct": 101.0,
+            "roi_without_top3_wins_pct": 68.2,
             "max_drawdown_yen": 5930,
-            "days": 11,
-            "delta_yen_per_race": 14.7,
+            "days": 12,
+            "delta_yen_per_race": 34.9,
             "ci95": [
-              -35.2,
-              64.3
+              -25.4,
+              109.4
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4700,
-            "roi_pct": 69.5,
-            "roi_without_top3_wins_pct": 50.4,
-            "max_drawdown_yen": 4700
+            "hit_rate_pct": 10.5,
+            "profit_yen": -5500,
+            "roi_pct": 66.0,
+            "roi_without_top3_wins_pct": 47.9,
+            "max_drawdown_yen": 5500
           }
         },
         "claude/3": {
           "vs": "claude/1",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
+            "graded_races": 193,
+            "purchased_races": 162,
             "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -4210,
-            "roi_pct": 72.7,
-            "roi_without_top3_wins_pct": 40.5,
-            "max_drawdown_yen": 5500,
-            "days": 11,
-            "delta_yen_per_race": 2.7,
+            "hit_rate_pct": 7.4,
+            "profit_yen": -5010,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 38.4,
+            "max_drawdown_yen": 6300,
+            "days": 12,
+            "delta_yen_per_race": 2.5,
             "ci95": [
-              -33.2,
-              42.1
+              -33.4,
+              41.2
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -4210,
-            "roi_pct": 72.7,
-            "roi_without_top3_wins_pct": 40.5,
-            "max_drawdown_yen": 5500,
-            "days": 11,
-            "delta_yen_per_race": 3.2,
+            "hit_rate_pct": 7.4,
+            "profit_yen": -5010,
+            "roi_pct": 69.1,
+            "roi_without_top3_wins_pct": 38.4,
+            "max_drawdown_yen": 6300,
+            "days": 12,
+            "delta_yen_per_race": 3.0,
             "ci95": [
-              -39.3,
-              51.1
+              -39.5,
+              49.1
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 17,
-            "hit_rate_pct": 11.0,
-            "profit_yen": -4700,
-            "roi_pct": 69.5,
-            "roi_without_top3_wins_pct": 50.4,
-            "max_drawdown_yen": 4700
+            "hit_rate_pct": 10.5,
+            "profit_yen": -5500,
+            "roi_pct": 66.0,
+            "roi_without_top3_wins_pct": 47.9,
+            "max_drawdown_yen": 5500
           }
         },
         "claude/1+2": {
           "vs": "claude/1+2",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": -7130,
-            "roi_pct": 76.9,
-            "roi_without_top3_wins_pct": 64.0,
-            "max_drawdown_yen": 9630,
-            "days": 11,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 34,
+            "hit_rate_pct": 21.0,
+            "profit_yen": -5340,
+            "roi_pct": 83.5,
+            "roi_without_top3_wins_pct": 67.8,
+            "max_drawdown_yen": 10380,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1785,15 +1785,15 @@
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": -7130,
-            "roi_pct": 76.9,
-            "roi_without_top3_wins_pct": 64.0,
-            "max_drawdown_yen": 9630,
-            "days": 11,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 34,
+            "hit_rate_pct": 21.0,
+            "profit_yen": -5340,
+            "roi_pct": 83.5,
+            "roi_without_top3_wins_pct": 67.8,
+            "max_drawdown_yen": 10380,
+            "days": 12,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -1801,108 +1801,108 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": -7130,
-            "roi_pct": 76.9,
-            "roi_without_top3_wins_pct": 64.0,
-            "max_drawdown_yen": 9630
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 34,
+            "hit_rate_pct": 21.0,
+            "profit_yen": -5340,
+            "roi_pct": 83.5,
+            "roi_without_top3_wins_pct": 67.8,
+            "max_drawdown_yen": 10380
           }
         },
         "claude/1+3": {
           "vs": "claude/1+2",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
+            "graded_races": 193,
+            "purchased_races": 162,
             "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -8910,
-            "roi_pct": 71.1,
-            "roi_without_top3_wins_pct": 55.7,
-            "max_drawdown_yen": 8910,
-            "days": 11,
-            "delta_yen_per_race": -9.7,
+            "hit_rate_pct": 17.9,
+            "profit_yen": -10510,
+            "roi_pct": 67.6,
+            "roi_without_top3_wins_pct": 52.9,
+            "max_drawdown_yen": 10510,
+            "days": 12,
+            "delta_yen_per_race": -26.8,
             "ci95": [
-              -57.9,
-              37.2
+              -93.0,
+              25.2
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
+            "graded_races": 162,
+            "purchased_races": 162,
             "hits": 29,
-            "hit_rate_pct": 18.8,
-            "profit_yen": -8910,
-            "roi_pct": 71.1,
-            "roi_without_top3_wins_pct": 55.7,
-            "max_drawdown_yen": 8910,
-            "days": 11,
-            "delta_yen_per_race": -11.6,
+            "hit_rate_pct": 17.9,
+            "profit_yen": -10510,
+            "roi_pct": 67.6,
+            "roi_without_top3_wins_pct": 52.9,
+            "max_drawdown_yen": 10510,
+            "days": 12,
+            "delta_yen_per_race": -31.9,
             "ci95": [
-              -67.7,
-              45.3
+              -110.1,
+              30.4
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": -7130,
-            "roi_pct": 76.9,
-            "roi_without_top3_wins_pct": 64.0,
-            "max_drawdown_yen": 9630
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 34,
+            "hit_rate_pct": 21.0,
+            "profit_yen": -5340,
+            "roi_pct": 83.5,
+            "roi_without_top3_wins_pct": 67.8,
+            "max_drawdown_yen": 10380
           }
         },
         "claude/2+3": {
           "vs": "claude/1+2",
-          "available": 154,
-          "same_races": 154,
+          "available": 162,
+          "same_races": 162,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 27,
-            "hit_rate_pct": 17.5,
-            "profit_yen": -6640,
-            "roi_pct": 78.4,
-            "roi_without_top3_wins_pct": 60.6,
-            "max_drawdown_yen": 10230,
-            "days": 11,
-            "delta_yen_per_race": 2.7,
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 29,
+            "hit_rate_pct": 17.9,
+            "profit_yen": -4850,
+            "roi_pct": 85.0,
+            "roi_without_top3_wins_pct": 65.7,
+            "max_drawdown_yen": 10980,
+            "days": 12,
+            "delta_yen_per_race": 2.5,
             "ci95": [
-              -33.2,
-              42.1
+              -33.4,
+              41.2
             ]
           },
           "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 27,
-            "hit_rate_pct": 17.5,
-            "profit_yen": -6640,
-            "roi_pct": 78.4,
-            "roi_without_top3_wins_pct": 60.6,
-            "max_drawdown_yen": 10230,
-            "days": 11,
-            "delta_yen_per_race": 3.2,
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 29,
+            "hit_rate_pct": 17.9,
+            "profit_yen": -4850,
+            "roi_pct": 85.0,
+            "roi_without_top3_wins_pct": 65.7,
+            "max_drawdown_yen": 10980,
+            "days": 12,
+            "delta_yen_per_race": 3.0,
             "ci95": [
-              -39.3,
-              51.1
+              -39.5,
+              49.1
             ]
           },
           "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 32,
-            "hit_rate_pct": 20.8,
-            "profit_yen": -7130,
-            "roi_pct": 76.9,
-            "roi_without_top3_wins_pct": 64.0,
-            "max_drawdown_yen": 9630
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 34,
+            "hit_rate_pct": 21.0,
+            "profit_yen": -5340,
+            "roi_pct": 83.5,
+            "roi_without_top3_wins_pct": 67.8,
+            "max_drawdown_yen": 10380
           }
         },
         "jev/codex/1": {
@@ -1910,7 +1910,7 @@
           "available": 125,
           "same_races": 125,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 125,
             "hits": 16,
             "hit_rate_pct": 12.8,
@@ -1918,11 +1918,11 @@
             "roi_pct": 79.5,
             "roi_without_top3_wins_pct": 55.5,
             "max_drawdown_yen": 5760,
-            "days": 11,
-            "delta_yen_per_race": 20.2,
+            "days": 12,
+            "delta_yen_per_race": 11.1,
             "ci95": [
-              -22.2,
-              62.6
+              -34.4,
+              56.1
             ]
           },
           "both_available": {
@@ -1954,7 +1954,7 @@
           "available": 97,
           "same_races": 97,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 97,
             "hits": 9,
             "hit_rate_pct": 9.3,
@@ -1962,11 +1962,11 @@
             "roi_pct": 123.7,
             "roi_without_top3_wins_pct": 50.2,
             "max_drawdown_yen": 2750,
-            "days": 11,
-            "delta_yen_per_race": 46.8,
+            "days": 12,
+            "delta_yen_per_race": 36.3,
             "ci95": [
-              -10.9,
-              121.1
+              -24.4,
+              106.0
             ]
           },
           "both_available": {
@@ -1998,7 +1998,7 @@
           "available": 123,
           "same_races": 123,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 123,
             "hits": 15,
             "hit_rate_pct": 12.2,
@@ -2006,11 +2006,11 @@
             "roi_pct": 113.2,
             "roi_without_top3_wins_pct": 55.3,
             "max_drawdown_yen": 3200,
-            "days": 11,
-            "delta_yen_per_race": 22.1,
+            "days": 12,
+            "delta_yen_per_race": 7.6,
             "ci95": [
-              -26.5,
-              89.0
+              -52.0,
+              72.2
             ]
           },
           "both_available": {
@@ -2042,7 +2042,7 @@
           "available": 112,
           "same_races": 112,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 112,
             "hits": 9,
             "hit_rate_pct": 8.0,
@@ -2050,11 +2050,11 @@
             "roi_pct": 66.2,
             "roi_without_top3_wins_pct": 31.6,
             "max_drawdown_yen": 3870,
-            "days": 11,
-            "delta_yen_per_race": -7.4,
+            "days": 12,
+            "delta_yen_per_race": -20.5,
             "ci95": [
-              -37.7,
-              19.5
+              -66.1,
+              12.2
             ]
           },
           "both_available": {
@@ -2086,7 +2086,7 @@
           "available": 91,
           "same_races": 91,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 91,
             "hits": 6,
             "hit_rate_pct": 6.6,
@@ -2094,11 +2094,11 @@
             "roi_pct": 43.2,
             "roi_without_top3_wins_pct": 16.0,
             "max_drawdown_yen": 5510,
-            "days": 11,
-            "delta_yen_per_race": -15.0,
+            "days": 12,
+            "delta_yen_per_race": -27.6,
             "ci95": [
-              -58.8,
-              25.7
+              -80.9,
+              14.5
             ]
           },
           "both_available": {
@@ -2130,7 +2130,7 @@
           "available": 124,
           "same_races": 124,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 124,
             "hits": 15,
             "hit_rate_pct": 12.1,
@@ -2138,11 +2138,11 @@
             "roi_pct": 119.1,
             "roi_without_top3_wins_pct": 64.0,
             "max_drawdown_yen": 5840,
-            "days": 11,
-            "delta_yen_per_race": 47.2,
+            "days": 12,
+            "delta_yen_per_race": 36.6,
             "ci95": [
-              -6.9,
-              99.5
+              -21.5,
+              92.9
             ]
           },
           "both_available": {
@@ -2174,7 +2174,7 @@
           "available": 123,
           "same_races": 123,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 123,
             "hits": 16,
             "hit_rate_pct": 13.0,
@@ -2182,11 +2182,11 @@
             "roi_pct": 104.8,
             "roi_without_top3_wins_pct": 70.3,
             "max_drawdown_yen": 1870,
-            "days": 11,
-            "delta_yen_per_race": 37.4,
+            "days": 12,
+            "delta_yen_per_race": 27.4,
             "ci95": [
-              -16.4,
-              89.0
+              -28.5,
+              80.7
             ]
           },
           "both_available": {
@@ -2218,7 +2218,7 @@
           "available": 97,
           "same_races": 97,
           "all_settled": {
-            "graded_races": 183,
+            "graded_races": 193,
             "purchased_races": 97,
             "hits": 2,
             "hit_rate_pct": 2.1,
@@ -2226,11 +2226,11 @@
             "roi_pct": 16.5,
             "roi_without_top3_wins_pct": 0.0,
             "max_drawdown_yen": 8100,
-            "days": 11,
-            "delta_yen_per_race": -10.1,
+            "days": 12,
+            "delta_yen_per_race": -17.6,
             "ci95": [
-              -47.3,
-              24.7
+              -58.4,
+              17.7
             ]
           },
           "both_available": {
@@ -2259,34 +2259,34 @@
         },
         "agree/codex+gemini/2": {
           "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230,
-            "days": 11,
-            "delta_yen_per_race": 19.0,
+            "days": 12,
+            "delta_yen_per_race": 7.3,
             "ci95": [
-              1.4,
-              36.3
+              -28.1,
+              31.8
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230,
-            "days": 10,
+            "days": 11,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -2294,27 +2294,27 @@
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230
           },
-          "matched": 26,
+          "matched": 27,
           "changed": 0,
           "on_matched": {
-            "graded_races": 26,
-            "purchased_races": 26,
+            "graded_races": 27,
+            "purchased_races": 27,
             "hits": 3,
-            "hit_rate_pct": 11.5,
-            "profit_yen": -70,
-            "roi_pct": 97.3,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -170,
+            "roi_pct": 93.7,
             "roi_without_top3_wins_pct": 0.0,
             "max_drawdown_yen": 1200,
-            "days": 10,
+            "days": 11,
             "delta_yen_per_race": 0.0,
             "ci95": [
               0.0,
@@ -2322,150 +2322,597 @@
             ]
           },
           "baseline_on_matched": {
-            "graded_races": 26,
-            "purchased_races": 26,
+            "graded_races": 27,
+            "purchased_races": 27,
             "hits": 3,
-            "hit_rate_pct": 11.5,
-            "profit_yen": -70,
-            "roi_pct": 97.3,
+            "hit_rate_pct": 11.1,
+            "profit_yen": -170,
+            "roi_pct": 93.7,
             "roi_without_top3_wins_pct": 0.0,
             "max_drawdown_yen": 1200
           }
         },
         "agree/codex+gemini/3": {
           "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 7,
-            "hit_rate_pct": 6.9,
-            "profit_yen": -5510,
-            "roi_pct": 45.4,
-            "roi_without_top3_wins_pct": 22.6,
-            "max_drawdown_yen": 5720,
-            "days": 11,
-            "delta_yen_per_race": 4.1,
+            "hit_rate_pct": 6.6,
+            "profit_yen": -6010,
+            "roi_pct": 43.3,
+            "roi_without_top3_wins_pct": 21.5,
+            "max_drawdown_yen": 6220,
+            "days": 12,
+            "delta_yen_per_race": -6.8,
             "ci95": [
-              -36.5,
-              34.1
+              -56.3,
+              30.1
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 7,
-            "hit_rate_pct": 6.9,
-            "profit_yen": -5510,
-            "roi_pct": 45.4,
-            "roi_without_top3_wins_pct": 22.6,
-            "max_drawdown_yen": 5720,
-            "days": 10,
-            "delta_yen_per_race": -26.9,
+            "hit_rate_pct": 6.6,
+            "profit_yen": -6010,
+            "roi_pct": 43.3,
+            "roi_without_top3_wins_pct": 21.5,
+            "max_drawdown_yen": 6220,
+            "days": 11,
+            "delta_yen_per_race": -25.7,
             "ci95": [
-              -82.2,
+              -75.8,
               0.0
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230
           },
-          "matched": 19,
-          "changed": 19,
+          "matched": 20,
+          "changed": 20,
           "on_matched": {
-            "graded_races": 19,
-            "purchased_races": 19,
+            "graded_races": 20,
+            "purchased_races": 20,
             "hits": 0,
             "hit_rate_pct": 0.0,
-            "profit_yen": -1900,
+            "profit_yen": -2000,
             "roi_pct": 0.0,
             "roi_without_top3_wins_pct": null,
-            "max_drawdown_yen": 1900,
-            "days": 8,
-            "delta_yen_per_race": -143.2,
+            "max_drawdown_yen": 2000,
+            "days": 9,
+            "delta_yen_per_race": -136.0,
             "ci95": null
           },
           "baseline_on_matched": {
-            "graded_races": 19,
-            "purchased_races": 19,
+            "graded_races": 20,
+            "purchased_races": 20,
             "hits": 3,
-            "hit_rate_pct": 15.8,
-            "profit_yen": 820,
-            "roi_pct": 143.2,
+            "hit_rate_pct": 15.0,
+            "profit_yen": 720,
+            "roi_pct": 136.0,
             "roi_without_top3_wins_pct": 0.0,
             "max_drawdown_yen": 1400
           }
         },
         "agree/codex+gemini/2-3": {
           "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -2580,
-            "roi_pct": 74.5,
-            "roi_without_top3_wins_pct": 39.2,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -3080,
+            "roi_pct": 70.9,
+            "roi_without_top3_wins_pct": 37.3,
             "max_drawdown_yen": 4680,
-            "days": 11,
-            "delta_yen_per_race": 20.1,
+            "days": 12,
+            "delta_yen_per_race": 8.4,
             "ci95": [
-              -20.6,
-              70.3
+              -40.8,
+              60.0
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -2580,
-            "roi_pct": 74.5,
-            "roi_without_top3_wins_pct": 39.2,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -3080,
+            "roi_pct": 70.9,
+            "roi_without_top3_wins_pct": 37.3,
             "max_drawdown_yen": 4680,
-            "days": 10,
-            "delta_yen_per_race": 2.1,
+            "days": 11,
+            "delta_yen_per_race": 2.0,
             "ci95": [
-              -46.3,
-              82.1
+              -45.5,
+              78.5
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
+            "max_drawdown_yen": 5230
+          },
+          "matched": 52,
+          "changed": 27,
+          "on_matched": {
+            "graded_races": 52,
+            "purchased_races": 52,
+            "hits": 5,
+            "hit_rate_pct": 9.6,
+            "profit_yen": -360,
+            "roi_pct": 93.1,
+            "roi_without_top3_wins_pct": 26.7,
+            "max_drawdown_yen": 2380,
+            "days": 11,
+            "delta_yen_per_race": 4.0,
+            "ci95": [
+              -93.2,
+              156.3
+            ]
+          },
+          "baseline_on_matched": {
+            "graded_races": 52,
+            "purchased_races": 52,
+            "hits": 6,
+            "hit_rate_pct": 11.5,
+            "profit_yen": -570,
+            "roi_pct": 89.0,
+            "roi_without_top3_wins_pct": 42.0,
+            "max_drawdown_yen": 2230
+          }
+        },
+        "agree/codex+claude/2": {
+          "vs": "codex/2",
+          "available": 162,
+          "same_races": 162,
+          "all_settled": {
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
+            "max_drawdown_yen": 9330,
+            "days": 12,
+            "delta_yen_per_race": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "both_available": {
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
+            "max_drawdown_yen": 9330,
+            "days": 12,
+            "delta_yen_per_race": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "baseline_both_available": {
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
+            "max_drawdown_yen": 9330
+          },
+          "matched": 52,
+          "changed": 0,
+          "on_matched": {
+            "graded_races": 52,
+            "purchased_races": 52,
+            "hits": 7,
+            "hit_rate_pct": 13.5,
+            "profit_yen": 1850,
+            "roi_pct": 135.6,
+            "roi_without_top3_wins_pct": 58.0,
+            "max_drawdown_yen": 2680,
+            "days": 12,
+            "delta_yen_per_race": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "baseline_on_matched": {
+            "graded_races": 52,
+            "purchased_races": 52,
+            "hits": 7,
+            "hit_rate_pct": 13.5,
+            "profit_yen": 1850,
+            "roi_pct": 135.6,
+            "roi_without_top3_wins_pct": 58.0,
+            "max_drawdown_yen": 2680
+          }
+        },
+        "agree/codex+claude/3": {
+          "vs": "codex/2",
+          "available": 162,
+          "same_races": 162,
+          "all_settled": {
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -3680,
+            "roi_pct": 77.3,
+            "roi_without_top3_wins_pct": 43.3,
+            "max_drawdown_yen": 8220,
+            "days": 12,
+            "delta_yen_per_race": 5.3,
+            "ci95": [
+              -21.0,
+              38.6
+            ]
+          },
+          "both_available": {
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -3680,
+            "roi_pct": 77.3,
+            "roi_without_top3_wins_pct": 43.3,
+            "max_drawdown_yen": 8220,
+            "days": 12,
+            "delta_yen_per_race": 6.3,
+            "ci95": [
+              -24.7,
+              47.0
+            ]
+          },
+          "baseline_both_available": {
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
+            "max_drawdown_yen": 9330
+          },
+          "matched": 33,
+          "changed": 33,
+          "on_matched": {
+            "graded_races": 33,
+            "purchased_races": 33,
+            "hits": 3,
+            "hit_rate_pct": 9.1,
+            "profit_yen": 250,
+            "roi_pct": 107.6,
+            "roi_without_top3_wins_pct": 0.0,
+            "max_drawdown_yen": 2040,
+            "days": 12,
+            "delta_yen_per_race": 30.9,
+            "ci95": [
+              -114.2,
+              249.2
+            ]
+          },
+          "baseline_on_matched": {
+            "graded_races": 33,
+            "purchased_races": 33,
+            "hits": 3,
+            "hit_rate_pct": 9.1,
+            "profit_yen": -770,
+            "roi_pct": 76.7,
+            "roi_without_top3_wins_pct": 0.0,
+            "max_drawdown_yen": 1750
+          }
+        },
+        "agree/codex+claude/2-3": {
+          "vs": "codex/2",
+          "available": 162,
+          "same_races": 162,
+          "all_settled": {
+            "graded_races": 193,
+            "purchased_races": 162,
+            "hits": 16,
             "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "profit_yen": 20,
+            "roi_pct": 100.1,
+            "roi_without_top3_wins_pct": 60.2,
+            "max_drawdown_yen": 7880,
+            "days": 12,
+            "delta_yen_per_race": 24.5,
+            "ci95": [
+              -4.9,
+              67.2
+            ]
+          },
+          "both_available": {
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 16,
+            "hit_rate_pct": 9.9,
+            "profit_yen": 20,
+            "roi_pct": 100.1,
+            "roi_without_top3_wins_pct": 60.2,
+            "max_drawdown_yen": 7880,
+            "days": 12,
+            "delta_yen_per_race": 29.1,
+            "ci95": [
+              -5.9,
+              81.7
+            ]
+          },
+          "baseline_both_available": {
+            "graded_races": 162,
+            "purchased_races": 162,
+            "hits": 13,
+            "hit_rate_pct": 8.0,
+            "profit_yen": -4700,
+            "roi_pct": 71.0,
+            "roi_without_top3_wins_pct": 45.4,
+            "max_drawdown_yen": 9330
+          },
+          "matched": 78,
+          "changed": 29,
+          "on_matched": {
+            "graded_races": 78,
+            "purchased_races": 78,
+            "hits": 11,
+            "hit_rate_pct": 14.1,
+            "profit_yen": 3940,
+            "roi_pct": 150.5,
+            "roi_without_top3_wins_pct": 67.9,
+            "max_drawdown_yen": 3480,
+            "days": 12,
+            "delta_yen_per_race": 60.5,
+            "ci95": [
+              -11.3,
+              177.6
+            ]
+          },
+          "baseline_on_matched": {
+            "graded_races": 78,
+            "purchased_races": 78,
+            "hits": 8,
+            "hit_rate_pct": 10.3,
+            "profit_yen": -780,
+            "roi_pct": 90.0,
+            "roi_without_top3_wins_pct": 39.5,
+            "max_drawdown_yen": 3730
+          }
+        },
+        "agree/gemini+claude/3": {
+          "vs": "codex/2",
+          "available": 106,
+          "same_races": 106,
+          "all_settled": {
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 9,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -3510,
+            "roi_pct": 66.9,
+            "roi_without_top3_wins_pct": 36.6,
+            "max_drawdown_yen": 4180,
+            "days": 12,
+            "delta_yen_per_race": 6.2,
+            "ci95": [
+              -39.8,
+              44.4
+            ]
+          },
+          "both_available": {
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 9,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -3510,
+            "roi_pct": 66.9,
+            "roi_without_top3_wins_pct": 36.6,
+            "max_drawdown_yen": 4180,
+            "days": 11,
+            "delta_yen_per_race": -2.1,
+            "ci95": [
+              -39.1,
+              38.2
+            ]
+          },
+          "baseline_both_available": {
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
+            "max_drawdown_yen": 5230
+          },
+          "matched": 23,
+          "changed": 19,
+          "on_matched": {
+            "graded_races": 23,
+            "purchased_races": 23,
+            "hits": 2,
+            "hit_rate_pct": 8.7,
+            "profit_yen": -170,
+            "roi_pct": 92.6,
+            "roi_without_top3_wins_pct": 0.0,
+            "max_drawdown_yen": 1400,
+            "days": 9,
+            "delta_yen_per_race": -9.6,
+            "ci95": null
+          },
+          "baseline_on_matched": {
+            "graded_races": 23,
+            "purchased_races": 23,
+            "hits": 3,
+            "hit_rate_pct": 13.0,
+            "profit_yen": 50,
+            "roi_pct": 102.2,
+            "roi_without_top3_wins_pct": 0.0,
+            "max_drawdown_yen": 1400
+          }
+        },
+        "agree/gemini+claude/2-3": {
+          "vs": "codex/2",
+          "available": 106,
+          "same_races": 106,
+          "all_settled": {
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 9,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -2980,
+            "roi_pct": 71.9,
+            "roi_without_top3_wins_pct": 39.1,
+            "max_drawdown_yen": 3360,
+            "days": 12,
+            "delta_yen_per_race": 8.9,
+            "ci95": [
+              -39.7,
+              49.1
+            ]
+          },
+          "both_available": {
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 9,
+            "hit_rate_pct": 8.5,
+            "profit_yen": -2980,
+            "roi_pct": 71.9,
+            "roi_without_top3_wins_pct": 39.1,
+            "max_drawdown_yen": 3360,
+            "days": 11,
+            "delta_yen_per_race": 2.9,
+            "ci95": [
+              -39.2,
+              49.6
+            ]
+          },
+          "baseline_both_available": {
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
+            "max_drawdown_yen": 5230
+          },
+          "matched": 55,
+          "changed": 37,
+          "on_matched": {
+            "graded_races": 55,
+            "purchased_races": 55,
+            "hits": 5,
+            "hit_rate_pct": 9.1,
+            "profit_yen": -660,
+            "roi_pct": 88.0,
+            "roi_without_top3_wins_pct": 26.9,
+            "max_drawdown_yen": 1800,
+            "days": 11,
+            "delta_yen_per_race": 5.6,
+            "ci95": [
+              -81.0,
+              89.4
+            ]
+          },
+          "baseline_on_matched": {
+            "graded_races": 55,
+            "purchased_races": 55,
+            "hits": 6,
+            "hit_rate_pct": 10.9,
+            "profit_yen": -970,
+            "roi_pct": 82.4,
+            "roi_without_top3_wins_pct": 37.7,
+            "max_drawdown_yen": 2360
+          }
+        },
+        "agree/codex+gemini+claude/2": {
+          "vs": "codex/2",
+          "available": 106,
+          "same_races": 106,
+          "all_settled": {
+            "graded_races": 193,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -2830,
+            "roi_pct": 73.3,
+            "roi_without_top3_wins_pct": 46.9,
+            "max_drawdown_yen": 5230,
+            "days": 12,
+            "delta_yen_per_race": 9.7,
+            "ci95": [
+              -14.1,
+              30.3
+            ]
+          },
+          "both_available": {
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -2830,
+            "roi_pct": 73.3,
+            "roi_without_top3_wins_pct": 46.9,
+            "max_drawdown_yen": 5230,
+            "days": 11,
+            "delta_yen_per_race": 4.3,
+            "ci95": [
+              -14.1,
+              33.6
+            ]
+          },
+          "baseline_both_available": {
+            "graded_races": 106,
+            "purchased_races": 106,
+            "hits": 10,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230
           },
           "matched": 50,
-          "changed": 26,
+          "changed": 6,
           "on_matched": {
             "graded_races": 50,
             "purchased_races": 50,
-            "hits": 5,
-            "hit_rate_pct": 10.0,
+            "hits": 6,
+            "hit_rate_pct": 12.0,
             "profit_yen": -160,
             "roi_pct": 96.8,
-            "roi_without_top3_wins_pct": 27.9,
+            "roi_without_top3_wins_pct": 43.0,
             "max_drawdown_yen": 2180,
-            "days": 10,
-            "delta_yen_per_race": 4.2,
+            "days": 11,
+            "delta_yen_per_race": 9.2,
             "ci95": [
-              -100.7,
-              167.9
+              -27.6,
+              68.7
             ]
           },
           "baseline_on_matched": {
@@ -2473,604 +2920,160 @@
             "purchased_races": 50,
             "hits": 6,
             "hit_rate_pct": 12.0,
-            "profit_yen": -370,
-            "roi_pct": 92.6,
-            "roi_without_top3_wins_pct": 43.8,
-            "max_drawdown_yen": 2230
-          }
-        },
-        "agree/codex+claude/2": {
-          "vs": "codex/2",
-          "available": 154,
-          "same_races": 154,
-          "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
-            "max_drawdown_yen": 9330,
-            "days": 11,
-            "delta_yen_per_race": 0.0,
-            "ci95": [
-              0.0,
-              0.0
-            ]
-          },
-          "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
-            "max_drawdown_yen": 9330,
-            "days": 11,
-            "delta_yen_per_race": 0.0,
-            "ci95": [
-              0.0,
-              0.0
-            ]
-          },
-          "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
-            "max_drawdown_yen": 9330
-          },
-          "matched": 48,
-          "changed": 0,
-          "on_matched": {
-            "graded_races": 48,
-            "purchased_races": 48,
-            "hits": 6,
-            "hit_rate_pct": 12.5,
-            "profit_yen": -110,
-            "roi_pct": 97.7,
-            "roi_without_top3_wins_pct": 44.9,
-            "max_drawdown_yen": 2680,
-            "days": 11,
-            "delta_yen_per_race": 0.0,
-            "ci95": [
-              0.0,
-              0.0
-            ]
-          },
-          "baseline_on_matched": {
-            "graded_races": 48,
-            "purchased_races": 48,
-            "hits": 6,
-            "hit_rate_pct": 12.5,
-            "profit_yen": -110,
-            "roi_pct": 97.7,
-            "roi_without_top3_wins_pct": 44.9,
-            "max_drawdown_yen": 2680
-          }
-        },
-        "agree/codex+claude/3": {
-          "vs": "codex/2",
-          "available": 154,
-          "same_races": 154,
-          "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -5240,
-            "roi_pct": 66.0,
-            "roi_without_top3_wins_pct": 39.3,
-            "max_drawdown_yen": 8220,
-            "days": 11,
-            "delta_yen_per_race": 5.6,
-            "ci95": [
-              -22.7,
-              40.7
-            ]
-          },
-          "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -5240,
-            "roi_pct": 66.0,
-            "roi_without_top3_wins_pct": 39.3,
-            "max_drawdown_yen": 8220,
-            "days": 11,
-            "delta_yen_per_race": 6.6,
-            "ci95": [
-              -26.5,
-              49.0
-            ]
-          },
-          "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
-            "max_drawdown_yen": 9330
-          },
-          "matched": 32,
-          "changed": 32,
-          "on_matched": {
-            "graded_races": 32,
-            "purchased_races": 32,
-            "hits": 3,
-            "hit_rate_pct": 9.4,
-            "profit_yen": 350,
-            "roi_pct": 110.9,
-            "roi_without_top3_wins_pct": 0.0,
-            "max_drawdown_yen": 1940,
-            "days": 11,
-            "delta_yen_per_race": 31.9,
-            "ci95": [
-              -113.2,
-              266.0
-            ]
-          },
-          "baseline_on_matched": {
-            "graded_races": 32,
-            "purchased_races": 32,
-            "hits": 3,
-            "hit_rate_pct": 9.4,
-            "profit_yen": -670,
-            "roi_pct": 79.1,
-            "roi_without_top3_wins_pct": 0.0,
-            "max_drawdown_yen": 1750
-          }
-        },
-        "agree/codex+claude/2-3": {
-          "vs": "codex/2",
-          "available": 154,
-          "same_races": 154,
-          "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 154,
-            "hits": 15,
-            "hit_rate_pct": 9.7,
-            "profit_yen": -1540,
-            "roi_pct": 90.0,
-            "roi_without_top3_wins_pct": 57.0,
-            "max_drawdown_yen": 7880,
-            "days": 11,
-            "delta_yen_per_race": 25.8,
-            "ci95": [
-              -5.1,
-              71.2
-            ]
-          },
-          "both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 15,
-            "hit_rate_pct": 9.7,
-            "profit_yen": -1540,
-            "roi_pct": 90.0,
-            "roi_without_top3_wins_pct": 57.0,
-            "max_drawdown_yen": 7880,
-            "days": 11,
-            "delta_yen_per_race": 30.6,
-            "ci95": [
-              -6.0,
-              86.2
-            ]
-          },
-          "baseline_both_available": {
-            "graded_races": 154,
-            "purchased_races": 154,
-            "hits": 12,
-            "hit_rate_pct": 7.8,
-            "profit_yen": -6260,
-            "roi_pct": 59.4,
-            "roi_without_top3_wins_pct": 41.6,
-            "max_drawdown_yen": 9330
-          },
-          "matched": 72,
-          "changed": 28,
-          "on_matched": {
-            "graded_races": 72,
-            "purchased_races": 72,
-            "hits": 10,
-            "hit_rate_pct": 13.9,
-            "profit_yen": 2180,
-            "roi_pct": 130.3,
-            "roi_without_top3_wins_pct": 61.0,
-            "max_drawdown_yen": 3480,
-            "days": 11,
-            "delta_yen_per_race": 65.6,
-            "ci95": [
-              -12.5,
-              195.6
-            ]
-          },
-          "baseline_on_matched": {
-            "graded_races": 72,
-            "purchased_races": 72,
-            "hits": 7,
-            "hit_rate_pct": 9.7,
-            "profit_yen": -2540,
-            "roi_pct": 64.7,
-            "roi_without_top3_wins_pct": 32.0,
-            "max_drawdown_yen": 3730
-          }
-        },
-        "agree/gemini+claude/3": {
-          "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
-          "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -3010,
-            "roi_pct": 70.2,
-            "roi_without_top3_wins_pct": 38.5,
-            "max_drawdown_yen": 4180,
-            "days": 11,
-            "delta_yen_per_race": 17.8,
-            "ci95": [
-              -18.8,
-              50.7
-            ]
-          },
-          "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -3010,
-            "roi_pct": 70.2,
-            "roi_without_top3_wins_pct": 38.5,
-            "max_drawdown_yen": 4180,
-            "days": 10,
-            "delta_yen_per_race": -2.2,
-            "ci95": [
-              -42.3,
-              35.5
-            ]
-          },
-          "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
-            "max_drawdown_yen": 5230
-          },
-          "matched": 21,
-          "changed": 17,
-          "on_matched": {
-            "graded_races": 21,
-            "purchased_races": 21,
-            "hits": 2,
-            "hit_rate_pct": 9.5,
-            "profit_yen": 30,
-            "roi_pct": 101.4,
-            "roi_without_top3_wins_pct": 0.0,
-            "max_drawdown_yen": 1200,
-            "days": 8,
-            "delta_yen_per_race": -10.5,
-            "ci95": null
-          },
-          "baseline_on_matched": {
-            "graded_races": 21,
-            "purchased_races": 21,
-            "hits": 3,
-            "hit_rate_pct": 14.3,
-            "profit_yen": 250,
-            "roi_pct": 111.9,
-            "roi_without_top3_wins_pct": 0.0,
-            "max_drawdown_yen": 1400
-          }
-        },
-        "agree/gemini+claude/2-3": {
-          "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
-          "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -2480,
-            "roi_pct": 75.4,
-            "roi_without_top3_wins_pct": 41.1,
-            "max_drawdown_yen": 3360,
-            "days": 11,
-            "delta_yen_per_race": 20.7,
-            "ci95": [
-              -18.7,
-              57.3
-            ]
-          },
-          "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -2480,
-            "roi_pct": 75.4,
-            "roi_without_top3_wins_pct": 41.1,
-            "max_drawdown_yen": 3360,
-            "days": 10,
-            "delta_yen_per_race": 3.1,
-            "ci95": [
-              -41.6,
-              48.2
-            ]
-          },
-          "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
-            "max_drawdown_yen": 5230
-          },
-          "matched": 53,
-          "changed": 36,
-          "on_matched": {
-            "graded_races": 53,
-            "purchased_races": 53,
-            "hits": 5,
-            "hit_rate_pct": 9.4,
-            "profit_yen": -460,
-            "roi_pct": 91.3,
-            "roi_without_top3_wins_pct": 28.0,
-            "max_drawdown_yen": 1800,
-            "days": 10,
-            "delta_yen_per_race": 5.8,
-            "ci95": [
-              -83.6,
-              87.1
-            ]
-          },
-          "baseline_on_matched": {
-            "graded_races": 53,
-            "purchased_races": 53,
-            "hits": 6,
-            "hit_rate_pct": 11.3,
-            "profit_yen": -770,
-            "roi_pct": 85.5,
-            "roi_without_top3_wins_pct": 39.2,
-            "max_drawdown_yen": 2360
-          }
-        },
-        "agree/codex+gemini+claude/2": {
-          "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
-          "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -3360,
-            "roi_pct": 66.7,
-            "roi_without_top3_wins_pct": 40.9,
-            "max_drawdown_yen": 5230,
-            "days": 11,
-            "delta_yen_per_race": 15.8,
-            "ci95": [
-              -2.3,
-              34.3
-            ]
-          },
-          "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 9,
-            "hit_rate_pct": 8.9,
-            "profit_yen": -3360,
-            "roi_pct": 66.7,
-            "roi_without_top3_wins_pct": 40.9,
-            "max_drawdown_yen": 5230,
-            "days": 10,
-            "delta_yen_per_race": -5.6,
-            "ci95": [
-              -18.2,
-              0.0
-            ]
-          },
-          "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
-            "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
-            "max_drawdown_yen": 5230
-          },
-          "matched": 46,
-          "changed": 5,
-          "on_matched": {
-            "graded_races": 46,
-            "purchased_races": 46,
-            "hits": 5,
-            "hit_rate_pct": 10.9,
-            "profit_yen": -790,
-            "roi_pct": 82.8,
-            "roi_without_top3_wins_pct": 28.1,
-            "max_drawdown_yen": 2180,
-            "days": 10,
-            "delta_yen_per_race": -12.4,
-            "ci95": [
-              -32.9,
-              0.0
-            ]
-          },
-          "baseline_on_matched": {
-            "graded_races": 46,
-            "purchased_races": 46,
-            "hits": 6,
-            "hit_rate_pct": 13.0,
-            "profit_yen": -220,
-            "roi_pct": 95.2,
-            "roi_without_top3_wins_pct": 41.4,
+            "profit_yen": -620,
+            "roi_pct": 87.6,
+            "roi_without_top3_wins_pct": 37.9,
             "max_drawdown_yen": 2180
           }
         },
         "agree/codex+gemini+claude/3": {
           "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 8,
-            "hit_rate_pct": 7.9,
-            "profit_yen": -3940,
-            "roi_pct": 61.0,
-            "roi_without_top3_wins_pct": 30.3,
-            "max_drawdown_yen": 4910,
-            "days": 11,
-            "delta_yen_per_race": 12.7,
+            "hit_rate_pct": 7.5,
+            "profit_yen": -4440,
+            "roi_pct": 58.1,
+            "roi_without_top3_wins_pct": 28.8,
+            "max_drawdown_yen": 5410,
+            "days": 12,
+            "delta_yen_per_race": 1.3,
             "ci95": [
-              -31.3,
-              45.3
+              -49.7,
+              41.0
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 8,
-            "hit_rate_pct": 7.9,
-            "profit_yen": -3940,
-            "roi_pct": 61.0,
-            "roi_without_top3_wins_pct": 30.3,
-            "max_drawdown_yen": 4910,
-            "days": 10,
-            "delta_yen_per_race": -11.4,
+            "hit_rate_pct": 7.5,
+            "profit_yen": -4440,
+            "roi_pct": 58.1,
+            "roi_without_top3_wins_pct": 28.8,
+            "max_drawdown_yen": 5410,
+            "days": 11,
+            "delta_yen_per_race": -10.8,
             "ci95": [
-              -75.1,
-              29.2
+              -66.6,
+              27.8
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230
           },
-          "matched": 45,
-          "changed": 41,
+          "matched": 49,
+          "changed": 45,
           "on_matched": {
-            "graded_races": 45,
-            "purchased_races": 45,
+            "graded_races": 49,
+            "purchased_races": 49,
             "hits": 3,
-            "hit_rate_pct": 6.7,
-            "profit_yen": -1610,
-            "roi_pct": 64.2,
+            "hit_rate_pct": 6.1,
+            "profit_yen": -2010,
+            "roi_pct": 59.0,
             "roi_without_top3_wins_pct": 0.0,
-            "max_drawdown_yen": 2800,
-            "days": 9,
-            "delta_yen_per_race": -25.6,
-            "ci95": null
+            "max_drawdown_yen": 3200,
+            "days": 10,
+            "delta_yen_per_race": -23.5,
+            "ci95": [
+              -128.2,
+              59.2
+            ]
           },
           "baseline_on_matched": {
-            "graded_races": 45,
-            "purchased_races": 45,
+            "graded_races": 49,
+            "purchased_races": 49,
             "hits": 5,
-            "hit_rate_pct": 11.1,
-            "profit_yen": -460,
-            "roi_pct": 89.8,
-            "roi_without_top3_wins_pct": 31.4,
+            "hit_rate_pct": 10.2,
+            "profit_yen": -860,
+            "roi_pct": 82.4,
+            "roi_without_top3_wins_pct": 28.7,
             "max_drawdown_yen": 2600
           }
         },
         "agree/codex+gemini+claude/2-3": {
           "vs": "codex/2",
-          "available": 101,
-          "same_races": 101,
+          "available": 106,
+          "same_races": 106,
           "all_settled": {
-            "graded_races": 183,
-            "purchased_races": 101,
+            "graded_races": 193,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -1370,
-            "roi_pct": 86.4,
-            "roi_without_top3_wins_pct": 51.1,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -1870,
+            "roi_pct": 82.4,
+            "roi_without_top3_wins_pct": 48.6,
             "max_drawdown_yen": 3320,
-            "days": 11,
-            "delta_yen_per_race": 26.7,
+            "days": 12,
+            "delta_yen_per_race": 14.7,
             "ci95": [
-              -10.3,
-              60.1
+              -32.3,
+              53.1
             ]
           },
           "both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -1370,
-            "roi_pct": 86.4,
-            "roi_without_top3_wins_pct": 51.1,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -1870,
+            "roi_pct": 82.4,
+            "roi_without_top3_wins_pct": 48.6,
             "max_drawdown_yen": 3320,
-            "days": 10,
-            "delta_yen_per_race": 14.1,
+            "days": 11,
+            "delta_yen_per_race": 13.4,
             "ci95": [
-              -23.8,
-              56.5
+              -20.5,
+              55.6
             ]
           },
           "baseline_both_available": {
-            "graded_races": 101,
-            "purchased_races": 101,
+            "graded_races": 106,
+            "purchased_races": 106,
             "hits": 10,
-            "hit_rate_pct": 9.9,
-            "profit_yen": -2790,
-            "roi_pct": 72.4,
-            "roi_without_top3_wins_pct": 46.7,
+            "hit_rate_pct": 9.4,
+            "profit_yen": -3290,
+            "roi_pct": 69.0,
+            "roi_without_top3_wins_pct": 44.5,
             "max_drawdown_yen": 5230
           },
-          "matched": 58,
+          "matched": 60,
           "changed": 32,
           "on_matched": {
-            "graded_races": 58,
-            "purchased_races": 58,
+            "graded_races": 60,
+            "purchased_races": 60,
             "hits": 6,
-            "hit_rate_pct": 10.3,
-            "profit_yen": -260,
-            "roi_pct": 95.5,
-            "roi_without_top3_wins_pct": 35.8,
-            "max_drawdown_yen": 1780,
-            "days": 10,
-            "delta_yen_per_race": 24.5,
+            "hit_rate_pct": 10.0,
+            "profit_yen": -460,
+            "roi_pct": 92.3,
+            "roi_without_top3_wins_pct": 34.6,
+            "max_drawdown_yen": 1980,
+            "days": 11,
+            "delta_yen_per_race": 23.7,
             "ci95": [
-              -43.5,
-              94.2
+              -38.9,
+              94.8
             ]
           },
           "baseline_on_matched": {
-            "graded_races": 58,
-            "purchased_races": 58,
+            "graded_races": 60,
+            "purchased_races": 60,
             "hits": 6,
-            "hit_rate_pct": 10.3,
-            "profit_yen": -1680,
-            "roi_pct": 71.0,
-            "roi_without_top3_wins_pct": 31.6,
-            "max_drawdown_yen": 2730
+            "hit_rate_pct": 10.0,
+            "profit_yen": -1880,
+            "roi_pct": 68.7,
+            "roi_without_top3_wins_pct": 30.5,
+            "max_drawdown_yen": 2930
           }
         }
       },
@@ -3211,10 +3214,10 @@
       "venue_motor": {
         "start": "2026-12-18",
         "version": "boat_venue_motor_v1",
-        "saved": 51,
-        "settled": 46,
-        "missing_inputs": 30,
-        "changed": 6,
+        "saved": 57,
+        "settled": 51,
+        "missing_inputs": 32,
+        "changed": 9,
         "gained_hits": 1,
         "lost_hits": 0,
         "hit_changes": [
@@ -3226,28 +3229,28 @@
           }
         ],
         "baseline": {
-          "graded_races": 46,
-          "purchased_races": 46,
+          "graded_races": 51,
+          "purchased_races": 51,
           "hits": 5,
-          "hit_rate_pct": 10.9,
-          "profit_yen": -3470,
-          "roi_pct": 62.3,
-          "roi_without_top3_wins_pct": 20.5,
+          "hit_rate_pct": 9.8,
+          "profit_yen": -4470,
+          "roi_pct": 56.2,
+          "roi_without_top3_wins_pct": 18.3,
           "max_drawdown_yen": 5400
         },
         "challenger": {
-          "graded_races": 46,
-          "purchased_races": 46,
+          "graded_races": 51,
+          "purchased_races": 51,
           "hits": 6,
-          "hit_rate_pct": 13.0,
-          "profit_yen": -2810,
-          "roi_pct": 69.5,
-          "roi_without_top3_wins_pct": 28.1,
+          "hit_rate_pct": 11.8,
+          "profit_yen": -3810,
+          "roi_pct": 62.6,
+          "roi_without_top3_wins_pct": 25.2,
           "max_drawdown_yen": 5400
         },
         "excluded_races": 3,
-        "baseline_stress_roi_pct": 20.5,
-        "challenger_stress_roi_pct": 28.1
+        "baseline_stress_roi_pct": 18.3,
+        "challenger_stress_roi_pct": 25.2
       }
     },
     "model_pilots": [
