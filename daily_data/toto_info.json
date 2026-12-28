@@ -2,36 +2,42 @@
   "round": 1684,
   "kuji": "mini_a",
   "kuji_label": "mini toto-A (5試合)",
-  "payout": null,
-  "payout_detail": null,
+  "payout": 6110,
+  "payout_detail": [
+    {
+      "rank": "1等",
+      "amount": 6110,
+      "count": 1052
+    }
+  ],
   "deadline": "2026-12-26 19:00",
   "result_date": "2026-12-28",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "has_gemini": true,
   "has_codex": true,
   "has_claude": true,
   "has_grok": true,
-  "settled": false,
+  "settled": true,
   "summary": {
     "stat": {
       "n": 0,
       "hits": 0
     },
     "gemini": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 2
     },
     "codex": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 2
     },
     "claude": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 2
     },
     "grok": {
-      "n": 0,
-      "hits": 0
+      "n": 5,
+      "hits": 2
     }
   },
   "matches": [
@@ -57,7 +63,7 @@
       "grok_pick": "H",
       "grok_confidence": "高",
       "grok_reasoning": "ヴィラの地力とホーム優位が明確でリーズより上",
-      "result": ""
+      "result": "H"
     },
     {
       "match_id": "1684-2",
@@ -81,7 +87,7 @@
       "grok_pick": "H",
       "grok_confidence": "中",
       "grok_reasoning": "互角寄りだがホーム優位を優先しH",
-      "result": ""
+      "result": "A"
     },
     {
       "match_id": "1684-3",
@@ -105,7 +111,7 @@
       "grok_pick": "H",
       "grok_confidence": "中",
       "grok_reasoning": "アウェイ優位の明確材料乏しくホームからH",
-      "result": ""
+      "result": "D"
     },
     {
       "match_id": "1684-4",
@@ -129,7 +135,7 @@
       "grok_pick": "A",
       "grok_confidence": "高",
       "grok_reasoning": "リバプールの圧倒的地力差でアウェイ明確有利",
-      "result": ""
+      "result": "D"
     },
     {
       "match_id": "1684-5",
@@ -153,7 +159,7 @@
       "grok_pick": "A",
       "grok_confidence": "高",
       "grok_reasoning": "チェルシーの格上差が明確",
-      "result": ""
+      "result": "A"
     }
   ]
 }
