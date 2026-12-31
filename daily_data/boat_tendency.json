@@ -1,21 +1,21 @@
 {
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "date_from": "2026-02-27",
-  "date_to": "2026-12-29",
+  "date_to": "2026-12-30",
   "overall": {
-    "races": 46100,
+    "races": 46292,
     "in_rate": 55.0,
     "det_in_rate": 37.4,
-    "det_races": 2033
+    "det_races": 2043
   },
   "venues": [
     {
       "venue": "下関",
-      "races": 1860,
-      "in_rate": 62.4,
+      "races": 1872,
+      "in_rate": 62.3,
       "med_payout": 1950,
-      "det_races": 65,
-      "det_in_rate": 56.9
+      "det_races": 66,
+      "det_in_rate": 56.1
     },
     {
       "venue": "大村",
@@ -27,11 +27,11 @@
     },
     {
       "venue": "芦屋",
-      "races": 1944,
-      "in_rate": 61.2,
-      "med_payout": 2240,
-      "det_races": 93,
-      "det_in_rate": 37.6
+      "races": 1956,
+      "in_rate": 61.1,
+      "med_payout": 2255,
+      "det_races": 94,
+      "det_in_rate": 37.2
     },
     {
       "venue": "徳山",
@@ -58,14 +58,6 @@
       "det_in_rate": 41.3
     },
     {
-      "venue": "福岡",
-      "races": 2015,
-      "in_rate": 58.1,
-      "med_payout": 2040,
-      "det_races": 137,
-      "det_in_rate": 46.7
-    },
-    {
       "venue": "常滑",
       "races": 2238,
       "in_rate": 58.0,
@@ -74,42 +66,50 @@
       "det_in_rate": 49.3
     },
     {
+      "venue": "福岡",
+      "races": 2027,
+      "in_rate": 57.9,
+      "med_payout": 2040,
+      "det_races": 137,
+      "det_in_rate": 46.7
+    },
+    {
       "venue": "津",
-      "races": 1901,
+      "races": 1913,
       "in_rate": 57.7,
-      "med_payout": 2300,
+      "med_payout": 2290,
       "det_races": 69,
       "det_in_rate": 33.3
     },
     {
       "venue": "若松",
-      "races": 1910,
-      "in_rate": 57.6,
-      "med_payout": 2240,
+      "races": 1922,
+      "in_rate": 57.5,
+      "med_payout": 2255,
       "det_races": 72,
       "det_in_rate": 43.1
     },
     {
-      "venue": "唐津",
-      "races": 1878,
-      "in_rate": 57.0,
-      "med_payout": 2230,
-      "det_races": 128,
-      "det_in_rate": 35.9
-    },
-    {
       "venue": "住之江",
-      "races": 1764,
-      "in_rate": 56.7,
+      "races": 1776,
+      "in_rate": 57.0,
       "med_payout": 2300,
       "det_races": 95,
       "det_in_rate": 31.6
     },
     {
+      "venue": "唐津",
+      "races": 1890,
+      "in_rate": 56.9,
+      "med_payout": 2220,
+      "det_races": 129,
+      "det_in_rate": 36.4
+    },
+    {
       "venue": "丸亀",
-      "races": 1834,
-      "in_rate": 56.3,
-      "med_payout": 2535,
+      "races": 1846,
+      "in_rate": 56.4,
+      "med_payout": 2510,
       "det_races": 85,
       "det_in_rate": 36.5
     },
@@ -131,27 +131,27 @@
     },
     {
       "venue": "児島",
-      "races": 1896,
-      "in_rate": 54.5,
-      "med_payout": 2755,
-      "det_races": 43,
-      "det_in_rate": 34.9
+      "races": 1908,
+      "in_rate": 54.3,
+      "med_payout": 2760,
+      "det_races": 44,
+      "det_in_rate": 34.1
     },
     {
       "venue": "多摩川",
-      "races": 1800,
-      "in_rate": 53.7,
+      "races": 1812,
+      "in_rate": 53.9,
       "med_payout": 2490,
       "det_races": 61,
       "det_in_rate": 34.4
     },
     {
       "venue": "浜名湖",
-      "races": 1977,
+      "races": 1989,
       "in_rate": 52.5,
-      "med_payout": 2520,
-      "det_races": 59,
-      "det_in_rate": 28.8
+      "med_payout": 2530,
+      "det_races": 60,
+      "det_in_rate": 30.0
     },
     {
       "venue": "三国",
@@ -163,23 +163,23 @@
     },
     {
       "venue": "桐生",
-      "races": 1885,
-      "in_rate": 50.2,
+      "races": 1897,
+      "in_rate": 50.1,
       "med_payout": 2890,
-      "det_races": 101,
-      "det_in_rate": 33.7
+      "det_races": 103,
+      "det_in_rate": 34.0
     },
     {
       "venue": "鳴門",
-      "races": 1740,
+      "races": 1752,
       "in_rate": 49.1,
       "med_payout": 2990,
-      "det_races": 83,
-      "det_in_rate": 37.3
+      "det_races": 84,
+      "det_in_rate": 36.9
     },
     {
       "venue": "江戸川",
-      "races": 1792,
+      "races": 1804,
       "in_rate": 46.6,
       "med_payout": 3270,
       "det_races": 36,
@@ -187,25 +187,25 @@
     },
     {
       "venue": "平和島",
-      "races": 1759,
-      "in_rate": 44.6,
-      "med_payout": 3210,
-      "det_races": 57,
-      "det_in_rate": 33.3
+      "races": 1771,
+      "in_rate": 44.5,
+      "med_payout": 3250,
+      "det_races": 58,
+      "det_in_rate": 34.5
     },
     {
       "venue": "戸田",
-      "races": 1910,
+      "races": 1922,
       "in_rate": 41.1,
-      "med_payout": 3255,
-      "det_races": 78,
-      "det_in_rate": 29.5
+      "med_payout": 3260,
+      "det_races": 79,
+      "det_in_rate": 29.1
     }
   ],
   "races": [
     {
       "r": 1,
-      "races": 3856,
+      "races": 3872,
       "in_rate": 57.6,
       "med_payout": 2440,
       "det_races": 283,
@@ -213,79 +213,79 @@
     },
     {
       "r": 2,
-      "races": 3856,
+      "races": 3872,
       "in_rate": 47.5,
-      "med_payout": 2830,
-      "det_races": 276,
-      "det_in_rate": 33.0
+      "med_payout": 2840,
+      "det_races": 277,
+      "det_in_rate": 32.9
     },
     {
       "r": 3,
-      "races": 3853,
+      "races": 3869,
       "in_rate": 45.8,
       "med_payout": 2800,
-      "det_races": 148,
-      "det_in_rate": 33.1
+      "det_races": 149,
+      "det_in_rate": 33.6
     },
     {
       "r": 4,
-      "races": 3853,
-      "in_rate": 48.1,
+      "races": 3869,
+      "in_rate": 48.0,
       "med_payout": 2740,
       "det_races": 126,
       "det_in_rate": 23.0
     },
     {
       "r": 5,
-      "races": 3851,
+      "races": 3867,
       "in_rate": 53.2,
-      "med_payout": 2490,
-      "det_races": 118,
-      "det_in_rate": 44.1
+      "med_payout": 2500,
+      "det_races": 120,
+      "det_in_rate": 43.3
     },
     {
       "r": 6,
-      "races": 3846,
-      "in_rate": 48.1,
-      "med_payout": 2590,
-      "det_races": 121,
-      "det_in_rate": 28.9
+      "races": 3862,
+      "in_rate": 48.0,
+      "med_payout": 2595,
+      "det_races": 122,
+      "det_in_rate": 28.7
     },
     {
       "r": 7,
-      "races": 3840,
+      "races": 3856,
       "in_rate": 51.7,
-      "med_payout": 2410,
+      "med_payout": 2415,
       "det_races": 134,
       "det_in_rate": 41.0
     },
     {
       "r": 8,
-      "races": 3833,
-      "in_rate": 50.9,
+      "races": 3849,
+      "in_rate": 51.0,
       "med_payout": 2390,
-      "det_races": 138,
-      "det_in_rate": 42.0
+      "det_races": 140,
+      "det_in_rate": 42.1
     },
     {
       "r": 9,
-      "races": 3832,
+      "races": 3848,
       "in_rate": 57.5,
       "med_payout": 2420,
-      "det_races": 145,
-      "det_in_rate": 45.5
+      "det_races": 148,
+      "det_in_rate": 45.9
     },
     {
       "r": 10,
-      "races": 3829,
+      "races": 3845,
       "in_rate": 60.3,
-      "med_payout": 2280,
+      "med_payout": 2290,
       "det_races": 180,
       "det_in_rate": 38.9
     },
     {
       "r": 11,
-      "races": 3827,
+      "races": 3843,
       "in_rate": 67.9,
       "med_payout": 2000,
       "det_races": 163,
@@ -293,9 +293,9 @@
     },
     {
       "r": 12,
-      "races": 3824,
-      "in_rate": 71.5,
-      "med_payout": 1955,
+      "races": 3840,
+      "in_rate": 71.4,
+      "med_payout": 1960,
       "det_races": 201,
       "det_in_rate": 32.8
     }
