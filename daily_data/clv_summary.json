@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 21:32:33",
+  "generated_at": "2026-12-31 21:32:50",
   "metric": "CLV_pp (closing implied prob - morning implied prob, normalized)",
   "min_races_active": 30,
   "sources": {
@@ -10,42 +10,42 @@
     "claude": {
       "label": "Claude",
       "status": "active",
-      "graded_races": 1437,
-      "picks": 7170,
-      "avg_clv_pp": 1.808,
-      "positive_rate_pct": 67.7
+      "graded_races": 1447,
+      "picks": 7220,
+      "avg_clv_pp": 1.817,
+      "positive_rate_pct": 67.8
     },
     "claude_playbook": {
       "label": "claude_playbook",
       "status": "active",
-      "graded_races": 1144,
-      "picks": 5714,
-      "avg_clv_pp": 1.631,
-      "positive_rate_pct": 65.1
+      "graded_races": 1154,
+      "picks": 5764,
+      "avg_clv_pp": 1.642,
+      "positive_rate_pct": 65.2
     },
     "codex": {
       "label": "Codex",
       "status": "active",
-      "graded_races": 1699,
-      "picks": 8468,
-      "avg_clv_pp": 1.531,
-      "positive_rate_pct": 64.9
+      "graded_races": 1709,
+      "picks": 8518,
+      "avg_clv_pp": 1.541,
+      "positive_rate_pct": 65.0
     },
     "codex_playbook": {
       "label": "codex_playbook",
       "status": "active",
-      "graded_races": 1239,
-      "picks": 6187,
-      "avg_clv_pp": 1.487,
-      "positive_rate_pct": 63.1
+      "graded_races": 1249,
+      "picks": 6237,
+      "avg_clv_pp": 1.495,
+      "positive_rate_pct": 63.2
     },
     "gemini": {
       "label": "Gemini",
       "status": "active",
-      "graded_races": 83,
-      "picks": 114,
-      "avg_clv_pp": -3.892,
-      "positive_rate_pct": 50.9
+      "graded_races": 84,
+      "picks": 115,
+      "avg_clv_pp": -3.844,
+      "positive_rate_pct": 51.3
     },
     "gemma": {
       "label": "Gemma弟子",
@@ -82,10 +82,10 @@
     "grok": {
       "label": "Grok",
       "status": "active",
-      "graded_races": 1707,
-      "picks": 9214,
-      "avg_clv_pp": 1.279,
-      "positive_rate_pct": 63.9
+      "graded_races": 1717,
+      "picks": 9273,
+      "avg_clv_pp": 1.284,
+      "positive_rate_pct": 64.0
     },
     "qwen_claude_playbook": {
       "label": "qwen_claude_playbook",
